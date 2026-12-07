@@ -1,35 +1,35 @@
 ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID,LGR_Conformance,Comment,Media_IDs,Sense_IDs,alt_translation1
 XV000001,xed,bə̀rzlú- bə̀rzlà,,,the water ran,,,,,SN000002,l’eau a coulé
 XV000002,xed,bə̀rzl-íŋ-bə̀rzlà,,,he ran the water,,,,,SN000002,il a fait couler l’eau
-XV000003,xed,bgà hlká dùsúm,,,"bundle of stalks of corn, or of wood",,,,c6061d8fcb13d5ec294d389dc84692f6,SN000004,"paquet de tiges de céréales, fagot"
-XV000004,xed,bgà xàsú’ù,,,firewood,,,,d03b4b1f9c67ac6df1e9cf45a8cf836d,SN000004,tas de bois à brûler
+XV000003,xed,bgà hlká dùsúm,,,"bundle of stalks of corn, or of wood",,,,c6061d8fcb13d5ec294d389dc84692f6 ; e691ac519bc2ee73ed7478234258e5cd,SN000004,"paquet de tiges de céréales, fagot"
+XV000004,xed,bgà xàsú’ù,,,firewood,,,,d03b4b1f9c67ac6df1e9cf45a8cf836d ; f4edfe8595867c31a3851256386c566b,SN000004,tas de bois à brûler
 XV000005,xed,ɓàlà-ghú-ná-p-ɓàlà,,,he broke you (pl),,,,,SN000006,il vous a brisés
-XV000006,xed,ɓlà-ná-p-ɓlà,,,"he broke something into two parts, cannot be used with first person plural",,,,fc0e12c5e0114be3f327bab3b6ac4257,SN000006,"il a cassé quelque chose en deux, ne peut s’employer à la 1e personne du pluriel"
+XV000006,xed,ɓlà-ná-p-ɓlà,,,"he broke something into two parts, cannot be used with first person plural",,,,fa58afb9662ff8d6faddc07799a69435 ; fc0e12c5e0114be3f327bab3b6ac4257,SN000006,"il a cassé quelque chose en deux, ne peut s’employer à la 1e personne du pluriel"
 XV000007,xed,*ɓlà-ŋ-ná-p-ɓlà,,,for 'he broke us',,,,,SN000006,pour 'il nous a brisés'
-XV000008,xed,ɓlá,,,break!,,,,1c81eba5d4afdf405aada7528c122899,SN000006,casse!
-XV000009,xed,ɓlá-ɓlà,,,"he broke (something), break!",,,,a236be6f38848ce3e9c8ded9023489a3,SN000006,"il l’a cassé(e), casse!"
-XV000010,xed,ɓlà-gá-ghà-ɓlà,,,break and bring here,,,,92c4544a9ed6e5c66cfe500b281a8a4d,SN000006,casser et apporter ici
-XV000011,xed,ɓlá-ghá-ɓlá,,,break and go,,,,109a1be029f6153312b2436f47c2771f,SN000006,casser et partir avec
-XV000012,xed,ɓlá-gh-ó-ɓlá,,,get broken,,,,c530d5879bdf0c4b5468754c061ae729,SN000006,être cassé et séparé du reste de l’objet
-XV000013,xed,ɓlà-k-ɓlà,,,break and bring,,,,bb75bf865a0e4e4cef7f44e3933087ec,SN000006,casser et apporter
-XV000014,xed,ɓlá-m-ɓlà,,,break something while putting it in,,,,fa917bebce0cdac74b5cb410bd239c13,SN000006,casser (une chose) alors qu’on tente de l’introduire dans quelque chose
+XV000008,xed,ɓlá,,,break!,,,,09a9b09322f138ae4220802122943129 ; 1c81eba5d4afdf405aada7528c122899,SN000006,casse!
+XV000009,xed,ɓlá-ɓlà,,,"he broke (something), break!",,,,a236be6f38848ce3e9c8ded9023489a3 ; a2f55063cc31883434519bf6c993cbb6,SN000006,"il l’a cassé(e), casse!"
+XV000010,xed,ɓlà-gá-ghà-ɓlà,,,break and bring here,,,,7542eb5a960860296b9358b92c26d594 ; 92c4544a9ed6e5c66cfe500b281a8a4d,SN000006,casser et apporter ici
+XV000011,xed,ɓlá-ghá-ɓlá,,,break and go,,,,109a1be029f6153312b2436f47c2771f ; 5843df237c708696157095377e2a8874,SN000006,casser et partir avec
+XV000012,xed,ɓlá-gh-ó-ɓlá,,,get broken,,,,1d0886fd7fff20d83e7b1bb27d85b922 ; c530d5879bdf0c4b5468754c061ae729,SN000006,être cassé et séparé du reste de l’objet
+XV000013,xed,ɓlà-k-ɓlà,,,break and bring,,,,bb75bf865a0e4e4cef7f44e3933087ec ; dc8c06fef9317f64be23bb1f7f4e6f7d,SN000006,casser et apporter
+XV000014,xed,ɓlá-m-ɓlà,,,break something while putting it in,,,,b9c4a9b8c93ec2e8ada02a1febd56388 ; fa917bebce0cdac74b5cb410bd239c13,SN000006,casser (une chose) alors qu’on tente de l’introduire dans quelque chose
 XV000015,xed,ɓlá-ná-f-ɓlà,,,"break something to give a part to somebody, in imperative it has an offensive meaning",,,,,SN000006,"casser quelque chose pour en donner une partie, à l’impératif, a un sens grossier 'break and give him', 'casse-la et donne-la-lui!'"
-XV000016,xed,ɓlá-ná-ghá-ɓlá,,,break and add,,,,358a42c0b36f4a69bf23827c27269476,SN000006,casser et ajouter
+XV000016,xed,ɓlá-ná-ghá-ɓlá,,,break and add,,,,358a42c0b36f4a69bf23827c27269476 ; ae9035f7f7f24e430d26ad1138092979,SN000006,casser et ajouter
 XV000017,xed,ɓlà-ná-p-ɓlà,,,break into two,,,,,SN000006,casser en deux
 XV000018,xed,ɓl-íŋ-ɓlà,,,break and leave,,,,,SN000006,casser et laisser
 XV000019,xed,ɓl-ú-ɓlà lìgàmà yá fú yá,,,a branch of that tree has broken,,,,,SN000012,une branche de cet arbre s’est cassée toute seule
-XV000020,xed,brá ghàtálàkw,,,a brood of chickens,,,,1de72370f2bc84f20a8cddd575f436fd,SN000016,un troupeau de poules
-XV000021,xed,brá gùxà,,,a herd of goats,,,,7bbee00df074e53bb27909eb0974c2f8,SN000016,un troupeau de chèvres
-XV000022,xed,brá twàk,,,a herd of sheep,,,,de86d8a905fcfb285d268aebb70e2e98,SN000016,un troupeau de moutons
-XV000023,xed,ɓxà-dá-gh-í ɓxà-dá-gh-í tví,,,I did not pass by there,,,,5ac97c9f679ac83f4028c980cd4ad9d7,SN000017,je ne suis pas passé par là
+XV000020,xed,brá ghàtálàkw,,,a brood of chickens,,,,18dd242c350c021d948d1e6a11e76308 ; 1de72370f2bc84f20a8cddd575f436fd,SN000016,un troupeau de poules
+XV000021,xed,brá gùxà,,,a herd of goats,,,,3068247d8b9d5415d0f094d1e5c783de ; 7bbee00df074e53bb27909eb0974c2f8,SN000016,un troupeau de chèvres
+XV000022,xed,brá twàk,,,a herd of sheep,,,,4487253587e358c555b150552ec9e4c5 ; de86d8a905fcfb285d268aebb70e2e98,SN000016,un troupeau de moutons
+XV000023,xed,ɓxà-dá-gh-í ɓxà-dá-gh-í tví,,,I did not pass by there,,,,4a2a2fda3f27e0b217c7e434d548044b ; 5ac97c9f679ac83f4028c980cd4ad9d7,SN000017,je ne suis pas passé par là
 XV000024,xed,ɓxà-dá-gh-íyù tví tsá wà,,,I did not get there,,,,,SN000017,je ne suis pas allé jusque-là
-XV000025,xed,bí-dí-ɗí-f-bà,,,he built for me/ build for me!,,,,f2b1ba1a9d1aad40b2456ab541d006a7,SN000019,il m’a construit/construit moi quelque chose!
+XV000025,xed,bí-dí-ɗí-f-bà,,,he built for me/ build for me!,,,,d7a832ffa560fcef258e358c2f87e546 ; f2b1ba1a9d1aad40b2456ab541d006a7,SN000019,il m’a construit/construit moi quelque chose!
 XV000026,xed,bí-dí-ɗí-f-bà tá xgá,,,he built me a house,,,,,SN000019,il m’a construit une maison
 XV000027,xed,bà-ná-f-bà,,,build for someone,,,,,SN000019,construir pour quelqu'un
 XV000028,xed,bà-n-bà,,,he participated somewhat in construction,,,,,SN000019,il a participé un peu dans la construction
-XV000029,xed,bá-bà-f-bá-bà,,,pl. ‘he built many things’ (not the same thing many times),,,,51636237bfbe1be51b8d5ca7847ede3d,SN000019,il a construit plusieurs choses
+XV000029,xed,bá-bà-f-bá-bà,,,pl. ‘he built many things’ (not the same thing many times),,,,29ef9188c3b9e5fa44375aa5d745650e ; 51636237bfbe1be51b8d5ca7847ede3d,SN000019,il a construit plusieurs choses
 XV000030,xed,b-ù-bá tá xgà yà,,,the house has been built,,,,,SN000019,la maison a été construite
-XV000031,xed,bàbà tá ghúvì,,,he defecated a lot,,,,9873995825c821a62463567031f89ec2,SN000019,il a defequé beacoup
+XV000031,xed,bàbà tá ghúvì,,,he defecated a lot,,,,9873995825c821a62463567031f89ec2 ; c22217c3e2654d872a0be392a3a124a3,SN000019,il a defequé beacoup
 XV000032,xed,kà bádz-í-ŋ-bádzá kúní,,,if you (pl) spoil it,,,,,SN000024,si tu le gâtes
 XV000033,xed,bá-bádz-ú-bá-bádzá,,,things got spoiled,,,,,SN000024,les choses se sont gâté
 XV000034,xed,bádz-ú-bádzá,,,get spoiled,,,,,SN000024,"se gâter, se détériorer"
@@ -40,21 +40,21 @@ XV000038,xed,ɓádz-ú-ɓádzá,,,get spoiled,,,,,SN000025,"se gater, detteriore
 XV000039,xed,ɓá ɓádz-ú-ɓáɓádzá,,,they got spoiled,,,,,SN000025,they got spoiled
 XV000040,xed,ɓádz-ú-ɓádzá mwátà,,,the car got spoiled,,,,,SN000025,la voiture s’est gaté
 XV000041,xed,ɓádz-íŋ-ɓádzá tá mótà,,,he ruined the car,,,,,SN000025,il a gâté la voiture
-XV000042,xed,bághá-f-bágh-í,,,I was satisfied,,,,bfa2c4f691771c1ac39a737293db4f0f,SN000031,j’ai été rasassié
+XV000042,xed,bághá-f-bágh-í,,,I was satisfied,,,,96c51109d8a19316dc4bf5a8e89cace6 ; bfa2c4f691771c1ac39a737293db4f0f,SN000031,j’ai été rasassié
 XV000043,xed,bághà-ná-f-tà,,,having satiated him,,,,,SN000031,l'avoir rassasié(e)
 XV000044,xed,bú-búkwá-ná-ghá-bú-búkwá,,,he covered many things,,,,,SN000033,il a couvert beacoup de choses
 XV000045,xed,búkw-áf-tà,,,cover something,,,,,SN000033,couvrir qqch
 XV000046,xed,búkwá-vá-búkwà,,,cover onself,,,,,SN000033,se couvrir
-XV000047,xed,búkwá-vá-búkw-í tá lgùt,,,I covered myself with a cloth,,,,50d24004ff98e091c0088972f7cdc38e,SN000033,je me suis couvert avec une étoffe
+XV000047,xed,búkwá-vá-búkw-í tá lgùt,,,I covered myself with a cloth,,,,50d24004ff98e091c0088972f7cdc38e ; d30ae4fc55a0ea777c0e87b5893d7b39,SN000033,je me suis couvert avec une étoffe
 XV000048,xed,ɓàràká ɓàràká,,,to trot,,,,,SN000043,participer aux mouvements rythmés de la danse de deuil
 XV000049,xed,ɓàràká-f-ɓàràkú lú tá tsá xàlá tá mndú tá mtútà yá,,,one celebrated (through a trotting dance) the advanced age of the dead person,,,,,SN000043,on a effectué une danse trottée en l’honneur du grand âge de la personne défunte
-XV000050,xed,ɓàsá másáɓì,,,to have a cold,,,,f65e5952d1eb4eba25b7e2670532a146,SN000044,être enrhumé
-XV000051,xed,bátá-f-bátá tá mákwà,,,he succesfully courted a girl,,,,6ef8f8d77e57f6046077068054f783b2,SN000046,il a courtisé une fille avec succès
+XV000050,xed,ɓàsá másáɓì,,,to have a cold,,,,1c4caa5252ececb296a36ad13f88f65a ; f65e5952d1eb4eba25b7e2670532a146,SN000044,être enrhumé
+XV000051,xed,bátá-f-bátá tá mákwà,,,he succesfully courted a girl,,,,6ef8f8d77e57f6046077068054f783b2 ; ef914fbf04b2a066e1d13f2b98dfcdbc,SN000046,il a courtisé une fille avec succès
 XV000052,xed,bátá-n-bátá tá mákwà,,,he courted a girl unsuccesfully (not: he tried to court a girl),,,,,SN000046,"il a courtisé une fille, sans succès"
-XV000053,xed,ɓézdà-ná-ɡhá-ɓézdà,,,add more,,,,4d6cedede59f75bbebc790770ee941f3,SN000047,"ajouter, augmenter"
-XV000054,xed,ɓézdà-vá-ɡhá-ɓézdà,,,things increased,,,,1adffd539a7fea13dd9e8fe3827937cc,SN000047,cela a augmenté
+XV000053,xed,ɓézdà-ná-ɡhá-ɓézdà,,,add more,,,,4d6cedede59f75bbebc790770ee941f3 ; db424eca02203b20ee116d21e5050e9b,SN000047,"ajouter, augmenter"
+XV000054,xed,ɓézdà-vá-ɡhá-ɓézdà,,,things increased,,,,1adffd539a7fea13dd9e8fe3827937cc ; b4bed3a8572c2b1d16a4a6b2024497e8,SN000047,cela a augmenté
 XV000055,xed,bézlá-xə̀n mìstá-táŋ,,,they followed them,,,,,SN000048,ils les ont suivi(e)s
-XV000056,xed,də̀ɗàkwá fìtík,,,sunset,,,,830c27be67533162c697c21cac05b491,SN000052,coucher du soleil
+XV000056,xed,də̀ɗàkwá fìtík,,,sunset,,,,830c27be67533162c697c21cac05b491 ; a2d4547c9c4d8d00c29e1bcf3b035299,SN000052,coucher du soleil
 XV000057,xed,mbàɗ ká-xə̀n tàmá kà dghàɗ-áy,,,and now they are chewing it (the beans),,,,,SN000067,Et maintenent ils sont en train de mâcher (les haricots)
 XV000058,xed,dgà-ná-dgá tá xàsú’ù,,,he separated the wood,,,,,SN000068,il a partagé le bois
 XV000059,xed,dgá-v-ghá,,,separation,,,,,SN000068,separation
@@ -69,9 +69,9 @@ XV000067,xed,"ɗg-áy-ɗg-áy, ɗg-áy-tán ɗgá ɗgá",,,threshing,,,,,SN00007
 XV000068,xed,ɗgà-ná-f-ɗgà,,,thresh,,,,,SN000070,piler
 XV000069,xed,dmà-ná-f-dmà,,,"he disobeyed, plural through reduplication and a insertion,",,,,,SN000072,"il a désobéi, pluriel formé par réduplication et insertion d’un 'a'"
 XV000070,xed,dá-d-á-mà-ná-f-dá-d-á-mà,,,he didn’t follow the prescribed order of activities in a ceremony,,,,,SN000072,il n’a pas suivi l’ordre du déroulement de la cérémonie
-XV000071,xed,dmákú,,,"offense, sin",,,,537e19714eefa572929cb32579d5169b,SN000072,"peché, desobeissance"
+XV000071,xed,dmákú,,,"offense, sin",,,,537e19714eefa572929cb32579d5169b ; dea57043a3f94cd7179e70aa4f0f622c,SN000072,"peché, desobeissance"
 XV000072,xed,dr-ú-drá xàsúù,,,the wood burned,,,,,SN000077,le bois a brûlé
-XV000073,xed,drá-ghú-drá tá nìvì,,,he burned firewood only,,,,6960a1646fad88c810f6aaff3d817a9b,SN000077,il n’a brûlé que du bois de feu
+XV000073,xed,drá-ghú-drá tá nìvì,,,he burned firewood only,,,,1e5b9279ceef47d7ffc387b33a07dc5b ; 6960a1646fad88c810f6aaff3d817a9b,SN000077,il n’a brûlé que du bois de feu
 XV000074,xed,d-ríŋ-drá tá xàsú’ú,,,he burned wood,,,,,SN000077,il a brûlé du bois
 XV000075,xed,drá-ghú-drá t nìví,,,"he burned only firewood, the other things that were nearby he left",,,,,SN000077,"il n’a brûlé que le bois de feu, sans toucher aux autres choses qui étaient à côté"
 XV000076,xed,drá-drà tá xàsú’ú,,,he burned wood in order to get charcoal,,,,,SN000077,il a brûlé du bois pour avoir du charbon
@@ -137,8 +137,8 @@ XV000135,xed,dúkw-áf-ndá-dúkw-ì tá sághá-nì,,,I became unexpectedly awa
 XV000136,xed,dálà-f-dálà,,,"he fixed many things, he fixed something",,,,,SN000211,"il a cloué plusieurs choses, il a cloué quelque chose"
 XV000137,xed,dúlá krámásá,,,rifle (literally: 'horn for pepper'),,,,,SN000213,fusil (littéralement: 'corne à piment')
 XV000138,xed,dí-díngà-f-dí-díngà tá mbízà,,,"she put the beans on fire, cannot be used with sígà ‘pot’ as an object.",,,,,SN000226,"elle a mis les haricots à cuire sur le feu, ne peut s’employer avec l'objet 'sígà': marmite"
-XV000139,xed,dà-ná-ghá-dà,,,cook more,,,,a00d901bcc4471c72a85d55e9b4a3c61,SN000228,cuire davantage (de choses)
-XV000140,xed,dà-p-dà,,,cook well,,,,34f772a802667833e2bbd1e4ecd426bd,SN000228,cuire comme il faut
+XV000139,xed,dà-ná-ghá-dà,,,cook more,,,,a00d901bcc4471c72a85d55e9b4a3c61 ; dc6ecadd7147c0c1a209f457c002776a,SN000228,cuire davantage (de choses)
+XV000140,xed,dà-p-dà,,,cook well,,,,34f772a802667833e2bbd1e4ecd426bd ; d252e3bd51546139bb0e6c3a5d5c4fcc,SN000228,cuire comme il faut
 XV000141,xed,ɗáwá-f-tà,,,he asked and received,,,,,SN000236,il l’a demandé et il l’a obtenu
 XV000142,xed,ɗáwà-n-tà,,,try to ask,,,,,SN000236,essayer de demander
 XV000143,xed,ɗáwá-úgh-tà,,,deprive somebody of something through asking,,,,,SN000236,déposséder quelqu'un de quelque chose en le lui demandant
@@ -264,8 +264,8 @@ XV000262,xed,hlə̀gú-fhlə̀gà,,,it has been planted,,,,,SN000482,cela été 
 XV000263,xed,hlə̀gà-f-hlə̀gá-xə̀n,,,they planted,,,,,SN000482,ils ont planté
 XV000264,xed,hlə̀vá-p-hlə̀vá,,,he whipped him well,,,,,SN000485,il l’a bien fouetté
 XV000265,xed,"hlə̀v-í-ɗ-í-p-hlə̀vá ndá sná-ká rí sárák, hlə̀v-í-ɗ-í-p-hlə̀vá",,,"You understand, stick, hit them for me",,,,,SN000485,"Tu comprends, bâton?, Frappe-les pour moi!"
-XV000266,xed,hlgà-f- hlgà,,,he planted up a large portion of a field,,,,8f885758533cac6c5ca2596160f192ac,SN000487,il a semé une grande partie du champ
-XV000267,xed,hlgàhlgà,,,plant here!,,,,ef86268ea132e4c324013d0805093712,SN000487,sème ici!
+XV000266,xed,hlgà-f- hlgà,,,he planted up a large portion of a field,,,,0fa3dffa85f63acae401e54903d96508 ; 8f885758533cac6c5ca2596160f192ac,SN000487,il a semé une grande partie du champ
+XV000267,xed,hlgàhlgà,,,plant here!,,,,b2ac9486716c3af97791fe8093b92df2 ; ef86268ea132e4c324013d0805093712,SN000487,sème ici!
 XV000268,xed,hlr-ú-hlrà tá pìtsákw,,,he forged himself a hoe,,,,,SN000497,il a forgé lui-même une houe
 XV000269,xed,hlrá-f-xà-tá tsá ghùzú yá tìdà,,,he poured a bit of beer upon it,,,,,SN000497,il a versé un peu de bière dessus
 XV000270,xed,hlà-hlà,,,"he fell, he found",,,,,SN000502,"il est tombé, il a trouvé"
@@ -286,7 +286,7 @@ XV000284,xed,hlàɗá-f-hlàɗá,,,one has to comb,,,,,SN000510,"il faut tailler
 XV000285,xed,hlàɗá-gá-f-hlàɗà,,,one has to trim up,,,,,SN000510,il faut tout élaguer
 XV000286,xed,hlàɗá-ná-ghà-hlàɗá,,,trim more,,,,,SN000510,élaguer davantage
 XV000287,xed,hlàɗ-íŋ-hlàɗá,,,trim away,,,,,SN000510,séparer en élaguant
-XV000288,xed,hlìglá hlìglá xwáyá tá mndú,,,Hoya stabbed somebody,,,,26df0f2affb16f5bb3220d75e19dbf14,SN000514,Hoya a poignardé quelqu'un
+XV000288,xed,hlìglá hlìglá xwáyá tá mndú,,,Hoya stabbed somebody,,,,26df0f2affb16f5bb3220d75e19dbf14 ; c24e032946c37520bb0d528c35710331,SN000514,Hoya a poignardé quelqu'un
 XV000289,xed,hlìngwí-n-hlìngwà,,,he pushed him,,,,,SN000520,il l’a poussé
 XV000290,xed,hlìngwí-n-ís-hlìngwá,,,he pushed him,,,,,SN000520,il l’a poussé
 XV000291,xed,hlìngw-í-ɗí-s-hlìngwà,,,he pushed me around,,,,,SN000520,il m’a poussé à droite et à gauche
@@ -307,8 +307,8 @@ XV000305,xed,hlí’yà-dá-ghà,,,arrive,,,,,SN000528,arriver
 XV000306,xed,hlí’yà-vá-úgh,,,"leave, about a part of the subjects,",,,,,SN000528,s’en aller (pour une partie des sujets)
 XV000307,xed,hlì’yà-dá-p-wà-hlì’yà,,,get out of there,,,,,SN000528,sortir de là
 XV000308,xed,hlyànhlyà,,,raise something,,,,,SN000528,soulever
-XV000309,xed,hlí’íà-gá-p-tà,,,leave from,,,,79e1a457dc85f3c5f2b7c12efde65f4e,SN000529,"quitter, s’en aller de"
-XV000310,xed,hlì’íà-dá-ghà-tà,,,leave in order to arrive somewhere,,,,5fa5acc20b0197e41d824ece56954438,SN000529,s’en aller pour arriver quelque part
+XV000309,xed,hlí’íà-gá-p-tà,,,leave from,,,,3fef8a747348fb56886430516588f1ec ; 79e1a457dc85f3c5f2b7c12efde65f4e,SN000529,"quitter, s’en aller de"
+XV000310,xed,hlì’íà-dá-ghà-tà,,,leave in order to arrive somewhere,,,,5fa5acc20b0197e41d824ece56954438 ; 9e48394382bbd4dea9756617e125d0d9,SN000529,s’en aller pour arriver quelque part
 XV000311,xed,kà hlì’ìà-gá-tà xǝ̀n,,,"'and they descended', this verbal form is used preferably with plural subject: 'hlí’í hlí’í'",,,,,SN000529,'et ils descendirent' (cette forme verbale s’emploie de préférence avec un sujet pluriel: 'hlí’í hlí’í')
 XV000312,xed,hpàɗá tá úrnà,,,chew the peanuts,,,,,SN000533,chew the peanuts
 XV000313,xed,hrf-ú-hrfá,,,he got tired,,,,,SN000535,il s’est fatigué
@@ -348,10 +348,10 @@ XV000346,xed,jíkí,,,I am sated,,,,,SN000567,je suis rassasié
 XV000347,xed,jík-xǝ̀n,,,"they are sated, no reduplicated form, in the third person singular only stative form is possible",,,,,SN000567,"ils sont rassasiés, pas de forme redoublée, á la 3e personne du singulier seule la forme stative est possible"
 XV000348,xed,ndá jíká,,,"he is satisfied, sated",,,,,SN000567,il est rassasié
 XV000349,xed,kɗá-kɗà,,,he finished,,,,,SN000569,il a fini
-XV000350,xed,kɗá-ná-kɗà,,,he finished it,,,,41330133a8d886260a6fd713d49fd003,SN000569 ; SN000577,il l’a fini
+XV000350,xed,kɗá-ná-kɗà,,,he finished it,,,,41330133a8d886260a6fd713d49fd003 ; d0e7d608133ef67e08d6eb61dc4be064,SN000569 ; SN000577,il l’a fini
 XV000351,xed,kɗàkwánì,,,it is its end,,,,,SN000569,"ça, c’est sa fin"
 XV000352,xed,kɗ-áf-kɗà,,,'it ended on it' e.g. rain ended falling ungrammatical with 'va',,,,,SN000569,"'cela s’est fini là-dessus', par exemple: la pluie cessa de tomber; agrammatical avec 'va'"
-XV000353,xed,kɗághwkɗá,,,he finished it,,,,a803c2f36a14d4b766e4a84063708fd2,SN000569,he finished it
+XV000353,xed,kɗághwkɗá,,,he finished it,,,,9a7c38b7f9d7a90f52e4a476a66a1a48 ; a803c2f36a14d4b766e4a84063708fd2,SN000569,he finished it
 XV000354,xed,kɗá-f-kɗá sárák,,,the whip finished,,,,,SN000569,le fouet s’est arrêté
 XV000355,xed,zwán tá kɗ-í-ŋ-tá dzáŋgá gà,,,a child who finished his studies,,,,,SN000569,un enfant qui a fini ses études
 XV000356,xed,kɗ-ìxà-kɗà,,,he finished me,,,,,SN000569,il m’a épuisé
@@ -374,8 +374,8 @@ XV000372,xed,klá mákwà,,,"take a woman, i.e. marry; not *klá zà’ál for �
 XV000373,xed,tá klá-f-tá màràkw xìs,,,(a chief) who married two wives,,,,,SN000588,(un chef) qui avait pris deux femmes
 XV000374,xed,klà-dá-klà,,,he brought,,,,,SN000588,il a apporté
 XV000375,xed,klá-f-klà tà ghəŋá ní,,,he brought something on his head,,,,,SN000588,il a apporté quelque chose sur la tête
-XV000376,xed,klá-f-klà,,,he took (something) away,,,,82dd2fb886be06c60e91c69cf68278b2,SN000588,il a emporté (quelque chose)
-XV000377,xed,klà-gá-ghàklà,,,he brought,,,,1ab49c08182f6cb3a5dc997b39e730fc,SN000588,il a apporté
+XV000376,xed,klá-f-klà,,,he took (something) away,,,,766cb66b4abef99c5680e47e6fdb28f6 ; 82dd2fb886be06c60e91c69cf68278b2,SN000588,il a emporté (quelque chose)
+XV000377,xed,klà-gá-ghàklà,,,he brought,,,,1ab49c08182f6cb3a5dc997b39e730fc ; 5ddc234ffb55c229e2400d1f16164fee,SN000588,il a apporté
 XV000378,xed,klá-gh-w-klá,,,he uprooted it,,,,,SN000588,"il l’a arraché, déraciné"
 XV000379,xed,klà-k-klà,,,bring here,,,,,SN000588,apporter vers ici
 XV000380,xed,ksá-f-ksá tá gù,,,he caught a goat,,,,,SN000611,il a attrapé une chèvre
@@ -411,7 +411,7 @@ XV000409,xed,kzlà-n-kzlà,,,'il l'a attendu'; pas de codage morphologique pour 
 XV000410,xed,kál-ɗí-f-kálá,,,it tormented me; ungrammatical with first person object realized by 'i' only,,,,,SN000691,cela m’a embêté; agrammatical lorsqu’il y a comme complément le pronom de 1ère personne réalisé 'i'
 XV000411,xed,"*kál-í-f-kálá, kálá-ghá-kálá",,,it tormented him,,,,,SN000691,cela l’a embêté
 XV000412,xed,kà kál-ɗí-f-tá-xǝ̀n,,,they tormented me,,,,,SN000691,ils m’ont embêté
-XV000413,xed,kálá-tá ghǝ́ŋ,,,disobey,,,,4d3d452c857ad540030a07140559a39f,SN000691,"s’entêter, désobéir"
+XV000413,xed,kálá-tá ghǝ́ŋ,,,disobey,,,,4d3d452c857ad540030a07140559a39f ; 749c9e713748fa595d9a35a2c963754d,SN000691,"s’entêter, désobéir"
 XV000414,xed,tà kúmà-í tá kághà,,,I love you,,,,,SN000696,je t'aime
 XV000415,xed,tà kúmày tá kóbò,,,he wants money,,,,,SN000696,il veut de l’argent
 XV000416,xed,kúmà-n-kúmà,,,'he loved a bit' or 'he tried to love',,,,,SN000696,'il a aimé un peu' ou 'il a essayé d’aimer'
@@ -423,10 +423,10 @@ XV000421,xed,kàp-ú-kàpá,,,'he is arrogant' or 'he got up above others',,,,,S
 XV000422,xed,kúrzlá-xə̀n tá ghə́ŋ,,,they took the meat off the head (of a cow),,,,,SN000703,ils ont enlevé la chair de la tête (d’une vache)
 XV000423,xed,kásá,,,take them!,,,,,SN000708,attrappe-les!
 XV000424,xed,kásá kásá,,,it (e.g. leopard) killed many animals,,,,,SN000708,"blesser ou tuer plusieurs choses; attrape!, il (léopard) a tué plusieurs (animaux)"
-XV000425,xed,kásá klìpí,,,catch fish!,,,,c34168c7d7abfc871684477071f33a21,SN000708,attrape un poisson!
+XV000425,xed,kásá klìpí,,,catch fish!,,,,62e889dc2a6e774561c73b7ed033efa2 ; c34168c7d7abfc871684477071f33a21,SN000708,attrape un poisson!
 XV000426,xed,kátá ghə́ŋ,,,save oneself,,,,,SN000712,se sauver
 XV000427,xed,kátà-n-tà,,,help a bit,,,,,SN000712,aider en peu
-XV000428,xed,kátá-kátá,,,he helped,,,,0d43b9dbe88de8d43abdf7c035d28ded,SN000712,il a aidé
+XV000428,xed,kátá-kátá,,,he helped,,,,0d43b9dbe88de8d43abdf7c035d28ded ; 81e1fb9cde7e7f939959d13c9206d6cc,SN000712,il a aidé
 XV000429,xed,kátà-n-kátà tá mbítsà,,,he helped Mbitsa,,,,,SN000712,il a aidé Mbitsa
 XV000430,xed,kùzlà-n-kùzlà,,,it ached him,,,,,SN000725,cela lui a fait mal
 XV000431,xed,kùzlà-n-áf-kùzlà,,,"it ached him, the same meaning as preceding",,,,,SN000725,"cela lui a fait mal, même sens que ci-dessus"
@@ -497,10 +497,10 @@ XV000495,xed,mndà-vá-f-mndà,,,it (rope) got squeezed because of the movement 
 XV000496,xed,mndì-ɗí-f-mndà tá dzvù,,,"he wrung my hand, ungrammatical without extensions *mndà-mndà",,,,,SN000827,"il a serré ma main, agrammatical sans extensions *mndà-mndà"
 XV000497,xed,mndà-ná-f-mndà tá lgùt,,,il a tordu le tissu,,,,,SN000831,he wrung the the cloth
 XV000498,xed,mná-ná-mnà,,,he told him,,,,,SN000832,il lui a dit
-XV000499,xed,mnà-dá-mnà,,,tell somebody who is below,,,,c9d9f886c40820d437426a7dc55df284,SN000832,dire à quelqu'un qui se trouve plus bas que celui qui lui parle
-XV000500,xed,mná-f-mnà,,,he accused him,,,,f856e661a4f70d0962131b6686454a15,SN000832,il l’a accusé
-XV000501,xed,mnà-gá-f-mnà,,,tell somebody who is in a higher position than the speaker,,,,14c456b78a1dc099994f323daa14972c,SN000832,dire à quelqu'un qui est plus haut que celui qui lui parle
-XV000502,xed,mnàgághàmnà,,,"tell from afar, send a message",,,,74b71020a24b8bd1500ba621250a7ccc,SN000832,"dire de loin, envoyer un message"
+XV000499,xed,mnà-dá-mnà,,,tell somebody who is below,,,,4d679f588fe4f5362529f4b6694f56db ; c9d9f886c40820d437426a7dc55df284,SN000832,dire à quelqu'un qui se trouve plus bas que celui qui lui parle
+XV000500,xed,mná-f-mnà,,,he accused him,,,,d256b262225fa479906ee27a4b8ec3c4 ; f856e661a4f70d0962131b6686454a15,SN000832,il l’a accusé
+XV000501,xed,mnà-gá-f-mnà,,,tell somebody who is in a higher position than the speaker,,,,14c456b78a1dc099994f323daa14972c ; 7a06cddf32c6ddc56cc6cf9784219e8a,SN000832,dire à quelqu'un qui est plus haut que celui qui lui parle
+XV000502,xed,mnàgághàmnà,,,"tell from afar, send a message",,,,4c4a5f11796d2dfd3d7a154a51e06019 ; 74b71020a24b8bd1500ba621250a7ccc,SN000832,"dire de loin, envoyer un message"
 XV000503,xed,mná-mnà,,,he said,,,,,SN000832,il a dit
 XV000504,xed,mná-nà-ghá-mná,,,he told him again,,,,,SN000832,il le lui a redit
 XV000505,xed,mtà-ná-mtà tá vù,,,he doused the fire,,,,,SN000838,il a éteint le feu
@@ -512,22 +512,22 @@ XV000510,xed,mídzá-ghá,,,your mother-in-law,,,,,SN000864,ta belle-mère
 XV000511,xed,mídzání,,,mother-in-law,,,,,SN000864,belle-mère
 XV000512,xed,mídzáɗá,,,my mother-in-law,,,,,SN000864,ma belle-mère
 XV000513,xed,mágá mágá tá hlnà ínà,,,he worked well,,,,,SN000875,il a bien travaillé
-XV000514,xed,"mágá-f-mágá, mágá mágá",,,he made something,,,,eb2f137505b8bcf2ed2f63d952e3a0e9,SN000875,il a fait quelque chose
+XV000514,xed,"mágá-f-mágá, mágá mágá",,,he made something,,,,ce9cf04b4ea1af74c9d1e226f58fdd16 ; eb2f137505b8bcf2ed2f63d952e3a0e9,SN000875,il a fait quelque chose
 XV000515,xed,mágà-n-mágà,,,he tried to do something,,,,,SN000875,il a essayé de faire quelque chose
 XV000516,xed,mágə́-glá-f-mágá,,,he redid (something),,,,,SN000875,il a fait quelque chose une nouvelle fois
-XV000517,xed,mákwà míjì,,,fiancée,,,,fdfa3c7c5ecb75006a78ceb0dd035f4e,SN000891,fiancée
-XV000518,xed,màlànághámàlá,,,he surpassed him,,,,1a99bdd9342b24968196cb56b517fc44,SN000898,il l’a surpassé
+XV000517,xed,mákwà míjì,,,fiancée,,,,bb3ece73e20661f0f1296b765be3f520 ; fdfa3c7c5ecb75006a78ceb0dd035f4e,SN000891,fiancée
+XV000518,xed,màlànághámàlá,,,he surpassed him,,,,1a99bdd9342b24968196cb56b517fc44 ; 77589651308383ea41f0857990cdb05f,SN000898,il l’a surpassé
 XV000519,xed,màlà-ghú-màlá,,,he surpassed,,,,,SN000898,il a surpassé
 XV000520,xed,màlà-w-gh-màlá mbítsá kà índà mdùhà,,,Mbitsa surpassed everybody,,,,,SN000898,Mbitsa a surpassé tout le monde
 XV000521,xed,màlà-w-gh-màlá tá mbítsá,,,he surpassed Mbitsa,,,,,SN000898,il a surpassé Mbitsa
 XV000522,xed,màlá-gh-ú-màlà,,,you surpass,,,,,SN000898,tu surpasses
-XV000523,xed,"mànáy, màná-f-màná, màná-màná",,,he lied,,,,a7753c29f82f7a3079710b51275a47f0,SN000915,il a menti
+XV000523,xed,"mànáy, màná-f-màná, màná-màná",,,he lied,,,,556dc8a57e410a7c1f9ad14f3e04bf71 ; a7753c29f82f7a3079710b51275a47f0,SN000915,il a menti
 XV000524,xed,màn-íxà-màná,,,"he lied to me, see also 'tsákálá': lie",,,,,SN000915,"il m’a menti, voir 'tsákálá': mentir"
-XV000525,xed,màráy,,,no reduplicated form without extension,,,,aeb6664afa8c595eb1d7b2d6f2deaec0,SN000920,pas de forme rédupliquée sans extension
+XV000525,xed,màráy,,,no reduplicated form without extension,,,,aeb6664afa8c595eb1d7b2d6f2deaec0 ; de938959e2dcd1cd3c76a921135c89db,SN000920,pas de forme rédupliquée sans extension
 XV000526,xed,"màrá màrá, màrá-n-màrá tá màràkw",,,he pointed to a woman,,,,,SN000920,il a désigné du doigt une femme
 XV000527,xed,màr-íxà-màrá,,,he has shown something to me,,,,,SN000920,il m’a montré quelque chose
-XV000528,xed,màrá,,,show!,,,,38f9bdb0bd482432325c5cacadba30a0,SN000920,montre!
-XV000529,xed,màràkw tà dá kwàsáy’,,,woman preparing bean cakes,,,,bd197e6fc08a33feb098f6e2aceee139,SN000921,femme en train de préparer des beignets de haricots
+XV000528,xed,màrá,,,show!,,,,38f9bdb0bd482432325c5cacadba30a0 ; d713419aadc7ae35ecdd876a8a35f4e5,SN000920,montre!
+XV000529,xed,màràkw tà dá kwàsáy’,,,woman preparing bean cakes,,,,1c245373eca1222c5577b2f295bc20f2 ; bd197e6fc08a33feb098f6e2aceee139,SN000921,femme en train de préparer des beignets de haricots
 XV000530,xed,mìstà fú,,,under a tree,,,,,SN000924,sous un arbre
 XV000531,xed,"másə́-gl- más-ú-n-ú-s-másà tá rdí tà wùbìsím, kà másə́-gl-tá-tsí",,,and he was again applying the ointment,,,,,SN000927,et il s’appliquait de nouveau un onguent
 XV000532,xed,másá,,,applique!,,,,,SN000927,enduis!
@@ -564,8 +564,8 @@ XV000562,xed,ndá mbrá,,,be strong,,,,,SN000984,"avoir de la force, avec force,
 XV000563,xed,ndá mtá,,,be dead,,,,,SN000984,être mort
 XV000564,xed,sághú ndá xwáyá,,,"he returned running!, serves as numeral formative to form numerals between 11 and 19, in the construction 'ghwán' (10) 'ndá num'",,,,,SN000984,"il a fait demi-tour en courant, sert de formatif pour les numéraux entre 11 et 19, dans la construction ghwán (10) ndá + num"
 XV000565,xed,"ndànáy, kà ndàná-p-tá tsí",,,and he thought,,,,,SN000991,et il a pensé
-XV000566,xed,ndànághándàná,,,he went and returned with his thoughts,,,,949ef1735a2a3c042693de4598273366,SN000991,il s’en alla et revint avec ses pensées
-XV000567,xed,ndànà-k-ndànà,,,he came with his thoughts,,,,8d93874598b9f5bbc5cf3af0bfe6da1c,SN000991,I est venu avec ces pensées
+XV000566,xed,ndànághándàná,,,he went and returned with his thoughts,,,,949ef1735a2a3c042693de4598273366 ; b06d429bc1c64eaf5699e9c14f532cc9,SN000991,il s’en alla et revint avec ses pensées
+XV000567,xed,ndànà-k-ndànà,,,he came with his thoughts,,,,8d93874598b9f5bbc5cf3af0bfe6da1c ; b0b2bfe4cbcf6f2242442e9b4741e201,SN000991,I est venu avec ces pensées
 XV000568,xed,ndàná-p-ndàná kà màrkwátàŋ,,,he thought about his wife,,,,,SN000991,il a pensé de sa femme
 XV000569,xed,gì ndús ká mbítsá sághà,,,Mbitsa came suddenly,,,,,SN000997,Mbitsa arriva subitement
 XV000570,xed,ndùsá xgà,,,a close house,,,,,SN000998,une maison proche
@@ -680,7 +680,7 @@ XV000678,xed,sá-ghú-sá,,,he returned from,,,,,SN001170,il a rentré de…
 XV000679,xed,sá-bà á wà,,,he did not come out,,,,,SN001170,il n’est pas sorti
 XV000680,xed,sù-ú-sà,,,let us drink!,,,,,SN001171,buvons!
 XV000681,xed,gá sìdí,,,make bad things to somebody,,,,,SN001173,faire des méchancetés à quelqu'un
-XV000682,xed,tà sìdí,,,"he is nasty, lit. he is in meanness",,,,093f62ccc692b3c78fb3150eb014345f,SN001173,il est méchant
+XV000682,xed,tà sìdí,,,"he is nasty, lit. he is in meanness",,,,093f62ccc692b3c78fb3150eb014345f ; 5b9188ce93bac6dac3bbe0bc7ac16f41,SN001173,il est méchant
 XV000683,xed,súɗà súɗà,,,'he got undressed' or 'get undressed!',,,,,SN001174,'il s’est déshabillé' ou 'déshabille-toi!'
 XV000684,xed,súɗ-íŋ-súɗà,,,he took off,,,,,SN001174,il est parti
 XV000685,xed,súɗ-íŋ-súɗà tá xùtà,,,he took off the skin,,,,,SN001174,il a enlevé la peau
@@ -697,10 +697,10 @@ XV000695,xed,tsɗá-tsɗà,,,to gather in one place and put in another,,,,,SN001
 XV000696,xed,tsɗá hpú,,,to gather flour,,,,,SN001238,prendre de la farine
 XV000697,xed,tsə́lɓá tsə́lɓá,,,he kneeled,,,,,SN001241,il s’est agenouillé
 XV000698,xed,tsə́lɓá-ná-tsə́lɓá,,,he made him kneel down,,,,,SN001241,il l’a fait s’agenouiller
-XV000699,xed,tsghá lwì,,,send a message,,,,a56fb190bd028ade6dd2464f486d9337,SN001244,transmettre message
-XV000700,xed,tsghà-gá-ghà-tsghà,,,he sent something,,,,28e1f7aad8d89744df9151f5100ece3c,SN001244,il a envoyé quelque chose
+XV000699,xed,tsghá lwì,,,send a message,,,,a56fb190bd028ade6dd2464f486d9337 ; c18f4cb8e13385b0a01f6d036f113dc5,SN001244,transmettre message
+XV000700,xed,tsghà-gá-ghà-tsghà,,,he sent something,,,,28e1f7aad8d89744df9151f5100ece3c ; cc53ba32ef0d179174917999e82cc425,SN001244,il a envoyé quelque chose
 XV000701,xed,tsghá-ghá-tsghá,,,he sent out,,,,,SN001244,il a envoyé
-XV000702,xed,tsghá-gh-ò-tsghá,,,he sent already,,,,1c7a0aeda48bc0acf446999d62227dd5,SN001244,il a déjà envoyé
+XV000702,xed,tsghá-gh-ò-tsghá,,,he sent already,,,,1c7a0aeda48bc0acf446999d62227dd5 ; 86befa7bbd34e7eaa62ca124b2e7db21,SN001244,il a déjà envoyé
 XV000703,xed,tsghà-k-tsghà tá ceedì,,,'he sent money in,,,,,SN001244,il a envoyé ici de l’argent (vers le lieu d’où l’on parle)
 XV000704,xed,tsghá-m-tsghá,,,he put the hand in,,,,,SN001244,il a mis la main dedans
 XV000705,xed,tsghà-n-tsghà,,,he tried to send,,,,,SN001244,il a essayé d’envoyer
@@ -750,10 +750,10 @@ XV000748,xed,tághá-ná-tághá,,,one has to teach him,,,,,SN001315,apprendre d
 XV000749,xed,tágh-ú-tághá,,,to learn everything,,,,,SN001315,apprendre tout
 XV000750,xed,tághá-f-tághá tá ɗáxà kèkì,,,she learned to sew on a sewing machine,,,,,SN001315,elle a appris coudre sur une machine a coudre
 XV000751,xed,mà tágh-ká tá skál-á m`ndú,,,don’t learn the dance of others i.e. go your own way,,,,,SN001315,ne eprends pas la dance de autrui
-XV000752,xed,túkwá-f-túkwá,,,shake and gather,,,,4c616c6363e253c7658b774b32a85679,SN001319,secouer et ramasser
-XV000753,xed,túkwà-gá-ghà-túkwà,,,shake and bring,,,,bc6ea16ec1547241bef0b66c765abdde,SN001319,secouer et apporter
+XV000752,xed,túkwá-f-túkwá,,,shake and gather,,,,4c616c6363e253c7658b774b32a85679 ; d1e75b1db8de37498c2ab6a30cfcce3e,SN001319,secouer et ramasser
+XV000753,xed,túkwà-gá-ghà-túkwà,,,shake and bring,,,,01df914d27da3c54df3a30f2cdb844f2 ; bc6ea16ec1547241bef0b66c765abdde,SN001319,secouer et apporter
 XV000754,xed,túkwá-gá-túkwà,,,secouer et apporter vers ici,,,,,SN001319,secouer et apporter vers ici
-XV000755,xed,túkwá-k-túkwà,,,secouer vers ici,,,,db234a5e1b3cfa0c1b265ca3e387d989,SN001319,secouer vers ici
+XV000755,xed,túkwá-k-túkwà,,,secouer vers ici,,,,b6b5cca983d28075795459e95a550288 ; db234a5e1b3cfa0c1b265ca3e387d989,SN001319,secouer vers ici
 XV000756,xed,túkwá-m-túkwá,,,shake the dust,,,,,SN001319,secouer la poussière
 XV000757,xed,túkwá-p-túkwá,,,shake out,,,,,SN001319,secouer tout
 XV000758,xed,túkw-ín-túkwá,,,secoue,,,,,SN001319,secoue
@@ -762,7 +762,7 @@ XV000760,xed,tàlá-p-tàlá tá vɗú,,,he sharpened a sickle,,,,,SN001323,il a
 XV000761,xed,tàl-ú-tàlá vɗú,,,the sickle is well sharpened,,,,,SN001323,le faucile est bien affûtée
 XV000762,xed,tán-tán vàzák tá lá-ghà tántán,,,It is Rooster that arrived first.,,,,,SN001332,C’est le Coq qui est arrivé le premier
 XV000763,xed,tíngìl vàzák tá lá-ghà,,,rooster arrived first,,,,,SN001337,le Coq arriva en premier
-XV000764,xed,tá-ná-ghá-tá,,,to add more,,,,2e6eb2b64370c991936dc0aa6179f075,SN001341,ajouter
+XV000764,xed,tá-ná-ghá-tá,,,to add more,,,,2e6eb2b64370c991936dc0aa6179f075 ; f4b5cbaa2df140ade1ec469aa871152b,SN001341,ajouter
 XV000765,xed,tà-ná-w-gh-tà,,,to diminish (comes from ‘take from the top’),,,,,SN001341,diminuer la quantité d’un liquide; (vient de ‘prendre le dessus de’)
 XV000766,xed,tápá-ná-tápá tá ɗálì,,,he tasted the sauce,,,,,SN001343,il a goûté la sauce
 XV000767,xed,tápá-n-tápá tá ɗálì,,,he tasted the sauce a little bit; the transitive predication ungrammatical without 'ná' or 'n',,,,,SN001343,il a goûté un tout petit peu de sauce; prédication transitive agrammaticale sans 'ná' ou 'n';
@@ -785,19 +785,19 @@ XV000783,xed,vrá-gh-ú-vrá tà lúmá,,,he returned to the market,,,,,SN001371
 XV000784,xed,vrà-gá-ná-tá tsá màrkw-í-íŋní ká-’á,,,"I will make my wife return (to us), he said",,,,,SN001371,Je vais faire revenir ma femme (chez nous) dit-il
 XV000785,xed,"vrà-gá-vr-í, vrà-k-vr-í",,,I returned,,,,,SN001371,je suis rentré
 XV000786,xed,vrà-gá-vr-í dzághà,,,I returned home,,,,,SN001371,je suis rentré à la maison
-XV000787,xed,vrà-gá-f-vrà,,,return,,,,4140970f221d063d6200217849ae4315,SN001371,"retourne, remonte, rentre"
+XV000787,xed,vrà-gá-f-vrà,,,return,,,,4140970f221d063d6200217849ae4315 ; e090c8282fbf9b9141e9e45224b8e2a9,SN001371,"retourne, remonte, rentre"
 XV000788,xed,vrə̀-gl-à-ná-f-vrá-lú,,,one has started,,,,,SN001371,on a commencé
 XV000789,xed,kà vrà-gá-tá ì ngax ngax,,,Ngah-ngah and his people returned,,,,,SN001371,Ngah-ngah et ses gens sont revenus
 XV000790,xed,kà vrə̀-glà-k-tá xə̀n . . .,,,and they returned again,,,,,SN001371,et ils son retourné encore une fois
-XV000791,xed,vwàx á xyá,,,cornfield,,,,140736efe5f40e6e3795523f17f04562,SN001373,champs du mil
-XV000792,xed,vwàxá blíwá,,,field of sweet potato,,,,b103d5ff7a4bb346d229ebb0fa97642a,SN001373,champ de patate douce
-XV000793,xed,vwàxá ùrná,,,peanuts field,,,,f4ac18048b0e92b37b35268bf6521509,SN001373,champ d’arrachide
-XV000794,xed,vwàxá mákú ndá ghwàndàlá,,,sesame and peanut field,,,,4703009695d69d319644919645a684b2,SN001373,champ de sesame et d’arrachide
-XV000795,xed,vzà-gá-f-vzà,,,to throw from below up,,,,a30519cb6d69d2ca2e5c7416150e85cd,SN001378,jeter de bas en haut
-XV000796,xed,vzá-gh-ó-vzá,,,to throw back,,,,f8d086701b3b6888d4676a695219a293,SN001378,jeter en arrière
-XV000797,xed,vzá-ná-vzá,,,to throw for somebody,,,,bb9c6f3017b91a3591bfc014b13505e0,SN001380,jeter pour quelqu’un
-XV000798,xed,vzá-vzá,,,to throw and leave,,,,f4674d62bd33956369983b5ef038d7ac,SN001380,jeter et laisser
-XV000799,xed,vz-ìŋ-vzà,,,to throw away,,,,6cf31f05482456792a27fa2a81ba312c,SN001380,jeter au loin
+XV000791,xed,vwàx á xyá,,,cornfield,,,,140736efe5f40e6e3795523f17f04562 ; 19c95bba7d92e0b5dd55ae799240b9c9 ; 773273d755307b667b191cddc00c7d08,SN001373,champs du mil
+XV000792,xed,vwàxá blíwá,,,field of sweet potato,,,,b103d5ff7a4bb346d229ebb0fa97642a ; e2693459d74aebe71f3854c047823309,SN001373,champ de patate douce
+XV000793,xed,vwàxá ùrná,,,peanuts field,,,,9f20914ee0b1919ae5e83f7794284c1e ; de198b2331e4dbefe0447d7db57da2c8 ; f4ac18048b0e92b37b35268bf6521509,SN001373,champ d’arrachide
+XV000794,xed,vwàxá mákú ndá ghwàndàlá,,,sesame and peanut field,,,,4703009695d69d319644919645a684b2 ; 726e64d3fb998b11a65e528822563663 ; c95f73eb68e714e8703d3c0281dcd49d,SN001373,champ de sesame et d’arrachide
+XV000795,xed,vzà-gá-f-vzà,,,to throw from below up,,,,37ec2d47e2930325321b91c0ff1f1f6f ; a30519cb6d69d2ca2e5c7416150e85cd,SN001378,jeter de bas en haut
+XV000796,xed,vzá-gh-ó-vzá,,,to throw back,,,,f8d086701b3b6888d4676a695219a293 ; f907f24f2aef4347a4d6a98e7669a5c2,SN001378,jeter en arrière
+XV000797,xed,vzá-ná-vzá,,,to throw for somebody,,,,7eb2804ac8fd4218cb69387a4cca4929 ; bb9c6f3017b91a3591bfc014b13505e0,SN001380,jeter pour quelqu’un
+XV000798,xed,vzá-vzá,,,to throw and leave,,,,5204f22f76141a31da32a0655ec7b8e2 ; f4674d62bd33956369983b5ef038d7ac,SN001380,jeter et laisser
+XV000799,xed,vz-ìŋ-vzà,,,to throw away,,,,6cc315a240830fc123c88e4289909b9f ; 6cf31f05482456792a27fa2a81ba312c,SN001380,jeter au loin
 XV000800,xed,và-f-và vù,,,the fire lit up,,,,,SN001382,le feu s’est allumé
 XV000801,xed,v-í-n-và,,,he lit,,,,,SN001382,il a allumé
 XV000802,xed,v-í-n-vá-ká,,,did you light up?,,,,,SN001382,as-tu allumé?
@@ -833,9 +833,9 @@ XV000831,xed,xgà-xgá yàghí tá krì,,,Squirrel invited Dog,,,,,SN001466,l’
 XV000832,xed,xgà-gá-f-xgà,,,call him up here,,,,,SN001466,appelle-le pour qu’il monte ici
 XV000833,xed,xgà-xgà,,,they called him to come,,,,,SN001466,ils l’ont appelé pour qu’il vienne
 XV000834,xed,xgà-n-tì í tá ùvá wà ká yàghí,,,“I will not invite the cat” said the squirrel.,,,,,SN001466,"“je n’inviterai pas le Chat”, dit l’Écureuil"
-XV000835,xed,xlá,,,gather!,,,,6e518ad6022569b68c483bf4b7fd3310,SN001470,ramasse!
+XV000835,xed,xlá,,,gather!,,,,510cc24087189af55b45ea16ead9a5a1 ; 6e518ad6022569b68c483bf4b7fd3310,SN001470,ramasse!
 XV000836,xed,xlá-f xla´-xlà xla´-ùtà-ni,,,gathered,,,,,SN001470,gathered
-XV000837,xed,xlá-ghá-xlá,,,to gather and leave,,,,107ae37606c1f403c778923e808dd891,SN001470,ramasser et partir
+XV000837,xed,xlá-ghá-xlá,,,to gather and leave,,,,107ae37606c1f403c778923e808dd891 ; 14d8ed16f09469c0983263f49241c751,SN001470,ramasser et partir
 XV000838,xed,x-á-n-áy,,,slaughter many,,,,,SN001472,égorger beaucoup
 XV000839,xed,snà-n-sn-íyù tá xn-áy-tá n tá hlà,,,I heard that they slaughtered a cow; see 'xná': slaughter,,,,,SN001472,j’ai entendu dire qu’ils ont égorgé un bœuf’; voir 'xná' égorger
 XV000840,xed,xpàɗá tá úrnà,,,chew the peanuts,,,,,SN001474,croquer des arachides
@@ -872,10 +872,10 @@ XV000870,xed,xú’wá-xú’wá tá xpú tà xúnà,,,she ground flour on a gri
 XV000871,xed,xú’ú-xwá,,,it is already ground,,,,,SN001541,c’est déjà moulu
 XV000872,xed,xú’w-áná-xú’wà,,,she ground for him,,,,,SN001541,elle a moulu pour lui
 XV000873,xed,xí’ídá xí’ídá,,,he bit him,,,,,SN001545,il l’a mordu
-XV000874,xed,"yá-yà-yá-yà, yà-f-yà",,,give birth,,,,f177ef01c8deea22eda61e402a6ae4d2,SN001551,donner naissance (à plusieurs reprises)
+XV000874,xed,"yá-yà-yá-yà, yà-f-yà",,,give birth,,,,f177ef01c8deea22eda61e402a6ae4d2 ; f342e4f54b72be48c1701b4f5e9e36be,SN001551,donner naissance (à plusieurs reprises)
 XV000875,xed,yá-yà tá mákwà,,,she gave birth to a daughter,,,,,SN001551,elle a donné naissance à une fille
 XV000876,xed,yà-gá-f-yà,,,give birth and come,,,,,SN001551,accoucher et venir
-XV000877,xed,yà-gá-ghà-yà,,,give birth and bring,,,,40a7e4260a04c40629a6073a63356bae,SN001551,accoucher et apporter
+XV000877,xed,yà-gá-ghà-yà,,,give birth and bring,,,,40a7e4260a04c40629a6073a63356bae ; 7e85f34ca68ecd392f7900aea9981fac,SN001551,accoucher et apporter
 XV000878,xed,y-ù-yà tsá fù yà,,,"this tree multiplied, this yield a lot",,,,,SN001566,"cet arbre s’est multiplié, celui-ci produit beaucoup"
 XV000879,xed,ldrá ldrà,,,to pierce,,,,,SN001579,percer
 XV000880,xed,zlə̀mbà-zlə̀mbà,,,"he threw stones, he fell",,,,,SN001580,il a lancé des pierres et il est tombé
@@ -893,9 +893,9 @@ XV000891,xed,zlr-ín-zlrà tá ìmí,,,he unplugged the water,,,,,SN001588,il a 
 XV000892,xed,"zl-íɗ-ìn-wá-zlá, zl-í-xà-",,,he released me (for my benefit),,,,,SN001591,il m’a laissé partir (dans mon intérêt)
 XV000893,xed,zlá-ŋ-nàn-wá-zlá ká-xə̀n,,,"“leave (Pl) it for us,” they said.",,,,,SN001591,“laissez nous ça!” dirent-ils
 XV000894,xed,kà zlá-ná-vá-tá kúkù,,,and pigeon left it,,,,,SN001591,et le pigeon laissa la chose
-XV000895,xed,zlíbá mbùlúx,,,leather bag,,,,977fecac6a9a41ad834f270e63d55d00,SN001592,sac en cuir
+XV000895,xed,zlíbá mbùlúx,,,leather bag,,,,977fecac6a9a41ad834f270e63d55d00 ; c564f3e3c139420d5c894b3d8dc4e18b,SN001592,sac en cuir
 XV000896,xed,zú-úú-zá,,,let us eat!,,,,,SN001618,mangons!
-XV000897,xed,zà-p-zà,,,it has been forgotten,,,,f6b5c12f514ce46e4b199fdecbc078a6,SN001619,on l’a oublié
+XV000897,xed,zà-p-zà,,,it has been forgotten,,,,5a00d4aae1bfc536625a2b30889ed6fd ; f6b5c12f514ce46e4b199fdecbc078a6,SN001619,on l’a oublié
 XV000898,xed,zà-ná-pzà tá krá-nì,,,he forgot his dog,,,,,SN001619,il a oublié son chien
 XV000899,xed,zà-k-zà,,,he ate and came,,,,,SN001620,il a mangé et il est venu
 XV000900,xed,z-á-z-ú-z-á-zà,,,he ate everything,,,,,SN001620,il a tout mangé
@@ -909,4 +909,4 @@ XV000907,xed,zú-z-ì,,,I ate up,,,,,SN001620,j’ai tout mangé (j’ai mangé 
 XV000908,xed,zá-ghú-zá ɗwàk tá mndrá-ní,,,the termites have eaten its bottom (the rest is there),,,,,SN001620,les termites ont devoré le bas (le reste est là)
 XV000909,xed,zì-á-n-zí-íyù tá drá-kú-á-ní,,,I smelled it burn,,,,,SN001658,jai le senti bruler
 XV000910,xed,ì krì ndá pákáwá ghúvì,,,dog and hyena,,,,,SN001671,le chien et l’hyene
-XV000911,xed,ùvá dàzán,,,a type of cat,,,,4c4f27eb5595e6cdccf3893c1bb1e9d6,SN001691,variété du chat
+XV000911,xed,ùvá dàzán,,,a type of cat,,,,4c4f27eb5595e6cdccf3893c1bb1e9d6 ; 826c6eb11a0ac857453851b018f1e589,SN001691,variété du chat

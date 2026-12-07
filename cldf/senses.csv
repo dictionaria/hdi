@@ -8,7 +8,7 @@ SN000006,break; tear,LX000005,BREAK (CLEAVE) [2558],,,,,briser; casser
 SN000007,get broken,LX000006,,,,,,se casser
 SN000008,break for me and put it in,LX000007,,,,,,casse-m’en et mets-le dedans
 SN000009,bilharzia,LX000008,,,,,,bilharziose
-SN000010,threshing floor,LX000009,,,196841dabd4a41a06f088d1bd4e9cdbf,,,aire de battage
+SN000010,threshing floor,LX000009,,,196841dabd4a41a06f088d1bd4e9cdbf ; 32e62d080bc46c78367351e6adc4b41c ; 4bc708c3821547659f5765d46cf1a267,,,aire de battage
 SN000011,break in order/and to put under,LX000010,,,,,,casser et/pour mettre dessous
 SN000012,"break just like that, with no reason",LX000011,,,,,,casser sans raison
 SN000013,have broken and left,LX000012,,,,,,avoir casse et laisser
@@ -16,7 +16,7 @@ SN000014,a kind of tree,LX000013,,,,Ziziphus mauritiana,botanical,espèce d'arbr
 SN000015,a kind of tree whose fruit has a tart taste,LX000014,,,,Ziziphus mucronata,botanical,"espèce d'arbre, fruit à goût âcre"
 SN000016,flock,LX000015,,,,,,troupeau
 SN000017,arrive; pass,LX000016,ARRIVE (OF AN EVENT) [2212],,,,,arriver; passer
-SN000018,water pot,LX000017,,,6397deb6def4364cf1d2f17b9abe3df5,,,canari pour transporter ou conserver de l’eau
+SN000018,water pot,LX000017,,,6397deb6def4364cf1d2f17b9abe3df5 ; 7da3405fe8cb634d64c0dc17184a683f ; 868fd91d77748439024e98c8b1a06f6f,,,canari pour transporter ou conserver de l’eau
 SN000019,build; pile up,LX000018,BUILD [1840] ; PILE UP [1576],,,,,construir; entasser
 SN000020,except; only,LX000019,ONLY [1580],1580,,,,seulement; excepté
 SN000021,[hypothetical marker],LX000020,,,,,,marquer de l'hypothétique
@@ -25,7 +25,7 @@ SN000023,shoe,LX000022,SHOE [1381],1381,,,,chaussure; soulier
 SN000024,spoil,LX000023,SPOIL (SOMEBODY OR SOMETHING) [92],,,,,gater
 SN000025,spoil,LX000024,SPOIL (SOMEBODY OR SOMETHING) [92],,,,,gate!
 SN000026,shoulder,LX000025,SHOULDER [1482],1482,,,,épaule
-SN000027,bracelet; armlet; bangle,LX000026,BRACELET [1754],1754,2b3a1c8b5eac1b2f22e8bd5ae5174a26,,,bracelet en fer (porte-bonheur ou talisman)
+SN000027,bracelet; armlet; bangle,LX000026,BRACELET [1754],1754,2b3a1c8b5eac1b2f22e8bd5ae5174a26 ; a0a151e9665b14164862bdb6d37e3603 ; b28ae67c5a5a4498327aa865597a16ba,,,bracelet en fer (porte-bonheur ou talisman)
 SN000028,day,LX000027,DAY (24 HOURS) [1260],,,,,le jour
 SN000029,millet,LX000028,MILLET [931],931,,,botanical,mil penicellaire
 SN000030,hornets,LX000029,,,,Vespidae,entomological,frelons; polistes
@@ -44,7 +44,7 @@ SN000042,build for someone,LX000041,,,,,,construir pour quelqu'un
 SN000043,trot (about a horse); trot like a horse (about crowds dancing during the mourning celebration),LX000042,,,,,,trotter (cheval); trotter comme un cheval (foule qui danse pendant les cérémonies de deuil)
 SN000044,suffer; wait; get nervous,LX000043,SUFFER [1101],1101,,,,souffrir; être dans l’expectative; être inquiet
 SN000045,little time,LX000044,,,,,,un peu de temps
-SN000046,court a girl,LX000045,,,083f00be70a93b0dfee82728a537b29d,,,courtiser une fille
+SN000046,court a girl,LX000045,,,083f00be70a93b0dfee82728a537b29d ; 471d2b1c7322158e4543d3fe01ef3339 ; f191bd815531105274a167655acd5c7e,,,courtiser une fille
 SN000047,increase,LX000046,INCREASE [1041],1041,,,,augmenter
 SN000048,affront; follow somebody to engage him,LX000047,,,,,,"affronter quelqu'un; suivre quelqu'un pour l’engager à se battre, provoquer"
 SN000049,pubic apron,LX000048,,,,,,cache-sexe
@@ -103,7 +103,7 @@ SN000101,agreement,LX000096,,,,,,accord
 SN000102,arrangeable,LX000097,,,,,,arrangeable
 SN000103,plant,dzugw-,PLANT (SOMETHING) [1486],,,,,planter
 SN000104,planting,LX000098,,,,,,action de planter
-SN000105,hand,LX000099,HAND [1277],1277,5e5ff4793fb2d8f9b91c72aa53c2b7af,,,main
+SN000105,hand,LX000099,HAND [1277],1277,1c6dcfbe98050218c2384753fcd49073 ; 5e5ff4793fb2d8f9b91c72aa53c2b7af ; cd4fb3d1da010007adab5136d536e90a,,,main
 SN000106,wind a rope,LX000100,,,,,,enrouler une corde
 SN000107,hit,LX000101,HIT [1433],1433,,,,frapper
 SN000108,hit; kill; threaten,LX000102,HIT [1443] ; THREATEN [1192] ; KILL [1417],,,,,frapper; tuer; menacer
@@ -122,7 +122,7 @@ SN000120,bedroom,LX000114,BEDROOM [2505],2505,,,,chambre à coucher
 SN000121,beans (white),LX000115,BEAN [832],832,,,botanical,variété de niebbés blancs
 SN000122,a tuber plant,LX000116,,,,,botanical,plante à tubercule (comestible)
 SN000123,transplant (about guinea corn),LX000117,,,,,,repiquer (du sorgho)
-SN000124,leather hat,LX000118,,,e85e02e716dfb9e066ccd265395d6a43,,,chapeau en cuir de vache
+SN000124,leather hat,LX000118,,,535138803eaeef711c2bd04e7bc50565 ; ccf70690b19734cc80d580fcc983f794 ; e85e02e716dfb9e066ccd265395d6a43,,,chapeau en cuir de vache
 SN000125,hit someone so that he moves up to the place where subject is; kill inside a hole,LX000119,,,,,,bousculer quelqu'un pour qu’il dégage d’où on est; tuer dans un trou; frapper de bas en haut
 SN000126,Islam,LX000120,,,,,,Islam
 SN000127,islamize,LX000120,,,,,,islamiser
@@ -181,7 +181,7 @@ SN000179,a kind of shrub (also called 'negro peach'),LX000172,,,,Sarcocephalus l
 SN000180,dinner,LX000173,DINNER (SUPPER) [1833],,,,,dîner; repas du jour
 SN000181,dinner,LX000174,DINNER (SUPPER) [1833],,,,,dîner; repas de la mi-journée
 SN000182,hiding,LX000175,,,,,,le fait de cacher
-SN000183,drum,LX000176,DRUM [908],908,ede3b4534076890e87d655bee2972def,,,corps du petit tambour; petit tambour
+SN000183,drum,LX000176,DRUM [908],908,857bebe573856b43a10b986005bee7da ; 95c3e30a78aa5d6dd4eeb579242a5490 ; ede3b4534076890e87d655bee2972def,,,corps du petit tambour; petit tambour
 SN000184,chair,LX000177,CHAIR [1476],1476,,,,chaise
 SN000185,a kind of tree,LX000178,,,,euphorbia tirucalli,botanical,espèce d'arbre
 SN000186,red-headed agama,LX000179,LIZARD [632],632,,,zoological,margouillat
@@ -193,12 +193,12 @@ SN000191,cook somewhere,LX000184,,,,,,cuire pour soi; cuire quelque chose et l�
 SN000192,handle of a hoe,LX000185,,,,,,manche de houe
 SN000193,ten; end,LX000186,TEN [1515],1515,,,,dix; fin
 SN000194,end of the sequence of numerals,LX000187,,,,,,dernier des numéraux
-SN000195,a string of cowry worn to cover the intergluteal cleft,LX000188,,,1eb00f0931199a5ed3d05a3c005dd02f,,,cache-fesses en cauris; porté pour couvrir la raie des fesses
+SN000195,a string of cowry worn to cover the intergluteal cleft,LX000188,,,1eb00f0931199a5ed3d05a3c005dd02f ; 22a282b77ddd8d99ee4944c730f39cc0 ; 2a36b500481c8f886e895ad4acaadd96,,,cache-fesses en cauris; porté pour couvrir la raie des fesses
 SN000196,from; since,LX000189,FROM [693],693,,,,depuis; à partir de
 SN000197,collective harvesting of grains,LX000190,,,,,,récolte collective des céréales
 SN000198,habit of gathering things,LX000191,,,,,,cueillir habituellement
 SN000199,big; long; large,LX000192,BIG [1202],1202,,,,gros; long; grand
-SN000200,large basket,LX000193,,,3dfe18bd0e5673db4e6f7683b64b36f2,,,grand panier
+SN000200,large basket,LX000193,,,1809a69a845f3fe06b91cbe662ddad46 ; 3dfe18bd0e5673db4e6f7683b64b36f2 ; fc4a1652ed0fb174cbd7fda7a2f0a1e0,,,grand panier
 SN000201,lizard,LX000194,LIZARD [632],632,,,,lézard
 SN000202,nothing; not at all,LX000195,,,,,,rien; pas du tout
 SN000203,forever,LX000195,NOTHING [687],687,,,,toujours
@@ -208,18 +208,18 @@ SN000206,adjective describing 'being of'; middle length for vertical and horizon
 SN000207,realise; become aware,LX000199,,,,,,réaliser; se rendre compte
 SN000208,small pieces of wood with holes in them in order to make a necklace,LX000200,,,,,,petits morceaux de bois perforés destinés à faire un collier
 SN000209,[male name],LX000201,,,,,,
-SN000210,a horn of a small animal used as protection against evil eye/spirits; literally: ‘horn for body’,LX000202,,,4da5b947d22c7d03a9ac8cb2fe8724cf,,,littéralement: “corne du corps”; corne d’un petit animal dont on fait un talisman pour se protéger du mauvais œil et des esprits malfaisants
+SN000210,a horn of a small animal used as protection against evil eye/spirits; literally: ‘horn for body’,LX000202,,,2b34f6a628dcbbe9bc0c21d6424d476b ; 4da5b947d22c7d03a9ac8cb2fe8724cf ; bb83390041faa48cc29e81a98ea7b964,,,littéralement: “corne du corps”; corne d’un petit animal dont on fait un talisman pour se protéger du mauvais œil et des esprits malfaisants
 SN000211,nail down; fix with a picket,LX000203,,,,,,clouer; fixer (en y enfonçant une chose pointue)
 SN000212,money,LX000204,MONEY [1559],1559,,,,argent
 SN000213,horn; flute made from horn,LX000205,BRASS INSTRUMENT (HORN OR TRUMPET) [2136],,,,,corne; flûte faite en corne; boîte de conserve
 SN000214,sauce,LX000206,SAUCE [132],132,,,,sauce
 SN000215,rifle (literally: 'horn for pepper'),LX000207,,,,,,fusil (littéralement: 'corne à piment')
-SN000216,tobacco box made from horn,LX000208,,,96474b510b193e5987d06c64e964a735,,,tabatière en corne
+SN000216,tobacco box made from horn,LX000208,,,84b1b77c410a3473c991104c3ced95e1 ; 96474b510b193e5987d06c64e964a735 ; dcf80adc56302d3192d4800137cdcd66,,,tabatière en corne
 SN000217,mirror,LX000209,MIRROR [1171],1171,,,,miroir
 SN000218,paper; notebook; book,LX000210,PAPER [648],648,,,,papier; cahier; livre
 SN000219,all,LX000211,ALL [98],98,,,,tout; tous
 SN000220,thousand,LX000212,THOUSAND [1843],1843,,,,mille
-SN000221,hut built in the field for rest; protection against rain,LX000213,,,d8c88e6f55aa143ce838a26cb5743a11,,,hutte construite aux champs pour se reposer et s’abriter de la pluie
+SN000221,hut built in the field for rest; protection against rain,LX000213,,,296b38ec92b82f2812778ff03720052c ; bb6985641a3cb30e303ad054c3701bd9 ; d8c88e6f55aa143ce838a26cb5743a11,,,hutte construite aux champs pour se reposer et s’abriter de la pluie
 SN000222,hedgehog,LX000214,HEDGEHOG [1797],1797,,,zoological,porc-épic
 SN000223,all,LX000215,ALL [98],98,,,,tout
 SN000224,condition; except,LX000216,,,,,,à condition que; sauf si
@@ -230,7 +230,7 @@ SN000228,cook for,LX000220,,,,,,cuire pour quelqu'un; cuis-lui (quelque chose)!
 SN000229,hat,LX000221,HAT [771],771,,,,chapeau
 SN000230,an unidentified type of grass; it is boiled and used to wash off the skin to prevent skin diseases,LX000222,,,,,botanical,herbe non identifiée; utilisée en décoction pour purifier la peau afin d’éviter les dermatoses
 SN000231,stalk,LX000223,,,,,,tige
-SN000232,silver bracelet,LX000224,,,79fa0148d6786c7a15dec3e5b0118f90,,,bracelet en argent
+SN000232,silver bracelet,LX000224,,,310d6c918427718614ab66921df62e6a ; 79fa0148d6786c7a15dec3e5b0118f90 ; ce73d3918ce3582c205777ac2363e3d7,,,bracelet en argent
 SN000233,civete,LX000225,,,,,zoological,civette
 SN000234,indigenous iron that was smelted from the ore (as opposed to iron obtained from scrap metal),LX000226,,,,,,fer indigène; extrait du minerai local (par opposition au fer de récupération)
 SN000235,iron mass serving as source to make iron tools,LX000227,,,,,,loupe de fer
@@ -251,7 +251,7 @@ SN000249,yesterday,LX000241,YESTERDAY [1174],1174,,,,hier
 SN000250,exactly; sufficiently,LX000242,,,,,,exactement; suffisamment
 SN000251,germinate,LX000243,,,,,,germer
 SN000252,bird,LX000244,BIRD [937],937,,,zoological,oiseau
-SN000253,pin to attach cowry string,LX000245,,,ff4ddf52890408725c0017ca5c5e832f,,,agrafe qui permet d’accrocher le cache-fesses en cauris autour des reins
+SN000253,pin to attach cowry string,LX000245,,,5b5c5e643bf514e1fe862c6f9bc4f07f ; b16b517916b9e391039aba925065ce61 ; ff4ddf52890408725c0017ca5c5e832f,,,agrafe qui permet d’accrocher le cache-fesses en cauris autour des reins
 SN000254,a kind of mouse,LX000246,,,,,,varieté de souris
 SN000255,far,LX000247,FAR [1406],1406,,,,loin
 SN000256,flea,LX000248,FLEA [232],232,,,,puce
@@ -259,11 +259,11 @@ SN000257,burn!,LX000249,,,,,,grille!
 SN000258,grillage,LX000250,,,,,,grillage
 SN000259,ant,LX000251,ANT [587],587,,,,fourmi
 SN000260,reheat,LX000252,,,,,,"réchauffer, chauffer, bouillir"
-SN000261,unidentified fruit-tree,LX000253,,,75cb8c37309570e3b45bccf3e9213323,,botanical,arbre fruitier non identifié
+SN000261,unidentified fruit-tree,LX000253,,,1b9981893c5bc2d845e958ea35dcefc2 ; 75cb8c37309570e3b45bccf3e9213323 ; d3b2b8631e2f6a947631f38135816578,,botanical,arbre fruitier non identifié
 SN000262,a kind of fruit-tree bearing hard grapefruit-like fruit,LX000254,,,,,botanical,espèce d'arbre fruitier porte des fruits durs qui ressemblent au pamplemouse
-SN000263,fruit-tree,LX000255,,,69cf88c29bb53a0d0d5ffa7bbbe8e37f,,botanical,arbre fruitier
+SN000263,fruit-tree,LX000255,,,1d36a234f023bbfdc0e47637fac96102 ; 69cf88c29bb53a0d0d5ffa7bbbe8e37f ; e6801b2acedd1e06214118c320a98e53,,botanical,arbre fruitier
 SN000264,coral tree,LX000256,,,,,botanical,Erythrina
-SN000265,wild african plum,LX000257,,,de2984ba51a143af998a18c284907c75,Vitex doniana Sweet (Verbenaceae),botanical,prunier; les fruits de la taille d’une petite olive deviennent noirs lorsqu’ils sont mûrs
+SN000265,wild african plum,LX000257,,,2087cb21bf5dc98fabd63e9620ee625a ; 247d6dc76029b2b6f5d044c364da253f ; de2984ba51a143af998a18c284907c75,Vitex doniana Sweet (Verbenaceae),botanical,prunier; les fruits de la taille d’une petite olive deviennent noirs lorsqu’ils sont mûrs
 SN000266,put,LX000258,PUT [998],998,,,,mettre; poser
 SN000267,heat,LX000259,HEAT [612],612,,,,chauffage
 SN000268,tree,LX000260,TREE [906],906,,,botanical,arbre
@@ -315,7 +315,7 @@ SN000313,fifteen,LX000304,FIFTEEN [1709],1709,,,,quinze
 SN000314,eleven,LX000305,ELEVEN [1706],1706,,,,onze
 SN000315,"small red insect, lives in the fields; e.g. in the field of groundnuts, causes no known damage",LX000306,,,,,,petit insecte rouge qu’on trouve dans les champs d’arachides; aucun dégât connu
 SN000316,a variety of groundnuts commonly sold at the markets,LX000306,,,,,,"variété d’arachides vendues au marché; (voir 'ùrná', terme générique pour “arachides”)"
-SN000317,medicine,LX000307,MEDICINE [1372],1372,7f0c9c85e0d39ff5591007e43388cf5f,,,médicaments; remède
+SN000317,medicine,LX000307,MEDICINE [1372],1372,40a7069719eebf672fa58fff4884ff52 ; 7f0c9c85e0d39ff5591007e43388cf5f ; abce9a99c3a20f6527e24e4563e2f80e,,,médicaments; remède
 SN000318,a kind of bush,LX000308,,,,"jatropha curcas, jatropha gossypiifolia",botanical,arbustre
 SN000319,slaughter,LX000309,SLAUGHTER [1796],1796,,,,égorger; couper la tête
 SN000320,the largest basket for transporting grains,LX000310,,,,,,"le plus grand des paniers avec lequel on transporte le produit de la récolte, que ce soit pour aller le piler ou pour le stocker"
@@ -323,21 +323,21 @@ SN000321,partridge,LX000311,,,,,ornithological,perdrix; francolin
 SN000322,fat; grease,LX000312,FAT (ORGANIC SUBSTANCE) [323],,,,,graisse
 SN000323,small bush (eaten by goats),LX000313,,,,,botanical,arbuste (appété par les chèvres)
 SN000324,cloud,LX000314,CLOUD [1489],1489,,,,nuage
-SN000325,a kind of tree; name used for two types of acacia tree,LX000315,,,05d12896b61f519dbf6cd97469cc8485,Acacia polyacantha; A. ehrenbergiana,botanical,espèce d'arbre; nom utilisé pour deux acacias
+SN000325,a kind of tree; name used for two types of acacia tree,LX000315,,,05d12896b61f519dbf6cd97469cc8485 ; 1f92b41ea382ba4fc8471e45c570e835 ; 44efb69d5acdcc7d4ed7c50206061275,Acacia polyacantha; A. ehrenbergiana,botanical,espèce d'arbre; nom utilisé pour deux acacias
 SN000326,monitor lizard; sub-adult; different from varan which is 'kúmbrà',LX000316,,,,,zoological,varan qui n’a pas encore atteint la taille adulte; différent de 'kúmbrà'
 SN000327,melon,LX000317,MELON [507],507,,,,melon
-SN000328,bed made from the trunk of Faidherbia (Acacia) albida,LX000318,,,8fa0ff2d5567fbdd722c586c89421c58,,,lit fait dans le tronc d’un Faidherbia
-SN000329,forge,LX000319,FORGE [288],288,fef4f2b98ddafa0bfdd500a25518eb70,,,forger
+SN000328,bed made from the trunk of Faidherbia (Acacia) albida,LX000318,,,8fa0ff2d5567fbdd722c586c89421c58 ; a30b59dc24d3aa73273f5941dc9c34fa ; c7721ef79a44d2673b5b46c76643d2d3,,,lit fait dans le tronc d’un Faidherbia
+SN000329,forge,LX000319,FORGE [288],288,3b79955bf9e502821000b71ff8943145 ; 4919ea6cc07758d10f80b7ee4b934ad3 ; fef4f2b98ddafa0bfdd500a25518eb70,,,forger
 SN000330,chase away!; to chase; hunt,LX000320,HUNT [1435],1435,,,,chasse!; fais partir!; chasser; aller à la chasse
 SN000331,telling stories,LX000321,,,,,,fait de raconter des histoires; invention
 SN000332,[second person singular object],LX000322,,,,,,
 SN000333,extension coding distal point of view of goal,LX000323,,,,,,extension qui encode le point de vue du but
 SN000334,begging,LX000324,,,,,,mendicité
-SN000335,a kind of tree,LX000325,,,93be6419bd3031ad1ecaac95b45f750f,Faidherbia (Acacia) albida,botanical,espèce d'arbre
+SN000335,a kind of tree,LX000325,,,5e7c702db38b6f42673f86e1e915362d ; 93be6419bd3031ad1ecaac95b45f750f ; f4e0a8732fb5ea4c777eed332071b3f9,Faidherbia (Acacia) albida,botanical,espèce d'arbre
 SN000336,an area with stagnant water,LX000326,,,,,,endroit couvert d’eau stagnante
 SN000337,group,LX000326,,,,,,groupe
 SN000338,wash something,LX000327,WASH [1453],1453,,,,laver quelque chose
-SN000339,melon plant,LX000328,,,54b76c73b4c5d3066047c1326b67979f,,botanical,pied de melon
+SN000339,melon plant,LX000328,,,2199657e1689dc4bd98feee004a83b86 ; 3571e091ac4415692cdf5fc40e25a491 ; 54b76c73b4c5d3066047c1326b67979f,,botanical,pied de melon
 SN000340,humor it!,LX000329,,,,,,moque-t'en!
 SN000341,laughter,LX000330,,,,,,le rire
 SN000342,laugh,LX000331,LAUGH [1355],1355,,,,rire
@@ -356,7 +356,7 @@ SN000354,thief,LX000343,THIEF [1160],1160,,,,voleur
 SN000355,theft,LX000344,,,,,,vol
 SN000356,old time,LX000345,,,,,,temps jadis; autrefois
 SN000357,unidentified grass,LX000346,,,,,botanical,herbe non identifiée
-SN000358,soursop tree,LX000347,,,f7371d84639f356eb29d95c0aab8f3a9,,botanical,corossolier
+SN000358,soursop tree,LX000347,,,506fae799f386db2e8173d5ad9c55fcd ; d7440fab86404daefaeb4a4441d42925 ; f7371d84639f356eb29d95c0aab8f3a9,,botanical,corossolier
 SN000359,stork,LX000348,,,,,ornithological,cignogne
 SN000360,tribal war,LX000349,,,,,,guerre tribale
 SN000361,unidentified grass,LX000350,,,,,botanical,herbe non identifiée
@@ -397,18 +397,18 @@ SN000395,measure; think; estimate; believe; identify,LX000384,MEASURE [1506],150
 SN000396,friend; buddy,LX000385,FRIEND [1325],1325,,,,ami; camarade
 SN000397,meeting,LX000386,,,,,,rencontre; réunion
 SN000398,a face to face meeting,LX000387,,,,,,rencontre face à face; face-à-face
-SN000399,wooden basket used as a chicken coop,LX000388,,,2f1f358fd00da99d966a4af322e62e72,,,corbeille en matière du bois utilisée comme poulailler
+SN000399,wooden basket used as a chicken coop,LX000388,,,1de2481732dbf01a52d3f21d84dc92dd ; 2f1f358fd00da99d966a4af322e62e72 ; 4ea0030c50d2e39da38c24720200652c,,,corbeille en matière du bois utilisée comme poulailler
 SN000400,small poultry farm,LX000389,,,,,,petite ferme avicole aere fait de tige
 SN000401,wasp,LX000390,WASP [1517],1517,,,,guepe
 SN000402,speak without object or addressee,LX000391,,,,,,parler sans objet ou parler tout seul
 SN000403,word; language,LX000392,WORD [1559] ; LANGUAGE [1307],,,,,parole; mot; langue
 SN000404,together,LX000393,TOGETHER [2482],2482,,,,ensemble
 SN000405,spear,LX000394,SPEAR [945],945,,,,lance
-SN000406,a tree that serves for the initation,LX000395,,,612b2478e1f067644322e6f476e399ed,,botanical,un arbre qui sert pour l'initation
+SN000406,a tree that serves for the initation,LX000395,,,385ab7ab6f806c2767a6d7fb1a6a75db ; 5591fbf1e7f983342afcf9fd178a1e48 ; 612b2478e1f067644322e6f476e399ed,,botanical,un arbre qui sert pour l'initation
 SN000407,people; population,LX000396,PEOPLE OR PERSON [2661],,,,,peuple; population
 SN000408,hunter,LX000397,HUNTER [1053],1053,,,,chasseur
 SN000409,a kind of beetle,LX000398,,,,Dytiscidae,entomological,dytique
-SN000410,cowry back ornament,LX000399,,,aadf16a5ca23ea5bc5c228053b14e84b,,,cauris portés aussi verticalement sur le dos
+SN000410,cowry back ornament,LX000399,,,1a5ccde8dd12d20437fa88fc62b9c60b ; 2d8a4bda74eb6db70ca4dba956772ad6 ; aadf16a5ca23ea5bc5c228053b14e84b,,,cauris portés aussi verticalement sur le dos
 SN000411,a thorny bush,LX000400,,,,,,arbuste épineux; de la famille de l’Acacia senegalensis
 SN000412,a kind of shrub; tree,LX000401,,,,"Ficus abutilifolia, globulosa",botanical,arbuste
 SN000413,team,LX000402,,,,,,un ensemble
@@ -425,8 +425,8 @@ SN000423,night (during the night),LX000412,NIGHT [1233],1233,,,,(au cours de la)
 SN000424,greet,LX000413,,,,,,saluer
 SN000425,bend,LX000414,BEND [2004],2004,,,,plier; plie!
 SN000426,wealth,LX000415,,,,,,richesse
-SN000427,white cowrie necklace worn by men and women,LX000416,,,c0aa4f5d918ed06efee3e4591c762f84,,,collier de cauris blancs porté par les hommes et les femmes
-SN000428,central hut in a compound where nobody sleeps; serves as a living room,LX000417,,,74340142792c7227b46ffb3435be74cf ; 681570e7ff28060d572b3f1599a3d588,,,case centrale d’une concession où personne ne dort; sert de pièce de réception
+SN000427,white cowrie necklace worn by men and women,LX000416,,,3eab11e2c4f1831847b4636b6901760f ; 9638c6d4fc66421804388bd66964ef6f ; c0aa4f5d918ed06efee3e4591c762f84,,,collier de cauris blancs porté par les hommes et les femmes
+SN000428,central hut in a compound where nobody sleeps; serves as a living room,LX000417,,,089b9984241fe400b115b4a30ede4b20 ; 2994fc0eb96092dd4c5111f88e9996fc ; 65ff21202607288bc6fdad6025548b12 ; 681570e7ff28060d572b3f1599a3d588 ; 74340142792c7227b46ffb3435be74cf ; aa85e82fa5de48325f65e78216ae3457,,,case centrale d’une concession où personne ne dort; sert de pièce de réception
 SN000429,antelope,LX000418,,,,,zoological,gazelle
 SN000430,a kind of beetle,LX000419,,,,,entomological,insecte coléoptère
 SN000431,a kind of shrub,LX000420,,,,Gardenia ternifolia,botanical,arbuste
@@ -435,7 +435,7 @@ SN000433,concave,LX000422,,,,,,concave
 SN000434,together,LX000423,TOGETHER [2482],2482,,,,ensemble
 SN000435,tell someone,LX000424,TELL [1711],1711,,,,dire a quelqu’un
 SN000436,hat made of silk or wool; used during the period of mourning and for the dance of the bull,LX000425,,,,,,chapeau fait de soie ou de laine
-SN000437,pestle,LX000426,PESTLE [225],225,66fbb26051e46ae68fa3c1e565ed80d4,,,pilon
+SN000437,pestle,LX000426,PESTLE [225],225,1d67b073f459f2bcbf5a8967a44565c1 ; 66fbb26051e46ae68fa3c1e565ed80d4 ; aa9dedde0ff7af9b582d096f9e43daed,,,pilon
 SN000438,frighten,LX000427,FRIGHTEN [252],252,,,,effrayer; faire peur
 SN000439,an unidentified shrub whose branches are planted in the initiation hut,LX000428,,,,,botanical,arbuste non identifié dont on plante les branches dans la case d’initiation appelée 'tská?àk'
 SN000440,vulture,LX000429,VULTURE [1185],1185,,,,voutoure
@@ -451,17 +451,17 @@ SN000449,still; also,LX000438,,,,,,encore; aussi
 SN000450,[male name],LX000439,,,,,,
 SN000451,barrier; fence,LX000440,FENCE [1690],1690,,,,barrière; clôture; jardin
 SN000452,cowshed; stable; corral,LX000441,STABLE [851],851,,,,étable; écurie; enclos à bétail
-SN000453,squirrel; a head-dress made from skin of a squirrel,LX000442,SQUIRREL [1628],1628,9df0c9eb3837d74dac9797bc232a6944,,,écureuil; couvre-chef en peau d’écureuil
+SN000453,squirrel; a head-dress made from skin of a squirrel,LX000442,SQUIRREL [1628],1628,7b1e5c4507f72d3e560fbfda7417bd87 ; 9df0c9eb3837d74dac9797bc232a6944 ; a6a1ba05ca7b516718f3f7c036f188ff,,,écureuil; couvre-chef en peau d’écureuil
 SN000454,large empty metal can thrown out,LX000443,,,,,,bidon métallique qu’on jette
 SN000455,advancement,LX000444,,,,,,avancement
 SN000456,open,LX000445,OPEN [1156],1156,,,,ouvrir
 SN000457,move in small steps; advance; draw back,LX000446,,,,,,se déplacer à petits pas; avancer; reculer
 SN000458,greet again,LX000447,,,,,,saluer de nouveau
-SN000459,lance,LX000448,,,a53fb11f46de5471965780b677adfd08,,,lance
-SN000460,ornament for the new born,LX000449,,,f5f07ef6f576bf6882cc6ff9d66b1086,,,parure portée par le nouveau-né
+SN000459,lance,LX000448,,,23e16fdf7a9e497e8be097cf33d1b696 ; a53fb11f46de5471965780b677adfd08 ; ee93f9612b56ba33ddda4df820972121,,,lance
+SN000460,ornament for the new born,LX000449,,,12d227a60b78b1adeca8a1e54485c665 ; 3b9fb77fd2aabe2bcb54ae0f52b56858 ; f5f07ef6f576bf6882cc6ff9d66b1086,,,parure portée par le nouveau-né
 SN000461,a type of couch grass,LX000450,,,,,botanical,sorte de chiendent
 SN000462,trim trees; bushes,LX000451,,,,,,tailler un arbre; un arbuste
-SN000463,woman's dance ornament worn below the knee,LX000452,,,373c2a94f309772b0cd1a5e30a071b59,,,parure féminine de danse; bande attachée légèrement en dessous du genou
+SN000463,woman's dance ornament worn below the knee,LX000452,,,373c2a94f309772b0cd1a5e30a071b59 ; 6d1759e893e733f992a75c942dccb0aa ; b94cab7ebfa7355b21999ef02668a1be,,,parure féminine de danse; bande attachée légèrement en dessous du genou
 SN000464,poverty-stricken,LX000453,,,,,,un miséreux; un pauvre
 SN000465,mendacity; lie,LX000454,,,,,,mendicité; mensonge
 SN000466,today,LX000455,TODAY [1283],1283,,,,aujourd'hui
@@ -470,7 +470,7 @@ SN000468,step back,LX000457,,,,,,recul
 SN000469,act of changing one's location,LX000458,,,,,,fait de se déplacer; de changer de place
 SN000470,granary,LX000459,,,,,,grenier
 SN000471,confront; to meet,LX000460,MEET [1831],1831,,,,affronter; rencontrer
-SN000472,an iron stick with a hook at the end to pick up meat from a pot,LX000461,,,22090513a0fc3fff552ad0b79abf9fa4,,,crochet en fer avec lequel on prend la viande dans la marmite
+SN000472,an iron stick with a hook at the end to pick up meat from a pot,LX000461,,,0b21f2636c91bbbb61bfec25b4a6531e ; 1ff2b1c018cbba200f081ed5e4dcb9fc ; 22090513a0fc3fff552ad0b79abf9fa4,,,crochet en fer avec lequel on prend la viande dans la marmite
 SN000473,a kind of bush,LX000462,,,,,botanical,arbuste non identifié
 SN000474,leaving a place; moving,LX000463,MOVE AWAY [229],,,,,émigration; déménagement
 SN000475,a type of mouse similar to vowl,LX000464,,,,,zoological,variété de rongeur qui vit en groupe et en sous-groupes
@@ -492,7 +492,7 @@ SN000490,ear,LX000479,EAR [1247],1247,,,,oreille
 SN000491,work,LX000480,WORK (ACTIVITY) [1086],,,,,travail
 SN000492,axe,LX000481,AXE [677],677,,,,hache
 SN000493,smith,LX000482,,,,,,forger; verser (un liquide)
-SN000494,forge,LX000483,FORGE [288],288,9874b172e068551ce24a052ed42cfbb5,,,forger; action de forger
+SN000494,forge,LX000483,FORGE [288],288,6ab6248476c646370665de35b470088e ; 79abfcbe1e9ae917c10c1bdaaed9efce ; 9874b172e068551ce24a052ed42cfbb5,,,forger; action de forger
 SN000495,tall,LX000484,TALL [711],711,,,,grand; long
 SN000496,pierce; launch,LX000485,PIERCE [398],398,,,,percer; lancer
 SN000497,activity of the blacksmith or related to the products of blacksmith which includes: forge; pour liquid in the fetish ceremonies; launch a weapon (made from iron),LX000486,,,,,,activité du forgeron qui inclut la forge; les libations dans les cérémonies aux fétiches; le lancer d’une arme (en fer): forger; faire une libation aux fétiches; lancer
@@ -568,7 +568,7 @@ SN000566,grandfather; grandmother; ancestor,LX000552,"GRANDMOTHER [1496] , GRAND
 SN000567,get sated,LX000553,,,,,,être rassasié
 SN000568,last year; lately,LX000554,LAST YEAR [514],,,,,année dernière; dernièrement
 SN000569,finish,LX000555,FINISH [1766],1766,,,,finir
-SN000570,pubic apron for a newly married girl made from plant tissues,LX000556,,,cc66aa96a9bf747b9ab3681d8cb2807c,,,cache-sexe en tissus de fibres végétales pour la nouvelle mariée
+SN000570,pubic apron for a newly married girl made from plant tissues,LX000556,,,5c4666a547475f5d2bb44b779337f27e ; 82b283932e4af4dad1d7b42708053ee9 ; cc66aa96a9bf747b9ab3681d8cb2807c,,,cache-sexe en tissus de fibres végétales pour la nouvelle mariée
 SN000571,end prematurely,LX000557,,,,,,finir trop tôt
 SN000572,be finished,LX000558,,,,,,être fini
 SN000573,end,LX000559,END (OF SPACE) [742],,,,,fin
@@ -611,7 +611,7 @@ SN000609,pepper,LX000594,PEPPER [1385],1385,,,,piment
 SN000610,a Christian,LX000595,,,,,,un chrétien
 SN000611,catch,LX000596,CATCH [702],702,,,,attraper
 SN000612,devour,LX000597,,,,,,dévorer
-SN000613,a V shaped branch of a tree; serves as tool in cutting thorny plants,LX000598,,,0cc2815b83e83d7a4801367f88159316,,,branche d’arbre taillée de façon à se terminer en V; fourche qui sert à ramasser les épineux
+SN000613,a V shaped branch of a tree; serves as tool in cutting thorny plants,LX000598,,,0cc2815b83e83d7a4801367f88159316 ; 7e59704b08dcccf85cf00f35e681f162 ; c85f2819f57361a103f9c039214c0392,,,branche d’arbre taillée de façon à se terminer en V; fourche qui sert à ramasser les épineux
 SN000614,catch and bring in,LX000599,,,,,,arrêter et faire entrer à l’intérieur
 SN000615,send away,LX000600,,,,,,renvoyer; divorcer
 SN000616,have returned; divorce,LX000601,,,,,,avoir renvoyé; avoir divorcé
@@ -626,7 +626,7 @@ SN000624,a kind of snake; madagascar tree boa or puff adder,LX000609,,,,,zoologi
 SN000625,iron,LX000610,IRON [621],621,,,,fer
 SN000626,grave,LX000611,GRAVE [1773],1773,,,,tombe
 SN000627,malediction,LX000612,,,,,,malédiction
-SN000628,fan,LX000613,FAN (OBJECT) [1971],,8cd750b2c1117ea110168d983fb8eed2,,,éventail
+SN000628,fan,LX000613,FAN (OBJECT) [1971],,8cd750b2c1117ea110168d983fb8eed2 ; b17e695bc582bdbb9326b31d3e52dc0f ; e65e81924b729a8d2a2f7f3219ae5b9d,,,éventail
 SN000629,face,LX000614,FACE [1560],1560,,,,visage
 SN000630,a herbacious plant,LX000615,,,,,,plante herbacée
 SN000631,newborn,LX000616,,,,,,nouveau né
@@ -641,11 +641,11 @@ SN000639,anything; anywhere,LX000622,,,,,,n'importe où
 SN000640,anybody,LX000623,,,,,,n'importe qui
 SN000641,walking in wasteland; bush,LX000624,,,,,,fait d’errer dans un lieu inhabité; en brousse
 SN000642,small animal,LX000625,,,,,,petit animal
-SN000643,small calabash for drinking,LX000626,,,b202224b574f2fcfcc13eaaa56c28b0c,,,petite calebasse pour boire
+SN000643,small calabash for drinking,LX000626,,,29b7cb8f4ad40a58141a834b70c5a182 ; 4a020772d7767363764f6ea9f073ea25 ; b202224b574f2fcfcc13eaaa56c28b0c,,,petite calebasse pour boire
 SN000644,money,LX000627,MONEY [1559],1559,,,,argent
 SN000645,"scatter/chase away (people or animals, not inanimate objects)",LX000628,,,,,,"disperser/chasser (des personnes ou des animaux, mais pas des objets)"
 SN000646,walking in wasteland,LX000629,,,,,,macher; errer; passer par un lieu inhabité/désert
-SN000647,a hill composed of large boulders,LX000630,,,97f6f5ed4c816968ce8ac9a1dc9c6e29,,,colline formée de gros blocs de pierre arrondis
+SN000647,a hill composed of large boulders,LX000630,,,4ba654c86e2a0dcb4c00b418f1825200 ; 97f6f5ed4c816968ce8ac9a1dc9c6e29 ; b35075d9a1a8b516f3b0128df9edde76,,,colline formée de gros blocs de pierre arrondis
 SN000648,fail; refuse,LX000631,REFUSE [49],49,,,,rater; échouer; refuser
 SN000649,black kite,LX000632,,,,,ornithological,milan noir
 SN000650,bottle,LX000633,BOTTLE [1321],1321,,,,bouteille
@@ -713,7 +713,7 @@ SN000711,help,LX000692,HELP [1897],1897,,,,aide
 SN000712,help,LX000693,HELP [1897],1897,,,,aider
 SN000713,help; help!,LX000694,HELP [1897],1897,,,,aide!; aider
 SN000714,little,LX000695,,,,,,un peu
-SN000715,a big flat stone which can serve as a table or a place of rest for people,LX000696,,,db4641dc0bada5773aa539f111c88bc0,,,grande dalle en pierre qui peut servir de table ou de lieu de repos
+SN000715,a big flat stone which can serve as a table or a place of rest for people,LX000696,,,1c08e4763d10f73dc2bfc18b55ae7461 ; 83f73a4d5c41c4c2eb32fc58dc0d39d4 ; db4641dc0bada5773aa539f111c88bc0,,,grande dalle en pierre qui peut servir de table ou de lieu de repos
 SN000716,different,LX000697,DIFFERENT [2504],2504,,,,différent
 SN000717,variant of 'kwá' calabash; dish,LX000698,DISH [481],481,,,,calebasse; plat
 SN000718,only,LX000699,ONLY [1580],1580,,,,seulement
@@ -764,10 +764,10 @@ SN000762,leave; to go out,LX000740,LEAVE [1752],1752,,,,partir; sortir
 SN000763,"small calabash for drinking (water, home made beer)",LX000741,,,,,,"petite calebasse pour boire (eau, bière)"
 SN000764,dig and go up,LX000742,,,,,,déterrer et monter
 SN000765,dig and bring,LX000743,,,,,,déterrer et apporter
-SN000766,man’s dance ceremonial dress,LX000744,,,9578791c6737ddf180c4d2606680660c,,,habit masculin pour la danse ou pour une cérémonie
-SN000767,valley; river; ravine,LX000745,RIVER [666] ; VALLEY [921],,1b767af31701b04d1c632007803af3e2,,,vallée; rivière; ravin
+SN000766,man’s dance ceremonial dress,LX000744,,,4e0dcee4fc3ec38d3bdff7422ede634f ; 9578791c6737ddf180c4d2606680660c ; ab4c9d3954c57896d89de2f96204a566,,,habit masculin pour la danse ou pour une cérémonie
+SN000767,valley; river; ravine,LX000745,RIVER [666] ; VALLEY [921],,1b767af31701b04d1c632007803af3e2 ; bc6fd89344b010d7515d5087ee10707f ; e3c0ed6910fc041383bec1031968c915,,,vallée; rivière; ravin
 SN000768,school,LX000746,SCHOOL [673],673,,,,école
-SN000769,aloe vera,LX000747,,,8da65da4f2cea0cd2717a2d3132f262a,,botanical,l'aloès
+SN000769,aloe vera,LX000747,,,8da65da4f2cea0cd2717a2d3132f262a ; a0bf802c7bfdfd95573ac5e34ed14a11 ; d61d0a5af097d8e46d2e63601175ee21,,botanical,l'aloès
 SN000770,put in soil,LX000748,,,,,,enterrer
 SN000771,come in,LX000749,,,,,,entrer
 SN000772,lemon tree or fruit,LX000750,,,,,,citronnier; citron
@@ -776,7 +776,7 @@ SN000774,fight,LX000752,,,,,,combat; bagarre
 SN000775,Market at Berek (a part of Tourou),LX000753,,,,,,marché de Berek (quartier de Tourou)
 SN000776,beer market,LX000754,,,,,,marché à la bière
 SN000777,turn the soil,LX000755,,,,,,piocher; tourner la terre
-SN000778,kitchen space,LX000756,,,afbae026a1adab40ad7a9bba8f5909d6,,,cuisine (lieu où l’on prépare les repas)
+SN000778,kitchen space,LX000756,,,93cf61d25b6ea57d1d07b2c4f9fe8f46 ; af408596906091044ee1c371d294d6ec ; afbae026a1adab40ad7a9bba8f5909d6,,,cuisine (lieu où l’on prépare les repas)
 SN000779,be able,LX000757,BE ABLE [972],,,,,pouvoir; être capable
 SN000780,be able,LX000758,BE ABLE [972],,,,,pouvoir
 SN000781,sky; the heavens,LX000759,,,,,,ciel; cieux
@@ -822,7 +822,7 @@ SN000820,"unidentified plant whose leaves, grilled and powdered, are used to mak
 SN000821,chief,LX000798,CHIEFTAIN [301],301,,,,chef
 SN000822,queen termites,LX000799,,,,,entomological,reine de termites
 SN000823,town in Nigeria,mitsika,,,,,,ville du nigeria
-SN000824,couch grass,LX000800,,,9711d66296de2b060265351b0d6e86cd,Elymus repens,botanical,chien dent
+SN000824,couch grass,LX000800,,,82595295a72d1ea7d6fcffa7d7e97b75 ; 85b6339ce17402aa742144c806802036 ; 9711d66296de2b060265351b0d6e86cd,Elymus repens,botanical,chien dent
 SN000825,anus; bottom; buttocks; roots,LX000801,ANUS [1935] ; ROOT [670] ; BOTTOM [690],,,,,anus; fesses; cul; fond; racines
 SN000826,genre; quality,LX000802,,,,,,genre; qualité
 SN000827,squeeze; wring; twist,LX000803,SQUEEZE [1414],1414,,,,tordre; torsader; serrer
@@ -954,7 +954,7 @@ SN000952,a variety of long criquet,LX000927,,,,,entomological,criquet de grande 
 SN000953,"a variety of small black snake, about 50 cm long",LX000928,,,,Typhlops,zoological,petit serpent noir d’une cinquante cm de long
 SN000954,exist,LX000929,,,,,,exister
 SN000955,at home,LX000930,HOME [2406],2406,,,,chez soi
-SN000956,wives of a single man,LX000931,,,d6f0736f0ce250b5ce2a33faca2bb4ec,,,coépouses d’un homme
+SN000956,wives of a single man,LX000931,,,c82a6fae7de617f04e46daaabfdd95ba ; cb57e3d83217726bd6188fb879db11f6 ; d6f0736f0ce250b5ce2a33faca2bb4ec,,,coépouses d’un homme
 SN000957,entrepreneurial women,LX000932,,,,,,femmes entreprenantes
 SN000958,ask forgiveness (original meaning); pray; applaud; beg; literally: beat hand,LX000933,PRAY [24],24,,,,applaudir; mendier; supplier
 SN000959,seven,LX000934,SEVEN [1704],1704,,,,sept
@@ -1015,7 +1015,7 @@ SN001013,"little, few",LX000987,,,,,,peu
 SN001014,large earth worm,LX000988,,,,,entomological,gros ver de terre de couleur blanche
 SN001015,large-leaved rock fig,LX000989,,,,Ficus abutilifolia,botanical,espèce d'arbre
 SN001016,praying mantis,LX000990,,,,,entomological,mante religieuse
-SN001017,necklace,LX000991,NECKLACE [1961],1961,9e18ecdff938bdec7c3004574b0cefa9,,,collier de cauris porte au cou
+SN001017,necklace,LX000991,NECKLACE [1961],1961,646c9c3c8f8f482ddc2d37d20671531b ; 9e18ecdff938bdec7c3004574b0cefa9 ; cdafedfc7446316276dda2c238c20e04,,,collier de cauris porte au cou
 SN001018,hold; close; keep,LX000992,HOLD OR TAKE [2104] ; KEEP [1477],,,,,"tenir; fermer; garder; tendre (un piège, une barrière)"
 SN001019,preposition 'for',LX000993,,,,,,preposition 'pour'
 SN001020,[normative modality marker],LX000993,,,,,,[marqueur de modalité normative]
@@ -1028,7 +1028,7 @@ SN001026,camel,LX000999,CAMEL [1871],1871,,,,dromadaire
 SN001027,driver ants,LX001000,,,,,entomological,fourmis processionnaires
 SN001028,end of initiation ceremony,LX001001,,,,,,manifestation marquant la fin de la cérémonie de l’initiation
 SN001029,past time; old times,LX001002,,,,,,temps passé; jadis
-SN001030,mouse trap,LX001003,,,ba39ad85330c4e1ef91f521fe3e7954b,,,piège à souris
+SN001030,mouse trap,LX001003,,,4c83764d1a173095cf9386f10b374e4b ; ae37b306e6245c490ed419feb90932c1 ; ba39ad85330c4e1ef91f521fe3e7954b,,,piège à souris
 SN001031,scream of distress,LX001004,,,,,,cri de détresse
 SN001032,Christ’s Thorn jujube,LX001005,,,,Ziziphus spina-christi,botanical,jujubier
 SN001033,neck,LX001006,NECK [1333],1333,,,,cou
@@ -1051,12 +1051,12 @@ SN001049,heart,LX001022,,,,,,cœur
 SN001050,anger,LX001022,HEART [1223] ; ANGER [82],,,,,colère
 SN001051,search,LX001023,LOOK FOR [1468],,,,,recherche
 SN001052,white,LX001024,WHITE [1335],1335,,,,blanc
-SN001053,nimtree,LX001025,,,3d6c251230b6e11918f8d94bb281d23f,Azadrichta indica,botanical,margousier
+SN001053,nimtree,LX001025,,,3d6c251230b6e11918f8d94bb281d23f ; 50eaa5f199fcc9c8f7336b22876e9e27 ; 89685c8ed3e601765aa4d43310304338,Azadrichta indica,botanical,margousier
 SN001054,agricultural field products (not animals),LX001026,,,,,,produits agricoles (excluant les animaux)
 SN001055,mislead; cheat,LX001027,BETRAY [1902],1902,,,,être induit en erreur; se tromper
 SN001056,reward; gift,LX001028,,,,,,récompense; cadeau
 SN001057,white man; boss,LX001029,,,,,,Blanc; Européen
-SN001058,metal slug used as a source for the making of iron tools,LX001030,,,4e78f758cf75e1e7bee85af863d782ea,,,"loupe de fer à partir de laquelle on fabrique des houes, des faucilles, des fers de lances"
+SN001058,metal slug used as a source for the making of iron tools,LX001030,,,440d56770214cc002efc4cd992a6dfc4 ; 4e78f758cf75e1e7bee85af863d782ea ; e611e7096d1f019c3900e300c5037e9b,,,"loupe de fer à partir de laquelle on fabrique des houes, des faucilles, des fers de lances"
 SN001059,firewood (unlike 'xàsú’ú' cannot be used for construction),LX001031,FIREWOOD [10],10,,,,"bois de feu (à la différence de 'xàsú’ú', ne peut s’employer pour la construction)"
 SN001060,serpent (generic),LX001032,SNAKE [730],730,,,zoological,serpent (terme générique)
 SN001061,why,LX001033,WHY [1270],1270,,,,pourquoi
@@ -1077,7 +1077,7 @@ SN001075,pour on,LX001047,,,,,,verser sur
 SN001076,having poured,LX001048,,,,,,avoir versé
 SN001077,pour,LX001049,POUR [1487],1487,,,,verser
 SN001078,pour on oneself,LX001050,,,,,,porter beaucoup (habits) sur soi; avoir bu
-SN001079,hut,LX001051,HUT [1678],1678,a70a078b67f47204bd5130e48e40b4ef,,,case
+SN001079,hut,LX001051,HUT [1678],1678,0166be6845a6ee4a8a3f238ee41b9597 ; 1a53eb4316dae4da12d5dd53927aef54 ; a70a078b67f47204bd5130e48e40b4ef,,,case
 SN001080,break; kill,LX001052,BREAK (CLEAVE) [2558],,,,,casser; concasser; tuer
 SN001081,detach; pay; untie; disconnect; break,LX001053,,,,,,détacher; payer; délier; débrancher; briser
 SN001082,sacrifice,LX001053,SACRIFICE [1103] ; PAY [718],,,,,sacrifier
@@ -1091,11 +1091,11 @@ SN001089,leopard,LX001060,LEOPARD [1139],1139,,,zoological,panthere; léopard
 SN001090,hyena (literally: shit leopard),LX001061,HYENA [1799],1799,,,zoological,hyène (littéralement: léopard des excréments)
 SN001091,moth,LX001062,,,,,entomological,papillon de nuit
 SN001092,stone,LX001063,STONE OR ROCK [2125],,,,,pierre
-SN001093,"pálà stone, 'dzù': hit, hammer",LX001064,HAMMER [1481],1481,4a81cfbd55d1dbeb591252d686e88139,,,marteau
+SN001093,"pálà stone, 'dzù': hit, hammer",LX001064,HAMMER [1481],1481,4a81cfbd55d1dbeb591252d686e88139 ; 876be68fee17ed8aa2b7b0f66a3d9623 ; c2c305c881d5619e96879a58f7e8f861,,,marteau
 SN001094,ice,LX001065,ICE [617],617,,,,glace
 SN001095,"story, tale",LX001066,STORY [2060],2060,,,,"histoire, conte"
-SN001096,"male pubic apron, used to be made from leather",LX001067,,,aef78cbc2b49a409f2079413939cee67,,,"cache-sexe masculin, généralement en cuir"
-SN001097,hoe,LX001068,HOE [284],284,d42304208df166f545b3b7e207f1e2f9,,,houe
+SN001096,"male pubic apron, used to be made from leather",LX001067,,,41e44f920e81ce7f687df55f670f328e ; 45096e0b4ed3c9267a4481b156774733 ; aef78cbc2b49a409f2079413939cee67,,,"cache-sexe masculin, généralement en cuir"
+SN001097,hoe,LX001068,HOE [284],284,23fa711baddfd39e3a888f10e38d7619 ; ab7eaec0cfea61894f9e716969ec63ca ; d42304208df166f545b3b7e207f1e2f9,,,houe
 SN001098,search,LX001069,,,,,,recherche
 SN001099,"search (for a thing that was lost, at home, in the field,...)",LX001070,LOOK FOR [1468],,,,,"chercher (quelque chose qui était perdu, chez soi, au champ,...)"
 SN001100,repair!; fit!,LX001071,,,,,,repare!; arrange!
@@ -1121,7 +1121,7 @@ SN001119,night,LX001090,NIGHT [1233],1233,,,,nuit
 SN001120,"unidentified hard tree, as hard as ebony, resistant to termites, used to make walking sticks, war sticks",LX001091,,,,,botanical,"arbre à bois dur, comparable à l’ébène, qui sert à faire des cannes et des massues"
 SN001121,lion,LX001092,,,,,,lion
 SN001122,the largest hammer in the smithy,LX001092,,,,,,le plus gros des marteaux à la forge
-SN001123,king,LX001092,LION [1386] ; KING [1508],,c56d13b0622f68e72771b876f6c37971,,,roi
+SN001123,king,LX001092,LION [1386] ; KING [1508],,2ed351a75a16360cda64b294225ad3ca ; 9cd861876941a4cdf79ce5ac487630ec ; c56d13b0622f68e72771b876f6c37971,,,roi
 SN001124,rot (about many things),LX001093,,,,,,pourrir (plusieurs choses)
 SN001125,epidemic death,LX001094,,,,,,mort des suites d’une épidémie
 SN001126,perish; rot,LX001095,,,,,,périr; pourrir
@@ -1132,7 +1132,7 @@ SN001130,normal,LX001099,,,,,,normal
 SN001131,animals,LX001100,ANIMAL [619],619,,,,animaux; bêtes
 SN001132,copulation; prostitution,LX001101,,,,,,acte sexuel; prostitution
 SN001133,rope made from 'ráxbúá ngrá',LX001102,,,,,,corde faite de 'ráxbúá ngrá'
-SN001134,a plant similar to hibiscus,LX001103,,,857c93ab48b19b93937e35582d1649e6,,botanical,plante qui ressemble à l’Hibiscus cannabinus
+SN001134,a plant similar to hibiscus,LX001103,,,857c93ab48b19b93937e35582d1649e6 ; a2bc7d471d7d776b86a62cf0ce5df7e5 ; ad687e5bbfe50b1e3803d67d05a240f7,,botanical,plante qui ressemble à l’Hibiscus cannabinus
 SN001135,hunt,LX001104,HUNT [1435],1435,,,,chasser
 SN001136,hunt,LX001105,,,,,,chasse
 SN001137,insulte,LX001106,,,,,,insulte
@@ -1184,14 +1184,14 @@ SN001182,drink a part of something,LX001150,,,,,,boire une partie de
 SN001183,come!,LX001151,,,,,,viens!
 SN001184,he drank and went away,LX001152,,,,,,il a bu et il est parti
 SN001185,clay pot for sauce,LX001153,,,,,,casserole pour la sauce
-SN001186,saving,LX001153,,,0a1a6124b4fd46f5d905b745d059233a,,,épargne
+SN001186,saving,LX001153,,,0a1a6124b4fd46f5d905b745d059233a ; 2d179182705f590125ee1a478f2fe79e ; fb79bb134164bd086e4112d7a0773f03,,,épargne
 SN001187,drink and come back,LX001154,,,,,,boire et revenir
 SN001188,putting something,LX001155,,,,,,action de mettre quelque chose dans
 SN001189,drinkable,LX001156,,,,,,buvable
 SN001190,sugar,LX001157,SUGAR [862],862,,,,sucre
 SN001191,silhouette; shadow; soul,LX001158,SHADE [1388] ; SOUL [811],,,,,silhouette; ombre; âme
 SN001192,roast; grill,LX001159,ROAST (SOMETHING) [1962],,,,,rôtir; griller
-SN001193,pole to which domestic animals are attached in a coral,LX001160,,,cba6203dc77535310db29b5c6907eddc,,,piquet auquel on attache les animaux dans l’enclos à bétail
+SN001193,pole to which domestic animals are attached in a coral,LX001160,,,0ec8d80862b22bf3afb60b6e87cd2709 ; 432bcb271d3b9c7af635b9b623b5ed69 ; cba6203dc77535310db29b5c6907eddc,,,piquet auquel on attache les animaux dans l’enclos à bétail
 SN001194,a type of dry grass used to build fences,LX001161,,,,,botanical,graminée servant à tresser les panneaux de paille
 SN001195,come in,LX001162,,,,,,viens dedans
 SN001196,nenuphar (literally: 'it drinks water'),LX001163,,,,,botanical,nénuphar (littéralement: 'il boit l’eau')
@@ -1249,8 +1249,8 @@ SN001247,libation ceremony; recovery,LX001214,,,,,,sacrifice de libations; recou
 SN001248,collect; recover; gather,LX001215,GATHER [7],7,,,,collecter; ramasser; recouvrer
 SN001249,"a room reserved for traditional cult, only among people who have undergone intitiation",LX001216,,,,,,"pièce réservée au culte traditionel, uniquement chez les initiés"
 SN001250,metal bracelet,LX001217,,,,,,bracelet en metal porté généralement par les femmes
-SN001251,bracelet for twins or for a parent of twins,LX001218,,,bd29af6a3b183bee6f9663eb944d8b05,,,bracelet pour les jumeau ou pour parents de jumeaux
-SN001252,a bracelet made for the sixth child or for a parent who had a sixth child,LX001219,,,120b73a064c16dd7f226a8dcc0748384,,,bracelet fabriqué pour un sixième enfant ou pour un parent qui a eu un sixième enfant
+SN001251,bracelet for twins or for a parent of twins,LX001218,,,52f9daf48379e68a064cce82ab4e29e1 ; bd29af6a3b183bee6f9663eb944d8b05 ; d10b39c1ee306ff6d948b6604ab5f32d,,,bracelet pour les jumeau ou pour parents de jumeaux
+SN001252,a bracelet made for the sixth child or for a parent who had a sixth child,LX001219,,,0f5afab2c4a751702a30cc4a489272b8 ; 120b73a064c16dd7f226a8dcc0748384 ; f0710a304df16f96f6a714fb346dd62a,,,bracelet fabriqué pour un sixième enfant ou pour un parent qui a eu un sixième enfant
 SN001253,become,LX001220,BECOME [1990],1990,,,,devenir
 SN001254,designate; name,LX001221,,,,,,nommer; désigner; appeler
 SN001255,codes previous mention,LX001222,,,,,,"code le fait d’avoir mentionné précédemment; ce, cet (dont on a déjà parlé)"
@@ -1310,17 +1310,17 @@ SN001308,pull out,LX001275,PULL OUT [2325],,,,,creuser; tirer la corde; arracher
 SN001309,"fetch from one pot and put into another, or fetch and go down",LX001276,,,,,,"transvaser d’un canari dans l’autre, ou verser et descendre"
 SN001310,one,LX001277,ONE [1493],1493,,,,un
 SN001311,female hip ornament made from cowrie,LX001278,,,,,,"parure féminine en cauris, portée autour des reins"
-SN001312,basket,LX001279,BASKET [1539],1539,2f49094775fa9dea6f29555d12d3f17e,,,panier
+SN001312,basket,LX001279,BASKET [1539],1539,2f49094775fa9dea6f29555d12d3f17e ; 60432a3509f884c1a6a863fd8439a37e ; a734ccbd222f4b1a96fa0071178eb548,,,panier
 SN001313,powder of couchgrass,LX001280,,,,,,poudre de chiendent
 SN001314,hibiscus,LX001281,,,,,botanical,hibiscus
 SN001315,learn,LX001282,LEARN [504],504,,,,apprendre
 SN001316,pomegranate,LX001283,,,,Punica granatum,botanical,grenadier
 SN001317,fetch and bring,LX001284,,,,,,aller chercher et apporter
-SN001318,fig tree,LX001285,,,f189f27f6e47d23895fbd3ed2c39d0b2,ficus polita,botanical,figuier
+SN001318,fig tree,LX001285,,,72be6433d4d88c6fb5f3ac10f9f197cc ; 8c5688c837ba0246ef8de59040af1fbf ; f189f27f6e47d23895fbd3ed2c39d0b2,ficus polita,botanical,figuier
 SN001319,shake,LX001286,SHAKE [1909],1909,,,,secouer
 SN001320,never,LX001287,NEVER [1656],1656,,,,jamais
 SN001321,referring to sunset; [ideophone],LX001288,,,,,,ideophone relatif au coucher du soleil
-SN001322,"silk hat worn when there is tribal war or a serious event, e.g. mourning",LX001289,,,3b6eff5b234aad5488e121fce36aa19f,,,"chapeau en soie, porté en cas de guerre tribale ou de malheur (décès, grave problème, etc.)"
+SN001322,"silk hat worn when there is tribal war or a serious event, e.g. mourning",LX001289,,,3b6eff5b234aad5488e121fce36aa19f ; 5dfa572838242497f39254d102328c56 ; cc9b06353b665f9b25c00a04a10dbf37,,,"chapeau en soie, porté en cas de guerre tribale ou de malheur (décès, grave problème, etc.)"
 SN001323,sharpen,LX001290,SHARPEN (SOMETHING) [251],,,,,aiguiser
 SN001324,"small empty metal can (of sardines, tomatoes, etc) thrown out",LX001291,,,,,,"petite boîte de conserves vide (sardines à l’huile, concentré de tomate) qu’on jette à la poubelle"
 SN001325,big drum,LX001292,,,,,,gros tambour
@@ -1406,11 +1406,11 @@ SN001404,light a fire,LX001371,LIGHT (IGNITE) [737],,,,,allumer un feu
 SN001405,eggplant,LX001372,AUBERGINE [1146],1146,,,,aubergine
 SN001406,unidentified plant,LX001373,,,,,botanical,plante non identifiée
 SN001407,beans,LX001374,BEAN [832],832,,,,haricot
-SN001408,red niebe beans,LX001375,,,542ba695d5ca8b55ec08d7f56a7ec078,,botanical,niebbé de couleur rouge
+SN001408,red niebe beans,LX001375,,,542ba695d5ca8b55ec08d7f56a7ec078 ; b63353d42e5aa90102ed7e57e601606f ; ce0dbc14645816adc9d3375f6b96ba74,,botanical,niebbé de couleur rouge
 SN001409,red-leaved fig,LX001376,,,,Ficus ingens,botanical,espèce d'arbre
 SN001410,lighting,LX001377,,,,,,allumage
 SN001411,jumping,LX001378,,,,,,sautillement
-SN001412,"an ornamental rope carried by men, starting at the right arm",LX001379,,,b5af26f856ebb856ac1376b605ef7edb,,,longue corde décorative portée en bandoulière par les hommes
+SN001412,"an ornamental rope carried by men, starting at the right arm",LX001379,,,b10c53ef049d65829a05e57c54f703c0 ; b5af26f856ebb856ac1376b605ef7edb ; f740d0b20e1c08307377ae7cf8ed4f38,,,longue corde décorative portée en bandoulière par les hommes
 SN001413,small; young (about animals),LX001380,SMALL (NOT TALL) [2484] ; YOUNG [1207],,,,,petit; jeune (pour un animal)
 SN001414,sift,LX001381,,,,,,vanner
 SN001415,python,LX001382,PYTHON [1563],1563,,,zoological,python
@@ -1432,7 +1432,7 @@ SN001430,ceiling arranged to serve as granary,LX001397,,,,,,plafon amenagé pour
 SN001431,mouth; edge,LX001398,MOUTH [674],674,,,,"bouche; bord (d’une natte, etc.)"
 SN001432,fight,LX001399,FIGHT [1423],1423,,,,lutter
 SN001433,fight,LX001400,,,,,,lutte
-SN001434,large pot,LX001401,,,8ee6771c0aebd2bca5031b43dddf42ad,,,"grand canari pour conserver l’eau, la farine, les restes de repas pour les enfants, ou pour préparer la bière"
+SN001434,large pot,LX001401,,,0aa8d3f57918e44bf1513830c4ba4cc8 ; 8ee6771c0aebd2bca5031b43dddf42ad ; c18b835a258c63f66a82055e3ede6262,,,"grand canari pour conserver l’eau, la farine, les restes de repas pour les enfants, ou pour préparer la bière"
 SN001435,competition,LX001402,,,,,,compétition
 SN001436,lapidate!,LX001403,,,,,,lapide!
 SN001437,kill,LX001404,KILL [1417],1417,,,,tuer
@@ -1441,7 +1441,7 @@ SN001439,type of couch grass,LX001406,,,,,botanical,variété du chien dent
 SN001440,a pot used as beehive,LX001407,,,,,,poterie utilisée comme ruche pour élever des abeilles
 SN001441,they made the traditional competition,LX001408,,,,,,ils ont fait une compétition traditionélle
 SN001442,take out,LX001409,,,,,,faire sortir
-SN001443,small cultivated grain,LX001410,,,8c5c286ac999de7b3112df6c5277ded3,,botanical,"mil pénicillaire ou petit mil, appelé localement ‘fonio’"
+SN001443,small cultivated grain,LX001410,,,80f13b63a58e10c0efdd8d87a1f3c51c ; 8c0f6a269431170f98c0f83acf85a3ed ; 8c5c286ac999de7b3112df6c5277ded3,,botanical,"mil pénicillaire ou petit mil, appelé localement ‘fonio’"
 SN001444,door; entrance,LX001411,DOOR [1567],1567,,,,porte d’entré
 SN001445,according,LX001412,,,,,,selon; d'après
 SN001446,sand,LX001413,SAND [671],671,,,,sable
@@ -1459,7 +1459,7 @@ SN001457,big-bellied,LX001424,,,,,,qui a un gros ventre
 SN001458,a variety of acacia,LX001425,,,,Acacia erythrocalyx genre nilotica,botanical,variété d’acacia
 SN001459,a kind of tree,LX001426,,,,acacia erythrocalyx,botanical,espèce d'arbre
 SN001460,brush; polish,LX001427,SWEEP [230],230,,,,brosser; polir
-SN001461,"Hdi person, people",LX001428,PEOPLE OR PERSON [2661],,05a9fc719621fc71d99153b0ede7873b,,ethnonyme,Hdi
+SN001461,"Hdi person, people",LX001428,PEOPLE OR PERSON [2661],,05a9fc719621fc71d99153b0ede7873b ; 093ac21be95059c2dec0233c599a83ba ; d289b85d19f9bd0e6d362f6d294350d5,,ethnonyme,Hdi
 SN001462,[third person plural subject],LX001429,,,,,,
 SN001463,tiredness,LX001430,,,,,,fatigue
 SN001464,name,LX001431,NAME [1405],1405,,,,nom
@@ -1469,7 +1469,7 @@ SN001467,three,LX001434,THREE [492],492,,,,trois
 SN001468,thirty,LX001435,THIRTY [1715],1715,,,,trente
 SN001469,gathering,LX001436,,,,,,ramassage
 SN001470,gather,LX001437,GATHER [7],7,,,,ramasser
-SN001471,pot for gravy,LX001438,,,6755af9e4b6cff40cc1a5ddc32c1a7e2,,,poterie à sauce
+SN001471,pot for gravy,LX001438,,,0b2b6045550eb6e9ea70cb34ed5ba445 ; 1503e5fb9da546f9d096a3d41a3a6278 ; 6755af9e4b6cff40cc1a5ddc32c1a7e2,,,poterie à sauce
 SN001472,slaughter,LX001439,SLAUGHTER [1796],1796,,,,égorger
 SN001473,flour (of any grains),LX001440,FLOUR [1594],1594,,,,farine (de tout grain)
 SN001474,chew; masticate,LX001441,CHEW [321],321,,,,mâcher; mastiquer; chiquer
@@ -1484,7 +1484,7 @@ SN001482,truth,LX001449,TRUTH [1638],1638,,,,vérité
 SN001483,true,LX001450,CORRECT (RIGHT) [1725],,,,,vrai
 SN001484,run; escape,LX001451,FLEE [956],956,,,,courir; échapper; éviter; écarter
 SN001485,run,LX001452,RUN [1519],1519,,,,courir
-SN001486,an unidentified plant,LX001453,,,08753227917eee8065beec3bc7a36387,,botanical,plante
+SN001486,an unidentified plant,LX001453,,,08753227917eee8065beec3bc7a36387 ; efef95c97730fdad19fcf4b37cf6e294 ; f9702bf66aebf556669ba36b9196a9a7,,botanical,plante
 SN001487,unidentified plant with viscouse grains,LX001454,,,,,botanical,plante non identifiée dont les graines sont très visqueuses
 SN001488,until,LX001455,,,,,,jusqu’à
 SN001489,[nominal plural marker],LX001456,,,,,,
@@ -1505,7 +1505,7 @@ SN001503,amusement; culture,LX001470,,,,,,amusement; culture
 SN001504,pity,LX001471,PITY [1141],1141,,,,pitié
 SN001505,a kind of beetle,LX001472,,,,Callosobruchus maculatus,entomological,insecte; bruche
 SN001506,evening,LX001473,EVENING [1629],1629,,,,soir
-SN001507,"pin; ornament made from cowrie, worn on the neck",LX001474,PIN [64],64,adfe30d77279b3528118875c8237615c,,,barrette de cauris porté au cou
+SN001507,"pin; ornament made from cowrie, worn on the neck",LX001474,PIN [64],64,668a25d9139c5b590a14b4a4d2bc746b ; adfe30d77279b3528118875c8237615c ; d183a8db691f0a130b8409f7165d2969,,,barrette de cauris porté au cou
 SN001508,back,LX001475,BACK [1291],1291,,,,dos; le derrière
 SN001509,pot,LX001476,POT [1462],1462,,,,marmite; poterie
 SN001510,spirit of a demon,LX001477,,,,,,esprit d’une entité malfaisante
@@ -1514,8 +1514,8 @@ SN001512,pot for making sacrifices for twins,LX001479,,,,,,casserole pour faire 
 SN001513,pot for libations,LX001480,,,,,,poterie à libations
 SN001514,weak; fragile,LX001481,WEAK [1601],1601,,,,faible; fragile
 SN001515,mad; silly person,LX001482,MAD [1899],1899,,,,fou; un idiot; un sot
-SN001516,a kind of tree,LX001483,,,229ff4ee05399862170bb7cb04f555ab,"Euphorbia kamerunica, paganorum, poissonii",botanical,espèce d'arbre
-SN001517,unidentified plant,LX001484,,,f7d1928f52dd98faebc362a7b7671f79,,botanical,plante non identifiée
+SN001516,a kind of tree,LX001483,,,229ff4ee05399862170bb7cb04f555ab ; 3234e9f1fa0ef4eb72969e0cd9925f1b ; 73043c3bfc82ef239bab00c8f6c6b814,"Euphorbia kamerunica, paganorum, poissonii",botanical,espèce d'arbre
+SN001517,unidentified plant,LX001484,,,109d3604a81f2926723ab5ec842f9629 ; 5fa59f761848e62ba941e2d83674e0ca ; f7d1928f52dd98faebc362a7b7671f79,,botanical,plante non identifiée
 SN001518,sleep,LX001485,SLEEP [1585],1585,,,,dormir
 SN001519,sleep!,LX001486,,,,,,dors!
 SN001520,lying down; sleep,LX001487,,,,,,le fait d’être couché; le sommeil
@@ -1551,7 +1551,7 @@ SN001549,[copula],LX001516,,,,,,
 SN001550,[demonstrative],LX001517,,,,,,
 SN001551,give birth,LX001518,GIVE BIRTH [1195],,,,,accoucher de; donner naissance à
 SN001552,white sorghum,LX001519,,,,,,mil blanc
-SN001553,a cowrie ornament,LX001520,,,ac38712384d200d6f70d906ae1449537,,,parure en cauris avec une perle au milieu
+SN001553,a cowrie ornament,LX001520,,,5dacf40a61f06d8f9089e4fc798f106b ; 943bf09f4b0ae677b6fba4190b6803df ; ac38712384d200d6f70d906ae1449537,,,parure en cauris avec une perle au milieu
 SN001554,[negation marker],LX001521,,,,,,[marque de négation]; 'ne doit pas'
 SN001555,give me!,LX001522,,,,,,donne moi!
 SN001556,intelligent,LX001523,,,,,,intelligent; doué de sagesse
@@ -1584,7 +1584,7 @@ SN001582,fear,LX001549,,,,,,peur
 SN001583,spear,LX001550,SPEAR [945],945,,,,lance
 SN001584,help,LX001551,HELP [1897],1897,,,,aider
 SN001585,answer,LX001552,ANSWER [1275],1275,,,,réponse
-SN001586,a ceiling storage space for agricultural products,LX001553,,,a2ff109abf32bdc221fc3f36e3028fe6,,,espace amenagé sur le plafond pour conserver les produits agricols
+SN001586,a ceiling storage space for agricultural products,LX001553,,,5af18c7fafae5d96ac93e2c096916b97 ; 96c579efea542fa29fe3f5a5f2bb3727 ; a2ff109abf32bdc221fc3f36e3028fe6,,,espace amenagé sur le plafond pour conserver les produits agricols
 SN001587,start,LX001554,BEGIN [1806],1806,,,,commencer
 SN001588,unplug,LX001555,,,,,,déboucher
 SN001589,start,LX001556,BEGIN [1806],1806,,,,commencer
@@ -1600,7 +1600,7 @@ SN001598,unidentified tree,LX001565,,,,,botanical,arbre non identifié
 SN001599,back entrance,LX001566,,,,,,entrée arrière; muret de derrière la maison; mur
 SN001600,witchweed,LX001567,,,,striga gesnerioides,botanical,herbe des sorcières
 SN001601,straw mat,LX001568,MAT [195],195,,,,natte en paille
-SN001602,whistle made from a horn,LX001569,,,3bae9c4341fd9fb319f83726f6f6a2b1,,,sifflet en corne d’antilope
+SN001602,whistle made from a horn,LX001569,,,3bae9c4341fd9fb319f83726f6f6a2b1 ; 725bba7dfd165e02b196575b969f5ffa ; eb56b555560cae15a58f081f35143618,,,sifflet en corne d’antilope
 SN001603,perhaps,LX001570,PERHAPS [2278],2278,,,,peut-être
 SN001604,une voix fine,LX001571,,,,,,voix aigu
 SN001605,"law, order",LX001572,LAW [1062],1062,,,,"loi, ordre"
@@ -1609,7 +1609,7 @@ SN001607,"talk, spoil",LX001574,SPEAK [1623],1623,,,,"parler, abîmer"
 SN001608,often,LX001575,OFTEN [1852],1852,,,,souvent
 SN001609,often; afterwards,LX001576,OFTEN [1852],1852,,,,souvent; après
 SN001610,before; [complementizer],LX001577,BEFORE [1882],1882,,,,avant; d’habitude
-SN001611,date palm,LX001578,,,11d72d0648c1ce59fbb78c420df53263,,botanical,palmier dattier
+SN001611,date palm,LX001578,,,11d72d0648c1ce59fbb78c420df53263 ; 142abd83dfee5874e4cc9b197cf15164 ; 805ac09377be7cb4f7265505f9f19a7e,,botanical,palmier dattier
 SN001612,latecomer,LX001579,,,,,,retardataire
 SN001613,hunt,LX001580,HUNT [1435],1435,,,,chasse
 SN001614,bat,LX001581,BAT [1793],1793,,,zoological,chauve-souris
@@ -1629,12 +1629,12 @@ SN001627,he ate and went away,LX001594,,,,,,il a mangé et est parti
 SN001628,eat and come here,LX001595,,,,,,manger et venir ici
 SN001629,eat and come,LX001596,,,,,,manger et venir
 SN001630,right (side),LX001597,RIGHT [1019],1019,,,,droit
-SN001631,rope to hold objects,LX001598,,,2374ed4f9aedbeba57df7a4020788232,,,corde tendue sur laquelle on suspend des objets
+SN001631,rope to hold objects,LX001598,,,1dc268e963a3af8612969f1939d4f613 ; 2374ed4f9aedbeba57df7a4020788232 ; 73dad1ce4d8727465aeb9a9c4a4e2a37,,,corde tendue sur laquelle on suspend des objets
 SN001632,he ate and came,LX001599,,,,,,il a mangé et il est venu
 SN001633,current,LX001600,,,,,,courant; coullée d’eau
-SN001634,shield,LX001601,SHIELD [1064],1064,72a91227fdb9aa73bfe80b05e3fc885f,,,bouclier
+SN001634,shield,LX001601,SHIELD [1064],1064,6b01a37a9ef3ac0b92494b18b3668599 ; 72a91227fdb9aa73bfe80b05e3fc885f ; a8655188db88b9be0a3355e7f43723d1,,,bouclier
 SN001635,"myriapode; black, about 15cm long, 1cm in diameter, round, legs under the body",LX001602,,,,,zoological,scolopendre noir d’environ 15 cm de long et 1 cm de diamètre
-SN001636,fly-swatter,LX001603,,,48bfaaf43aa151049d1a29cc0f17c158,,,chasse-mouches
+SN001636,fly-swatter,LX001603,,,16b921e9ad4bd50d94cb117fcbec5d75 ; 1a152daaf547bc94a6fa46857a5b02aa ; 48bfaaf43aa151049d1a29cc0f17c158,,,chasse-mouches
 SN001637,time,LX001604,TIME [892],892,,,,temps; période
 SN001638,germinated guinea corn,LX001605,,,,,,mil germé
 SN001639,mythical king of animals,LX001606,,,,,,mythique roi des animaux
@@ -1643,7 +1643,7 @@ SN001641,eat many times over,LX001608,,,,,,remanger plusieurs fois
 SN001642,carved knife used in dancing ceremonies,LX001609,,,,,,couteau de danse incurvé
 SN001643,curved knife as dancing instrument,LX001610,,,,,,accessoire de danse (sabre)
 SN001644,eat again,LX001611,,,,,,manger de nouveau
-SN001645,"a kind of plant, used for dyeing skins",LX001612,,,3dc5e1b954c98fab261d16b53b433e16,,botanical,plante utilizé pour teinture de peau
+SN001645,"a kind of plant, used for dyeing skins",LX001612,,,3dc5e1b954c98fab261d16b53b433e16 ; 81a569755f8e5bd2b149535b31ef23c1 ; b7aa5dbc19baf0a401a2f1b80427b9bf,,botanical,plante utilizé pour teinture de peau
 SN001646,forget,LX001613,FORGET [1523],1523,,,,oublier
 SN001647,eat everything and finish,LX001614,,,,,,tout manger et tout terminer
 SN001648,gloss,LX001614,,,,,,limer
@@ -1684,7 +1684,7 @@ SN001682,beauty,LX001648,,,,,,beauté
 SN001683,ground-nut,LX001649,,,,,botanical,arachide
 SN001684,a variety of groundnut,LX001650,,,,,botanical,variété d’arachide
 SN001685,"wild potatoes, very small, unpleasant taste",LX001651,,,,,botanical,"pomme de terre sauvage, très petite, au goût désagréable"
-SN001686,chickpea,LX001652,,,ad6e8bdd6b72b4ec126ec1a4e2a7d0ac,,,pois de terre
+SN001686,chickpea,LX001652,,,598ce7ada1086f76ee416835a58341c8 ; ad6e8bdd6b72b4ec126ec1a4e2a7d0ac ; df2292dd20897e902d2c69781d79493c,,,pois de terre
 SN001687,or,LX001653,OR [1014],1014,,,,ou
 SN001688,eyes,LX001654,EYE [1248],1248,,,,yeux
 SN001689,blood,LX001655,BLOOD [946],946,,,,sang
@@ -1701,5 +1701,5 @@ SN001699,milk,LX001665,MILK [635],635,,,,lait
 SN001700,fat; milk of a cow,LX001666,FAT (FOR NOURISHMENT) [2095],,,,,gras; graisse; lait de vache
 SN001701,stalks used to make quiver,LX001667,,,,,,tige qui sert à fabriquer le carquois
 SN001702,plant,LX001668,PLANT (VEGETATION) [653],,,,botanical,plante
-SN001703,stem of an arrow,LX001669,,,bc79199eeb5130615e8cad96fc2e30e7,,,hampe de flèche
+SN001703,stem of an arrow,LX001669,,,5db43b94373549d498740ac4f17d386f ; bc79199eeb5130615e8cad96fc2e30e7 ; bccec09b867690c7eaaf7f708f30e5a8,,,hampe de flèche
 SN001704,evergreen tree,LX001670,,,,"Anogeissus leiocarpus, bouleau d’Afrique)",botanical,arbre toujours vert

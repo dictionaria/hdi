@@ -2,88 +2,88 @@ ID,Language_ID,Headword,Part_Of_Speech,Comment,Comment_French,Entry_IDs,Media_ID
 -a-,xed,-a-,gram,"inserted after the first consonant of the verbal root, codes plurality of the object, plurality of the intransitive subject, or plurality of the event","insérée après la première consonne de la racine verbale, encode la pluralité de l’objet, la pluralité du sujet intransitif ou la pluralité de l’événement",,
 LX000001,xed,bə̀rzlà,v unsp,,,,
 LX000002,xed,bə̀rzlà-kú,vn,,,,
-LX000003,xed,bgə̀,n,,,,2ab512ceffb19ac210343abdd0c8fdb5
-LX000004,xed,bgìnì,n,,,,70fb493d22a1d9031b471dda8557b8a1
+LX000003,xed,bgə̀,n,,,,15c3b449975f88f0e500006fad9f7c7f ; 2ab512ceffb19ac210343abdd0c8fdb5
+LX000004,xed,bgìnì,n,,,,70fb493d22a1d9031b471dda8557b8a1 ; f74193706db9700a3a64b3045a4fc418
 LX000005,xed,ɓlà,v.tr,transitive only,,,
-LX000006,xed,ɓl-ú-ɓlà,v,,,,b1e3e5ce4687f958c0c9baac3efc3b5c
-LX000007,xed,ɓl-í-ɗí-m-ɓlà,v.tr,,,,5dd137a060776460c44d277bd112ece8
-LX000008,xed,blàházà,n,,,,90834ed3921e1772813bea76581fd6cf
-LX000009,xed,blèkwí,n,,,,e5bf89523152e08d888da5352cb64fbc
-LX000010,xed,ɓl-í-n-ɓlà,v,,,,995b11be7ade4091c4d65b7a13817bc8
-LX000011,xed,ɓl-íŋ-ɓlà,v.tr,,,,390a6a8d9521bc048fe3f1bcb20771d5
-LX000012,xed,ɓlíŋɓlà,v,,,,862acd78533472b5cc30b4b8784ab36f
-LX000013,xed,ɓlèví,n,,,,884482c668d0f82d216b760fc5f47c17
-LX000014,xed,ɓlèvìzíŋ,n,,,,4c761152fc62080af567a42154469045
-LX000015,xed,brá,n,,,,e289fe9b0f20f7d0deb338100941258e
-LX000016,xed,ɓxà,v.intr,,,,8222947176e9394997099a6580d68321
-LX000017,xed,bzlèghwà,n,,,,0f55c2b4f5ce6fccdc73a3652fabc70f
-LX000018,xed,bà,v.tr,,,,e337477d2e943d983a465034d1b0d642
+LX000006,xed,ɓl-ú-ɓlà,v,,,,a73d360c54cd4bd600a644a0e617b665 ; b1e3e5ce4687f958c0c9baac3efc3b5c
+LX000007,xed,ɓl-í-ɗí-m-ɓlà,v.tr,,,,5dd137a060776460c44d277bd112ece8 ; e86480911bbc61b19d74a084c9a64da8
+LX000008,xed,blàházà,n,,,,90834ed3921e1772813bea76581fd6cf ; c43737e568d488650a36c03ca5e42b63
+LX000009,xed,blèkwí,n,,,,b36c7e50e4041ae49cf47a445ece9793 ; e5bf89523152e08d888da5352cb64fbc
+LX000010,xed,ɓl-í-n-ɓlà,v,,,,995b11be7ade4091c4d65b7a13817bc8 ; a21b54103297410e72af47bbffed89b3
+LX000011,xed,ɓl-íŋ-ɓlà,v.tr,,,,10aaeb20eaadfe497da8654d4ec2b71e ; 390a6a8d9521bc048fe3f1bcb20771d5
+LX000012,xed,ɓlíŋɓlà,v,,,,6d4c99691850b2729bec3461895b584f ; 862acd78533472b5cc30b4b8784ab36f
+LX000013,xed,ɓlèví,n,,,,7856da6549d71b112d21f6c95c3a99bc ; 884482c668d0f82d216b760fc5f47c17
+LX000014,xed,ɓlèvìzíŋ,n,,,,4c761152fc62080af567a42154469045 ; 7902f9d2e853a3cd5d37f5bb6f7340e9
+LX000015,xed,brá,n,,,,4d8621d4a358afe3439b17f79384aeed ; e289fe9b0f20f7d0deb338100941258e
+LX000016,xed,ɓxà,v.intr,,,,195155af431cebf5bb956e3d0cf0f105 ; 8222947176e9394997099a6580d68321
+LX000017,xed,bzlèghwà,n,,,,0f55c2b4f5ce6fccdc73a3652fabc70f ; 62636a62717a61a5ec586b05ba8d97e4
+LX000018,xed,bà,v.tr,,,,1838ca53736891748df2c41387ccacfa ; e337477d2e943d983a465034d1b0d642
 LX000019,xed,bá,conj,,,,
 LX000020,xed,ɓá,gram,,,,
-LX000021,xed,bàbàlá,n,,,,d6dfcd30452b6ab3fc9fe759d9db4788
-LX000022,xed,ɓáɓàx,n,,,,7d297c302db6a1fda83504b557d4ee2d
-LX000023,xed,bádzá,v unsp,Variant: ɓádzá,,,4ccbe698afe17e9b298185c38f8a8e01
-LX000024,xed,ɓádzá,v unsp,,,,d998b03f69411e2779c11fc7d45c1b6d
-LX000025,xed,bàdzàgà,n,,,,bdcf1d59b02206e5dc8f40d79df01df2
+LX000021,xed,bàbàlá,n,,,,d6dfcd30452b6ab3fc9fe759d9db4788 ; e199944ebdb66e84b6b94acbdb9f9a35
+LX000022,xed,ɓáɓàx,n,,,,7d297c302db6a1fda83504b557d4ee2d ; f51664a439fae940ad8aec2db73bf177
+LX000023,xed,bádzá,v unsp,Variant: ɓádzá,,,4ccbe698afe17e9b298185c38f8a8e01 ; be77480622614d6dd563a125c1890a2a
+LX000024,xed,ɓádzá,v unsp,,,,d3486028cf4e5797f932a01f3a1965b0 ; d998b03f69411e2779c11fc7d45c1b6d
+LX000025,xed,bàdzàgà,n,,,,6e8b5cc363d69e44c8e6ab31ddf8170b ; bdcf1d59b02206e5dc8f40d79df01df2
 LX000026,xed,búɗá,n,,,,
-LX000027,xed,bàɗú,n,,,,42fe7d3fb4d60e3130b937c3092f4b83
-LX000028,xed,ɓìdá,n,,,,2092d5e0670c699b2de0340e88169bd7
-LX000029,xed,bìdìrwísà,n,,,,19841683e3b60bdcc1692a32d8c83ace
+LX000027,xed,bàɗú,n,,,,42fe7d3fb4d60e3130b937c3092f4b83 ; 6f39dd7334d2edad5815d6ac92bf7565
+LX000028,xed,ɓìdá,n,,,,2092d5e0670c699b2de0340e88169bd7 ; c7c31461675f72c2e2bc9027410067b9
+LX000029,xed,bìdìrwísà,n,,,,19841683e3b60bdcc1692a32d8c83ace ; adeaf41a8be9844c42bb8c28e31207de
 LX000030,xed,bághá,v.intr,,,,
-LX000031,xed,bághákú,vn,,,,8615297e8e1c70234aab2feecea249c4
-LX000032,xed,búkwá,v unsp,,,,56bc5ec2f8b032b3c4456240cb6b9e61
+LX000031,xed,bághákú,vn,,,,8615297e8e1c70234aab2feecea249c4 ; b6d60fe3d32c81671b721063b4fdf8e5
+LX000032,xed,búkwá,v unsp,,,,270c60081f7db1d1c0d8b1c49952cb66 ; 56bc5ec2f8b032b3c4456240cb6b9e61
 LX000033,xed,búkwá,vn,,,,
-LX000034,xed,búkwá-f-búkwá,v,,,,5b332e1a69e830f33bcb4107d38d5c41
-LX000035,xed,bùkwá'à,n,,,,28fef7fc6cbd117a384b6baa648107ec
+LX000034,xed,búkwá-f-búkwá,v,,,,5b332e1a69e830f33bcb4107d38d5c41 ; c5e5234e6a264de992640b2e57270365
+LX000035,xed,bùkwá'à,n,,,,28fef7fc6cbd117a384b6baa648107ec ; 3fed8b2d5b703b5a28feac937f2dfcc5
 LX000036,xed,bèkúlá,n,,,,
-LX000037,xed,ɓálá,n,,,,1ea4a33bfc76c78c44a32b4c7548d112
+LX000037,xed,ɓálá,n,,,,1ea4a33bfc76c78c44a32b4c7548d112 ; 973ca35ca9c4b9df0c5e390391954865
 LX000038,xed,bà-n-bà,v,,,,
-LX000039,xed,ɓángàl,n,,,,28d8f561babb28ea54c7224183a8f084
-LX000040,xed,búnà,n,there is no separate name for the upper grinding stone,,,0d7c8b6e70c0901fd9f3047b79c179a7
+LX000039,xed,ɓángàl,n,,,,28d8f561babb28ea54c7224183a8f084 ; e5a67d6b832100b736c7248c5ba66e91
+LX000040,xed,búnà,n,there is no separate name for the upper grinding stone,,,0d7c8b6e70c0901fd9f3047b79c179a7 ; 523b069824e6ce86c7cd849a0b79c396
 LX000041,xed,bà-ná-f-bà,v,,,,
-LX000042,xed,ɓàràká,v,,,,3356bbf6e8ffc8d1c4e12eb83913298d
-LX000043,xed,ɓàsá,v,,,,fc68c0deb413677216fe725039c5da69
-LX000044,xed,ɓáts,adv,,,,932952b16371d597cf69585c3fc6b961
-LX000045,xed,bátá mákwà,v,,,,12aeb2141a90ec57bf3a24fac36dd4a0
-LX000046,xed,ɓézdà,v unsp,,,,5283fa77091794e1b98fd314c16ba62e
+LX000042,xed,ɓàràká,v,,,,3356bbf6e8ffc8d1c4e12eb83913298d ; 9378477a81ae563064f32224576fc5dc
+LX000043,xed,ɓàsá,v,,,,e0df5571b3dd6a1466a87131b6e8fa65 ; fc68c0deb413677216fe725039c5da69
+LX000044,xed,ɓáts,adv,,,,755cb37dc65222be45b2b6cefe7d614a ; 932952b16371d597cf69585c3fc6b961
+LX000045,xed,bátá mákwà,v,,,,12aeb2141a90ec57bf3a24fac36dd4a0 ; fcad022cea7d94a66cbfbec4670865fc
+LX000046,xed,ɓézdà,v unsp,,,,433ea7060276da92c9bc0aa35c928002 ; 5283fa77091794e1b98fd314c16ba62e
 LX000047,xed,bézlá,v.tr,,,,
-LX000048,xed,bízì,n,,,,506ebf34089009dea8f325d0d45af5cc
+LX000048,xed,bízì,n,,,,506ebf34089009dea8f325d0d45af5cc ; b5aa16bdea5a1766a3e91771c3625e21
 LX000049,xed,də́blə́m,n,,,,
 LX000050,xed,də̀ɗə̀m,n,,,,
-LX000051,xed,də̀ɗàkú,vn,,,,9f7c383541a72ea5c34bb66f41d86491
+LX000051,xed,də̀ɗàkú,vn,,,,9f7c383541a72ea5c34bb66f41d86491 ; aafd1445c95012b5548df641470441d6
 LX000052,xed,ɗə̀ghwán,n,,,,
-LX000053,xed,də̀ŋ,n,,,,726c7673a433025b9a4aa16f86a043e7
-LX000054,xed,də́r,adv,,,,5185b51e28c1b6c2368e6340bb74c87f
-LX000055,xed,də̀r,adv,,,,b57be15a5df040b938368ae32ff729dc
-LX000056,xed,də́rmə́k,num,,,,aac1c7fb5677dc742ba7cb8a752d1adb
+LX000053,xed,də̀ŋ,n,,,,4b3d9023302a2fe0bc84a4bd8961de42 ; 726c7673a433025b9a4aa16f86a043e7
+LX000054,xed,də́r,adv,,,,5185b51e28c1b6c2368e6340bb74c87f ; fe83f0e4a8b9c7831b475872b5f72aa3
+LX000055,xed,də̀r,adv,,,,1774e8a4b16c57e2293435eb26764b59 ; b57be15a5df040b938368ae32ff729dc
+LX000056,xed,də́rmə́k,num,,,,5a22e503c07dc98bcc3bf244121889f4 ; aac1c7fb5677dc742ba7cb8a752d1adb
 LX000057,xed,də̀rmùk,num,,,,
 LX000058,xed,də̀rmùk xìs,num,,,,
-LX000059,xed,də́rŋə́zl,adj,,,,0dbfabcb8f880f1287aadd774b66f787
-LX000060,xed,də̀ʼár,n,,,,5ca0a9200ec6fcf741dc0bd3cc1bc75b
+LX000059,xed,də́rŋə́zl,adj,,,,0dbfabcb8f880f1287aadd774b66f787 ; 573e2694a73ea4775973dfc33895e93a
+LX000060,xed,də̀ʼár,n,,,,5414cf27dff0932ced259d881bf93d81 ; 5ca0a9200ec6fcf741dc0bd3cc1bc75b
 LX000061,xed,ɗghwáná,adj,,,,
 LX000062,xed,ɗghá,n,,,,
 LX000063,xed,ɗghá mblám,n,The function of ɗghá mblám can be acquired through inheritance or learning. They do not make iron products nor do they touch corpses. One can marry the daughter of 'ɗghá mblám'.,La fonction peut être acquise par héritage ou par apprentissage. Cette catégorie de forgerons ne travaille pas le fer et ne touche pas les cadavres. On peut épouser leurs filles.,,
 LX000064,xed,ɗghá mbúzlá,n,There is no intermarriage between ɗghá mbúzlá and the rest of the population. The function of ɗghá mbúzlá is transmitted through inheritance,Il n’y a pas d’intermariage entre lui et le reste de la population. Sa fonction est héréditaire.,,
 LX000065,xed,dghàɗú,vn,,,,
 LX000066,xed,dghàɗá,v,,,,
-LX000067,xed,dgà,v unsp,,,,2c6819bb3e83960dfa78abb925a02535
+LX000067,xed,dgà,v unsp,,,,2c6819bb3e83960dfa78abb925a02535 ; 76fefa784120de2c7f5b853527e3e8ec
 LX000068,xed,ɗgú,vn,,,,
 LX000069,xed,ɗgá,v,,,,
-LX000070,xed,dlékwèkwér,n,,,,70bef035ea1de1d4c6629f6db94e7a4a
-LX000071,xed,dmá,v.intr,,,,8a80525e472a6a38194e870521603a06
+LX000070,xed,dlékwèkwér,n,,,,70bef035ea1de1d4c6629f6db94e7a4a ; f280f49c8842d665a1f00a0094fdfc2d
+LX000071,xed,dmá,v.intr,,,,8a80525e472a6a38194e870521603a06 ; bdc22dfb99a87573d13727c5f6f44d1e
 LX000072,xed,dmákú,vn,,,,
-LX000073,xed,doghwvízìk,n,,,,4aa2ac1176de4d5639e4ff8d07f28ee9
-LX000074,xed,drə̀f,n,,,,7cb896bf1a8ebc1b744eb9e2e9719b86
-LX000075,xed,drá,v.tr,,,,6571859c88e0da10449b5748892ca92d
-LX000076,xed,drà,n,,,,9c0b4e58aeb853a518d88086fe9a009e
-LX000077,xed,drék,adj,,,,6681dd8547cbf8d40b871fb78285f7c7
-LX000078,xed,drákú,vn,,,,83ea11dcf5c47da0cd70af3808bf63f3
-LX000079,xed,drám,n,,,,f4501e17e40757ec7dfe2b293db56c83
-LX000080,xed,drìzí’w,n,,,,4e33f4433adc83392709a47c73ce99a1
+LX000073,xed,doghwvízìk,n,,,,09c8a327a24995c1260eab16d9bc67ef ; 4aa2ac1176de4d5639e4ff8d07f28ee9
+LX000074,xed,drə̀f,n,,,,7cb896bf1a8ebc1b744eb9e2e9719b86 ; a04e14378a8abf9bddb854c64e50b503
+LX000075,xed,drá,v.tr,,,,6571859c88e0da10449b5748892ca92d ; 9987c549c993fd77207de7dc70781bc0
+LX000076,xed,drà,n,,,,8f9935c5172378e940f8253aeae6c6c5 ; 9c0b4e58aeb853a518d88086fe9a009e
+LX000077,xed,drék,adj,,,,6681dd8547cbf8d40b871fb78285f7c7 ; c2c9a066f6e21119d9acb23dcb30d181
+LX000078,xed,drákú,vn,,,,540718867f6c18fb18cf3c648ec3baf2 ; 83ea11dcf5c47da0cd70af3808bf63f3
+LX000079,xed,drám,n,,,,43df72fa76ee222d9de9b42454573eed ; f4501e17e40757ec7dfe2b293db56c83
+LX000080,xed,drìzí’w,n,,,,4e33f4433adc83392709a47c73ce99a1 ; 4ebc37c743a59dc60061c8b748a51d9b
 dukwa,xed,dukwa,np,,,,
-LX000081,xed,dvù,n,,,,6a44954ca085d2f7e1cf9566d7f37f55
+LX000081,xed,dvù,n,,,,6a44954ca085d2f7e1cf9566d7f37f55 ; 8f799b40014c579c9f38d3152828d64f
 LX000082,xed,dvà,v unsp,,,,
-LX000083,xed,dvá,adj,,,,fc5a506f37803a5cdd303cd5e4e30faa
+LX000083,xed,dvá,adj,,,,9ace3f05d470e1c0dd98f8bcc31d1a1a ; fc5a506f37803a5cdd303cd5e4e30faa
 LX000084,xed,ɗvú,n,,,,
 LX000085,xed,ɗvá,v,,,,
 LX000086,xed,ɗwàk,n,,,,
@@ -104,7 +104,7 @@ LX000098,xed,dzugú,vn,,,,
 LX000099,xed,dzvú,n,,,,
 LX000100,xed,dzwíɗà,v,,,,
 LX000101,xed,dzà,v.tr,when a person is the object the verb takes source extension 'u',"quand l’objet du verbe est une personne, le verbe prend une extension de provenance 'u'",,
-LX000102,xed,dzà,v.tr,see also 'jà',,,53ca10e37366f77b0207f1867dd4c057
+LX000102,xed,dzà,v.tr,see also 'jà',,,042265122faa1e811ccea26cb43cbdc5 ; 53ca10e37366f77b0207f1867dd4c057
 LX000103,xed,dzáɓá,n,,,,
 LX000104,xed,dzáɓà,v.tr,"these defenses are never physical, have no material form, the person who has such a defense is believed to be immune to attacks by knife, axe, etc.","Cette protection n’est jamais de nature matérielle, la personne qui en est dotée est réputée à l’abri des attaques à l’arme blanche",,
 LX000105,xed,dzáɓà tá skwì,n,,,,
@@ -145,7 +145,7 @@ LX000139,xed,dzáw’á,n,,,,
 LX000140,xed,dzàxú,vn,,,,
 LX000141,xed,dzàxá,v.tr,,,,
 LX000142,xed,dzàxáŋàl,n,,,,
-LX000143,xed,dz-ày,v.tr,,,,d523673e9c9a3f62c865c1f5762a0081
+LX000143,xed,dz-ày,v.tr,,,,b54214283f35012881b5862a1754dd72 ; d523673e9c9a3f62c865c1f5762a0081
 LX000144,xed,dzàzlày,n,,,,
 LX000145,xed,dzà’á,n,,,,
 LX000146,xed,dzà’á,other,,,,
@@ -161,16 +161,16 @@ LX000155,xed,dá,prep,to; from; used with inherently locative complements,à; de
 LX000156,xed,dá,prep,,,,
 LX000157,xed,dé,adv,,,,
 LX000158,xed,-ɗá,pron,,,,
-LX000159,xed,dì stá,prep,,,,7cc20ee3c904e48ffa0ef4e6a87d7146
-LX000160,xed,díɓ tghà,n,,,,fdc7df7e49a9454795bf6525cdcde679
-LX000161,xed,dàbbrà,n,,,,ddd2bacd029a32c04a645850891a2d33
-LX000162,xed,dàɓí,n,,,,15243c4225df7804dd46b35b46e926b2
-LX000163,xed,d-ù-dà,v,,,,9d207c8d535fc8c10b600178b5fa51cb
-LX000164,xed,dàdá,n,,,,09f72be6d06c29f7d5495abf0fc410b6
-LX000165,xed,dì-dà,prep,,,,dbdf93f96d0999327521930a78a48d19
+LX000159,xed,dì stá,prep,,,,7cc20ee3c904e48ffa0ef4e6a87d7146 ; a4dbb6be4dc312babe79eb07159d2125
+LX000160,xed,díɓ tghà,n,,,,d4105484fe185d07ac7fc79ff54bbcd4 ; fdc7df7e49a9454795bf6525cdcde679
+LX000161,xed,dàbbrà,n,,,,78390f4c1599d06d4a01edee108d39ad ; ddd2bacd029a32c04a645850891a2d33
+LX000162,xed,dàɓí,n,,,,15243c4225df7804dd46b35b46e926b2 ; fff00fbf76a7f86656aa9f26cc25539a
+LX000163,xed,d-ù-dà,v,,,,9d207c8d535fc8c10b600178b5fa51cb ; c30136c7ea8a6fe7f858405f4d2a8bb9
+LX000164,xed,dàdá,n,,,,09f72be6d06c29f7d5495abf0fc410b6 ; 1c4c79e0d8b7594f6400a3ce1b37801b
+LX000165,xed,dì-dà,prep,,,,7b99234b3466858a0c5d615150e53a60 ; dbdf93f96d0999327521930a78a48d19
 LX000166,xed,dà-dà,v,,,,
-LX000167,xed,dǝ́ɗà,v,,,,215b80e1d210a730e00d9ca4b345da15
-LX000168,xed,dàɗúwì,n,,,,e9ddfc0b3eaf3d1030571265f7b043ba
+LX000167,xed,dǝ́ɗà,v,,,,215b80e1d210a730e00d9ca4b345da15 ; e70e40601cb6b95f731d547aded057ad
+LX000168,xed,dàɗúwì,n,,,,2f86a855971a15d9afe1c8e8f85d18e3 ; e9ddfc0b3eaf3d1030571265f7b043ba
 LX000169,xed,ɗàfá,n,,,,
 LX000170,xed,ɗífà,v unsp,,,,
 LX000171,xed,ɗífá,np,,,,
@@ -178,58 +178,58 @@ LX000172,xed,ɗàfá lkùvák,n,,,,
 LX000173,xed,ɗàfá vàɡhú,n,,,,
 LX000174,xed,ɗàfá vàɡhú,n,,,,
 LX000175,xed,ɗífá-kù,vn,,,,
-LX000176,xed,dèghwdéghw,n,,,,94e8730de736e58bd3a99888bca36964
-LX000177,xed,dúghwrúk,n,,,,14f84a3d1d4ec3a2ee60431f28b79a24
+LX000176,xed,dèghwdéghw,n,,,,94e8730de736e58bd3a99888bca36964 ; a8c650182277d04e826d8595dd9d85e6
+LX000177,xed,dúghwrúk,n,,,,14f84a3d1d4ec3a2ee60431f28b79a24 ; 73affed83ed46521e0e963c48e8db753
 LX000178,xed,dòghwvízìk,n,,,,
-LX000179,xed,dàghwzàlà,n,,,,18dad761614c64ebd81e68302ca16ad7
-LX000180,xed,dùghwzùlà kúkù,n,,,,4fa40002cb236c0689c5b8c75d2d0658
+LX000179,xed,dàghwzàlà,n,,,,18dad761614c64ebd81e68302ca16ad7 ; f2f2ecd7f03b640e460dc4ce1481276b
+LX000180,xed,dùghwzùlà kúkù,n,,,,4fa40002cb236c0689c5b8c75d2d0658 ; 58818219a56ff7aba399496a31e96f49
 LX000181,xed,ɗùghwánà,n,,,,
 LX000182,xed,ɗùghwánà,vn,,,,
 LX000183,xed,ɗùghwáná wà,v,,,,
-LX000184,xed,dà-ghá-dà,v,,,,21e5da08a3bf34456bdcf3eac3763a77
+LX000184,xed,dà-ghá-dà,v,,,,0ec8d9a1ee377037515a5e9924b45095 ; 21e5da08a3bf34456bdcf3eac3763a77
 LX000185,xed,ɗùghús,n,,,,
 LX000186,xed,dúglulúm,num,,,,
-LX000187,xed,dúglúlúm,num,,,,6e655640c09ffeaf33910389f204b1fb
-LX000188,xed,dàgwàmbèzá,n,,,,0a5f3a7e204445146dc4b6c7bc1ade59
+LX000187,xed,dúglúlúm,num,,,,6e655640c09ffeaf33910389f204b1fb ; d9468d3ca0fb0463a6ce936e5e92457f
+LX000188,xed,dàgwàmbèzá,n,,,,0a5f3a7e204445146dc4b6c7bc1ade59 ; 84a2426075ab89d1dff246010db6577d
 LX000189,xed,dàgà,prep,,,,
 LX000190,xed,ɗágà,n,,,,
 LX000191,xed,ɗágàkú,vn,,,,
-LX000192,xed,dágálá,adj,,,,6848b38454d0bc3f80efe5c542a8c9f8
-LX000193,xed,dúgùm,n,,,,b96bda9ef438413b70b2012481c8d31e
-LX000194,xed,dígìr,n,,,,a46c358277c981e94547ff00fb24332e
+LX000192,xed,dágálá,adj,,,,6848b38454d0bc3f80efe5c542a8c9f8 ; 716a52dc426bfb0fea18f407c0933831
+LX000193,xed,dúgùm,n,,,,b96bda9ef438413b70b2012481c8d31e ; ced8e5419041324cb54de8c92df5ba5a
+LX000194,xed,dígìr,n,,,,4122fe244295d2a5ddc9e48e31b8d0a6 ; a46c358277c981e94547ff00fb24332e
 LX000195,xed,ɗék ɗék,adv,,,,
-LX000196,xed,dà-k-dà,v,,,,2daf7abf989f0c1c4882321734232dff
+LX000196,xed,dà-k-dà,v,,,,2daf7abf989f0c1c4882321734232dff ; 6e92c405cc3d2378aa5466b9a4877f69
 LX000197,xed,dèkw,adj,,,,
-LX000198,xed,dèkwá,adj,,,,8cc645332f6db74868d2e66e5adabf05
-LX000199,xed,dúkwá,v,takes associative extension to mark the object of awareness,prend l’extension associative pour marquer l’objet de la prise de conscience,,0d48f45d7988535cf9ea61a98089acd4
+LX000198,xed,dèkwá,adj,,,,5387db29770c2e394a4b825dff5a9d10 ; 8cc645332f6db74868d2e66e5adabf05
+LX000199,xed,dúkwá,v,takes associative extension to mark the object of awareness,prend l’extension associative pour marquer l’objet de la prise de conscience,,0d48f45d7988535cf9ea61a98089acd4 ; 6194ace893edd307c4a76fedf369a15c
 LX000200,xed,dèkwà,n,,,,
-LX000201,xed,dúkwà,np,,,,a26b574570e0d270ddbbfb07eaca3efd
-LX000202,xed,dúlvghá,n,,,,47c4ba3e22ee1b458104f17a0a86a34b
-LX000203,xed,dálà,v,,,,d180ab900b829200fca27175119f5da0
-LX000204,xed,dàlà,n,,,,3ff199b4e8a6fd95fd49730395f92953
-LX000205,xed,dúlí,n,,,,e8760d37bf03551c056ed3d6a8660d72
+LX000201,xed,dúkwà,np,,,,8d816c94eec56284a0e9d01760414e09 ; a26b574570e0d270ddbbfb07eaca3efd
+LX000202,xed,dúlvghá,n,,,,47c4ba3e22ee1b458104f17a0a86a34b ; 6f174cf836b201c8d6e84c2600ae9530
+LX000203,xed,dálà,v,,,,d180ab900b829200fca27175119f5da0 ; edac66a3ba64180251492f358d0f65ef
+LX000204,xed,dàlà,n,,,,34b932fe747b1355eb8046a51b0e0417 ; 3ff199b4e8a6fd95fd49730395f92953
+LX000205,xed,dúlí,n,,,,8e6ea2fae9f740389836760cc9a6fa67 ; e8760d37bf03551c056ed3d6a8660d72
 LX000206,xed,ɗàlí,n,,,,
 LX000207,xed,dúlá krámásá,n,,,,
-LX000208,xed,dúlá tàbà,n,,,,2e5e1614fdce9e760f453c0cdbae6582
-LX000209,xed,dàlàgàr,n,,,,a158029585861e1bd09b70d46187475c
+LX000208,xed,dúlá tàbà,n,,,,2e5e1614fdce9e760f453c0cdbae6582 ; ba4a28ce8d7d9b778d3e85db5a5fb9ea
+LX000209,xed,dàlàgàr,n,,,,a158029585861e1bd09b70d46187475c ; c234e888008f34444f5d1a2dbe3efac7
 LX000210,xed,ɗèlèwèr,n,,,,
-LX000211,xed,dím dím,quant,,,,51f352f8c8922cbb300edf82a5bf71ec
+LX000211,xed,dím dím,quant,,,,51f352f8c8922cbb300edf82a5bf71ec ; b2612955c43a07c3c18d99919fa18421
 LX000212,xed,dúmbu’,num,,,,
 LX000213,xed,dúmbì,n,,,,
-LX000214,xed,dìmbìkw,n,,,,517cbcaed612efa13d8664642417c536
-LX000215,xed,démdém,quant,,,,9178a508190b0b8812069ebbff7f2e3a
+LX000214,xed,dìmbìkw,n,,,,517cbcaed612efa13d8664642417c536 ; d395acbd24b07ae81c44b19f565b2ce5
+LX000215,xed,démdém,quant,,,,3258d946a894fd07a6ce91a451f158c5 ; 9178a508190b0b8812069ebbff7f2e3a
 LX000216,xed,dúŋ,subord,,,,
 LX000217,xed,ɗíŋ,n,,,,
-LX000218,xed,díngà,v.tr,,,,b7cd8cffa96a5cee4da70659f45202ef
+LX000218,xed,díngà,v.tr,,,,1c50d8df559d94e774791f4ffddc5fa8 ; b7cd8cffa96a5cee4da70659f45202ef
 LX000219,xed,ɗáŋwà,n,,,,
-LX000220,xed,dà-ná-dà,v,,,,aea7dffd857c5b992c2ab41a72adc16f
-LX000221,xed,dèrí,n,,,,0fa00c4e53934558862b967cfd0a0dda
+LX000220,xed,dà-ná-dà,v,,,,6003765e8efd93cc24de2756911fee87 ; aea7dffd857c5b992c2ab41a72adc16f
+LX000221,xed,dèrí,n,,,,0fa00c4e53934558862b967cfd0a0dda ; 569a87cd5c90b470ebab00d6e6c8237a
 LX000222,xed,dìskívà,n,,,,
 LX000223,xed,dùssúm,n,,,,
-LX000224,xed,dàsú,n,,,,11477d883cb0b468252ffb9742cd2a55
+LX000224,xed,dàsú,n,,,,11477d883cb0b468252ffb9742cd2a55 ; 5693bb25d17b32f76583aee00796045c
 LX000225,xed,dùsík,n,Viverra civetta Schreber,,,
 LX000226,xed,dúvúl,n,,,,
-LX000227,xed,dùvúl,n,,,,dda331d6eec72ffafaef1196ea3ba6d7
+LX000227,xed,dùvúl,n,,,,3dca5ef4659ea1b72704b5724121ff08 ; dda331d6eec72ffafaef1196ea3ba6d7
 LX000228,xed,ɗáwá,v,the direct object of the verb is the thing asked not the addressee,l’objet direct du verbe est la chose demandée et non la personne à qui on la demande,,
 LX000229,xed,ɗáwú,vn,,,,
 LX000230,xed,ɗáwá gwáɗá,v,,,,
@@ -239,17 +239,17 @@ LX000233,xed,ɗáwá-ná-ɗáwá,v.tr,,,,
 LX000234,xed,ɗáwá-ná-f-ɗáwá,v,,,,
 LX000235,xed,ɗáwà-ná-gh-w-ɗáwà,v,,,,
 LX000236,xed,ɗáwá-ná-ghá-ɗáwá,v,,,,
-LX000237,xed,dùxwál,n,,,,48dba656ddba03b06aa401e6dd23aa65
+LX000237,xed,dùxwál,n,,,,41bb2ae27a6aecfa529ab61a7f4d0b37 ; 48dba656ddba03b06aa401e6dd23aa65
 LX000238,xed,ɗáxà,n,,,,
 LX000239,xed,ɗáxá,v.tr,,,,
 LX000240,xed,ɗíxá,v.tr,,,,
 LX000241,xed,ɗáxàwú,n,,,,
-LX000242,xed,déydéy,adv,,,,38871393bbc478f6d55b9952b19a26bf
+LX000242,xed,déydéy,adv,,,,38871393bbc478f6d55b9952b19a26bf ; cf983ca9760d6fa20085918e8a93e734
 LX000243,xed,ɗìyá,v.intr,,,,
 LX000244,xed,ɗìyàk,n,,,,
-LX000245,xed,dèzlí,n,,,,7bd72952166cf32dc5f5429494fbd57a
-LX000246,xed,dúzlá,n,,,,67b8e0e497a244fc5b906b7c359d907a
-LX000247,xed,dì’íŋ,adv,,,,0b2bcf6e6127ec09af0e722689d13b79
+LX000245,xed,dèzlí,n,,,,5177a757fe2f55b9544355527a668ab3 ; 7bd72952166cf32dc5f5429494fbd57a
+LX000246,xed,dúzlá,n,,,,3151f782e4782a8d374d41640994b4ef ; 67b8e0e497a244fc5b906b7c359d907a
+LX000247,xed,dì’íŋ,adv,,,,0b2bcf6e6127ec09af0e722689d13b79 ; fdf6b836d52385790c23b8e6e8a3fd81
 LX000248,xed,fsə̀k,n,,,,
 LX000249,xed,fsà,v,,,,
 LX000250,xed,fsù,n,,,,
@@ -294,15 +294,15 @@ LX000288,xed,ghə̀rzlá,n,,,,
 LX000289,xed,ghlághlá,n,,,,
 LX000290,xed,ghlághlá,v,,,,
 LX000291,xed,ghrúm,n,,,,
-LX000292,xed,ghwá,n,,,,493598dc7ab3046ce293bad61b873237
-LX000293,xed,ghwà,n,,,,295bac62fa64145dac6605d44fa72b01
-LX000294,xed,ghwà,v,,,,350f5ba92cea1de1cf11f6cdd7eb9542
-LX000295,xed,ghwáɗák,adj,,,,b0a90ca79c5d67b7b23e05bbc38bcdb0
+LX000292,xed,ghwá,n,,,,48f9094e137b7dd48a6d6a01f5265ec4 ; 493598dc7ab3046ce293bad61b873237
+LX000293,xed,ghwà,n,,,,295bac62fa64145dac6605d44fa72b01 ; 5feb1b123a2116929910d28bc1da2efe
+LX000294,xed,ghwà,v,,,,350f5ba92cea1de1cf11f6cdd7eb9542 ; fe888d219a5e9b4034032dabe0a8990b
+LX000295,xed,ghwáɗák,adj,,,,b0a90ca79c5d67b7b23e05bbc38bcdb0 ; c8fab5cdb2d4dea22275ee6f2ee4e707
 LX000296,xed,ghwàɗàkà,np,,,,
-LX000297,xed,ghwághù,v,,,,931ded337930724a98e508729f57a845
+LX000297,xed,ghwághù,v,,,,78a2070ccbec0838a7b7dff82f1bde71 ; 931ded337930724a98e508729f57a845
 LX000298,xed,ghwálá,v.intr/tr,,,,
-LX000299,xed,ghwálákú,vn,,,,c1f6814d71f0d71300d3ca03db19e712
-LX000300,xed,ghwàlíŋwà,n,,,,787028cc81dbe048fc5fcb87212e7bbd
+LX000299,xed,ghwálákú,vn,,,,113e0dd3a561760bd16c2d47c07d6329 ; c1f6814d71f0d71300d3ca03db19e712
+LX000300,xed,ghwàlíŋwà,n,,,,787028cc81dbe048fc5fcb87212e7bbd ; 7bb7f881097e95ee0e6ebbfadbfc1614
 LX000301,xed,ghwán,num,,,,
 LX000302,xed,ghwáŋ,num,,,,
 LX000303,xed,ghwáŋ ndá,num,,,,
@@ -310,7 +310,7 @@ LX000304,xed,ghwáŋ ndá hùtáf,num,,,,
 LX000305,xed,ghwáŋ ndá ndéŋ,num,,,,
 LX000306,xed,ghwàndàlá,n,,,,
 LX000307,xed,ghwání,n,,,,
-LX000308,xed,ghwáná ngwɗìdár,n,,,,6d9fb16837339866118d105f0fc035c5
+LX000308,xed,ghwáná ngwɗìdár,n,,,,6d9fb16837339866118d105f0fc035c5 ; d92b013cc11943c1e8b66ab88543b70c
 LX000309,xed,ghwànáfghwà,v.tr,,,,
 LX000310,xed,ghwànák,n,,,,
 LX000311,xed,ghwàrèkwá,n,,,,
@@ -388,8 +388,8 @@ LX000382,xed,glégànzí,n,,,,
 LX000383,xed,grə̀ndày’,n,,,,
 LX000384,xed,grà,v.tr,,,,
 LX000385,xed,grá,n,,,,
-LX000386,xed,gwyákú,vn,,,,d1014ce890ab90dcde29048a47ed7c03
-LX000387,xed,gwédzégwédzá,n,,,,bf1b6ed305747ba9e9a9ae0ac3b2ebbe
+LX000386,xed,gwyákú,vn,,,,acb38a060468f638801a8e8b9968a9fc ; d1014ce890ab90dcde29048a47ed7c03
+LX000387,xed,gwédzégwédzá,n,,,,0d0dacc35a70e5bc887b18971afc91dd ; bf1b6ed305747ba9e9a9ae0ac3b2ebbe
 LX000388,xed,gwàdzègwèr,n,,,,
 LX000389,xed,gwàdzègwèr,n,,,,
 LX000390,xed,gwádzáŋ,n,,,,
@@ -397,16 +397,16 @@ LX000391,xed,gwàɗá,v,this verb cannot have an object or an addressee,ce verbe
 LX000392,xed,gwàɗá,n,,,,
 LX000393,xed,gwàdàgà,adv,,,,
 LX000394,xed,gwàdám,n,,,,
-LX000395,xed,gwìgwílà,n,,,,10b161eb59b25ba62f78b25923eee751
-LX000396,xed,gwál,n,,,,2ff5afb541536ff14b29ec28e0fff040
-LX000397,xed,gwál ráyá,n,,,,b7603b482139a97c0e18dad773e790a7
-LX000398,xed,gwàlàmbá,n,,,,5063836d030bb40f968c726cb5f4e9a1
+LX000395,xed,gwìgwílà,n,,,,10b161eb59b25ba62f78b25923eee751 ; dc10ef2332cc433d2371b199caae0fcd
+LX000396,xed,gwál,n,,,,2ff5afb541536ff14b29ec28e0fff040 ; 54aa2ac27d2a7e9bf39c56bd8f360cd0
+LX000397,xed,gwál ráyá,n,,,,4c95031dc5aa27cf84448dfb67524be6 ; b7603b482139a97c0e18dad773e790a7
+LX000398,xed,gwàlàmbá,n,,,,5063836d030bb40f968c726cb5f4e9a1 ; cd13b0e36bf558029dcd1b07af548de9
 LX000399,xed,gwèrék,n,,,,
-LX000400,xed,gwárám,n,,,,3273cc629fab9097be16ae448ab852ca
-LX000401,xed,gwàslàr,n,,,,1ecbce223acacbfd7310d3fabea7dd4d
+LX000400,xed,gwárám,n,,,,3273cc629fab9097be16ae448ab852ca ; be8b9233f9ecdaa7e68bcaa18aeed99a
+LX000401,xed,gwàslàr,n,,,,1ecbce223acacbfd7310d3fabea7dd4d ; ea9238e3467dba35c45ba1dc62457d59
 LX000402,xed,gwàtà,n,,,,
-LX000403,xed,gwàvà,n,,,,82d83969d575e70edbbec1006ae63fb4
-LX000404,xed,gwì’yán,n,,,,8c0fdfa45f33ff8a25079c547d21c383
+LX000403,xed,gwàvà,n,,,,82d83969d575e70edbbec1006ae63fb4 ; ee2ed009c6429bda9cf87e87c4ec3d4b
+LX000404,xed,gwì’yán,n,,,,8c0fdfa45f33ff8a25079c547d21c383 ; 978bdb9967d6568ecf818aaf1d95f079
 LX000405,xed,gá,adv,,,,
 LX000406,xed,gà,prep,,,,
 LX000407,xed,gá,v.tr,,,,
@@ -474,18 +474,18 @@ LX000468,xed,hgà,v,,,,
 LX000469,xed,hldrá,v,,,,
 LX000470,xed,hlə̀gə̀,vn,,,,
 LX000471,xed,hlə̀gà,v.tr,,,,
-LX000472,xed,hlə́rpú,n,,,,94ca8776031303b4cc0c873545e3eb5d
-LX000473,xed,hlə́vdà,n,,,,82566a3d5f221288ba28e715598858c5
+LX000472,xed,hlə́rpú,n,,,,7060ff170a14b71640542d849b0cc0a7 ; 94ca8776031303b4cc0c873545e3eb5d
+LX000473,xed,hlə́vdà,n,,,,775e5473197961ad628c34b691ff1ac2 ; 82566a3d5f221288ba28e715598858c5
 LX000474,xed,hlə̀vá,v.tr,,,,
-LX000475,xed,hlə̀vú,vn,,,,411ed23b90e4b111916ac3122a5c29f0
+LX000475,xed,hlə̀vú,vn,,,,363712b48187da617b5a8f3bd81d5a72 ; 411ed23b90e4b111916ac3122a5c29f0
 LX000476,xed,hlgà,v.tr,,,,
 LX000477,xed,hlgù,vn,,,,
 LX000478,xed,hlkèr,n,,,,
 LX000479,xed,hlmə́ŋ,n,,,,
 LX000480,xed,hlná,n,,,,
-LX000481,xed,hlpáɗà,n,,,,a647f8d4a7cf3df1172c6fbea0575ec5
+LX000481,xed,hlpáɗà,n,,,,a647f8d4a7cf3df1172c6fbea0575ec5 ; df8fcaea6a25ee3277057a3d74f3f420
 LX000482,xed,hlrá,v.tr,,,,
-LX000483,xed,hlrú,vn,,,,3e281f60f0b0ccd61a491f9336bd2cf2
+LX000483,xed,hlrú,vn,,,,3e281f60f0b0ccd61a491f9336bd2cf2 ; c6b7dd19d77ea55652b0abd86c812ef8
 LX000484,xed,hlrá,adj,,,,
 LX000485,xed,hlrá,v,,,,
 LX000486,xed,hlrá,v.tr,,,,
@@ -495,32 +495,32 @@ LX000489,xed,hlxwá,n,,,,
 LX000490,xed,hlyànhlyà,v,,,,
 LX000491,xed,hlà,v.intr,,,,
 LX000492,xed,hlà,n,,,,
-LX000493,xed,hlà drà,n,,,,c0bfa5b03cf3dac542db570c79e33a28
+LX000493,xed,hlà drà,n,,,,146eb26bd9eb9c5fa8fb03ff4aeff65f ; c0bfa5b03cf3dac542db570c79e33a28
 LX000494,xed,hládá,v.intr,,,,
-LX000495,xed,hládú,n,,,,e6d67ce9357ac1af1daa8f176e04f82c
+LX000495,xed,hládú,n,,,,e035a525d69bdded7d0d915d1777ad1c ; e6d67ce9357ac1af1daa8f176e04f82c
 LX000496,xed,hládá,v,,,,
 LX000497,xed,hlàɗá,v.tr,,,,
 LX000498,xed,hládáhládá,v,,,,
-LX000499,xed,hlìɗákw,n,,,,df90ddb1e1240abacf4efcdbf2cfe8af
+LX000499,xed,hlìɗákw,n,,,,df90ddb1e1240abacf4efcdbf2cfe8af ; e5119772af521b592153bc3dd6e7079e
 LX000500,xed,hlùghúl,n,,,,
 LX000501,xed,hlìglá,v.tr,,,,
-LX000502,xed,hlìglú,vn,,,,0b777c7e7e4344dacac1d37675f2a673
+LX000502,xed,hlìglú,vn,,,,0b777c7e7e4344dacac1d37675f2a673 ; d6474fe5fcbf9a3dc14264d9f8f6a5c4
 LX000503,xed,hlìhlík,n,"In a Hdi tradition, a young girl, between puberty and giving first birth was not allowed to eat chicken or any other fowl or birds","D’après une coutume hdi, la jeune fille, entre la puberté et son premier accouchement, n’avait le droit de manger ni poulet ni volaille, ni aucun autre oiseau",,
 LX000504,xed,hlùhlúrì,n,,,,
 LX000505,xed,hlákú,n,,,,
-LX000506,xed,hlàmbgá,n,,,,096eda1f0ad4534c1c0a662e98aec7e2
+LX000506,xed,hlàmbgá,n,,,,096eda1f0ad4534c1c0a662e98aec7e2 ; 63cc7a6d9df7052a1065d35258e4b510
 LX000507,xed,hlìngwá,v.intr,,,,
 LX000508,xed,hlìngwí,vn,,,,
 LX000509,xed,hlìŋwá,v,,,,
-LX000510,xed,hlíná,v.intr,"about body only; cannot be used with respect to space, food","pour le corps seulement; ne peut s’employer pour le climat, éspace, la nourriture",,424a5df7495c5e3099e044479589901b
-LX000511,xed,hlùríhlùrí,n,,,,94b19357963fbe0fd0ccad325c3a0dc7
-LX000512,xed,hlìtílà,n,,,,66b40902834e06cb7118630a310d9374
-LX000513,xed,hlèxá,adj,,,,3fcb1be8607a303be2a8f32746f03d96
-LX000514,xed,hlú’wí,n,,,,3d2dee6f5dba73492a3415791e303074
+LX000510,xed,hlíná,v.intr,"about body only; cannot be used with respect to space, food","pour le corps seulement; ne peut s’employer pour le climat, éspace, la nourriture",,424a5df7495c5e3099e044479589901b ; db4c02d082f5bfa0f23338379f9f1a0c
+LX000511,xed,hlùríhlùrí,n,,,,94b19357963fbe0fd0ccad325c3a0dc7 ; dec60eaeaaf390b627b9afa4bd80b375
+LX000512,xed,hlìtílà,n,,,,5b690004f92c9f5f10ecb9e9452c7fd2 ; 66b40902834e06cb7118630a310d9374
+LX000513,xed,hlèxá,adj,,,,3fcb1be8607a303be2a8f32746f03d96 ; c8673822ca18554015a5ff5eeb8e4b01
+LX000514,xed,hlú’wí,n,,,,3d2dee6f5dba73492a3415791e303074 ; d1811dd8eee1743724e55b25f5b9c2e1
 LX000515,xed,hlí’yá,v.intr,*hlí’yá- hlí’yá ungrammtical without an extension,*hlí’yá- hlí’yá agrammatical sans extension,,
-LX000516,xed,hlí’í,v,,,,d1da70b2ac845a2d0c8ded014b9f7bd7
-LX000517,xed,hlí’íŋ á ksúɓì,n,,,,f6f1a5add1421fe0726b968aba067d4b
-LX000518,xed,hlú’úvghá,n,,,LX000514 ; LX001326,1d8aa09881d846c3294907a4f2ddea4c
+LX000516,xed,hlí’í,v,,,,32047b7e34a04cad93006558e440ab73 ; d1da70b2ac845a2d0c8ded014b9f7bd7
+LX000517,xed,hlí’íŋ á ksúɓì,n,,,,41cb4ab895bca76f02ce5843676da331 ; f6f1a5add1421fe0726b968aba067d4b
+LX000518,xed,hlú’úvghá,n,,,LX000514 ; LX001326,1d8aa09881d846c3294907a4f2ddea4c ; bfb41dd02f3598126967ffa17a5cf66c
 LX000519,xed,hpá ɗ-,v,,,,
 LX000520,xed,hpàɗá,v.tr,,,,
 LX000521,xed,hpèkwà,n,,,,
@@ -549,67 +549,67 @@ LX000543,xed,hú’ú,v,,,,
 LX000544,xed,hí’ídá,v.tr,,,,
 -i,xed,-i,pron,,,,
 LX000545,xed,jà,v.tr,,,,
-LX000546,xed,já krámásá,v,,,,210d76cd09e6c4570f813c13ea66f61d
-LX000547,xed,jíbìl,n,,,,ba912a7501e535e29225f6b9334da6c2
+LX000546,xed,já krámásá,v,,,,210d76cd09e6c4570f813c13ea66f61d ; 8fe2f46d69bdd39b2b92b1647320372d
+LX000547,xed,jíbìl,n,,,,55bac4661e0361a40053913584a914db ; ba912a7501e535e29225f6b9334da6c2
 LX000548,xed,jídzá,n,,,,
 LX000549,xed,jìdzà,n,,,,
 LX000550,xed,jíjì,n,,,,
 LX000551,xed,jíjí,n,,,LX000863,
-LX000552,xed,jìjì,n,,,,161df151290bb0370c0218fb4deb20f6
-LX000553,xed,jík,v.intr,intransitive only,,,666e2dfbee48f326a851a5ba51dd71d9
-LX000554,xed,kɗá,n,,,,b3e240428e473112033a27f7131467e8
-LX000555,xed,kɗà,v unsp,,,,0e81e3ce8733a8bbe9d23fcd2c99355a
-LX000556,xed,kdáɗày,n,,,,3d75a417c3a5c6c1cfe1425211059774
+LX000552,xed,jìjì,n,,,,161df151290bb0370c0218fb4deb20f6 ; a7c76f7054b5de2355c517822b2532ee
+LX000553,xed,jík,v.intr,intransitive only,,,321f8cbfa299fc173766ed40631736a5 ; 666e2dfbee48f326a851a5ba51dd71d9
+LX000554,xed,kɗá,n,,,,2e3dc38f565be7daad02fb187aa2cf7e ; b3e240428e473112033a27f7131467e8
+LX000555,xed,kɗà,v unsp,,,,0e81e3ce8733a8bbe9d23fcd2c99355a ; c699d8fd20c37527e14790af4f5e54bd
+LX000556,xed,kdáɗày,n,,,,3d75a417c3a5c6c1cfe1425211059774 ; 816a99cddb949432269607bf6a6760ae
 LX000557,xed,kɗá-gh-w-kɗá,v,,,,
 LX000558,xed,kɗ-ú-kɗà,v,,,,
 LX000559,xed,kɗà-kú,vn,,,,
 LX000560,xed,kɗékéjèŋ,n,,,,
 LX000561,xed,kɗ-íŋ-kɗà,v,,,,
-LX000562,xed,kɗíŋá,v,,,,838813627a698bd27c39cf586b0fe3a3
+LX000562,xed,kɗíŋá,v,,,,838813627a698bd27c39cf586b0fe3a3 ; da6fe2039e3f6ce0fb8521b2121d0ffd
 LX000563,xed,kɗà-ná-f-kɗà,v,,,,
-LX000564,xed,kɗíx,n,,,,824ea9bce593766dc23ffc5d425b2b88
-LX000565,xed,kɗìxá mták,n,,,,586cecbdb099d7aea3bc1768376412e9
-LX000566,xed,kə̀də́kə̀də́k,n,,,,ab7e5f467ed61459e5ec62eee6fda446
-LX000567,xed,kə́l,subord,,,,f1fec4726ae6c92f700f59eae29684af
+LX000564,xed,kɗíx,n,,,,240ddebb02d64be0b3778a667ad70430 ; 824ea9bce593766dc23ffc5d425b2b88
+LX000565,xed,kɗìxá mták,n,,,,586cecbdb099d7aea3bc1768376412e9 ; a10c6c4bee455f075996f9124b0ea8e0
+LX000566,xed,kə̀də́kə̀də́k,n,,,,424b90187252516f39e20569fbe1bb62 ; ab7e5f467ed61459e5ec62eee6fda446
+LX000567,xed,kə́l,subord,,,,a8fa7e8654e6db3b3832606b909c166b ; f1fec4726ae6c92f700f59eae29684af
 LX000568,xed,kfúr,n,,,,
 LX000569,xed,khwá,v,,,,
-LX000570,xed,khwà,v unsp,,,,6216ef888f82a5ef7d9f66802ced0ecb
+LX000570,xed,khwà,v unsp,,,,265615a108fc2f35b26f3d8684538bdd ; 6216ef888f82a5ef7d9f66802ced0ecb
 LX000571,xed,khwù,n,,,,
-LX000572,xed,klə́ŋ,n,,,,501b50d4532c91013b70c7fdb733d04a
-LX000573,xed,klə́xə́m,adj,,,,892a9f20ebe1c3fd85cf8c52b578285b
+LX000572,xed,klə́ŋ,n,,,,501b50d4532c91013b70c7fdb733d04a ; c12058f179c9331165a22f6c2b14ba1d
+LX000573,xed,klə́xə́m,adj,,,,892a9f20ebe1c3fd85cf8c52b578285b ; a5f9499c3e19bc12328a0b45d10c7956
 LX000574,xed,klá,v.tr,,,,
 LX000575,xed,klú,n,,,,
 LX000576,xed,klá mákwà,v,,,,
-LX000577,xed,klùgà,n,,,,ffea2c66c72629f97d76ecc16147548a
-LX000578,xed,kl-ú-klà,v,,,,4a7e5bfbd6d5604d6ed513df939f7413
-LX000579,xed,klàkú,n,,,,82fb3389e01b66c2c39ef50e49942e9d
-LX000580,xed,klùlúx,n,,,,f37b19cc1629dfaa0c07425399c3a137
-LX000581,xed,klá-m-klà,v,,,,230a54a25f684615a9e0abfe82dada84
+LX000577,xed,klùgà,n,,,,6f83b2d3bde275cfef3db11ce300b49b ; ffea2c66c72629f97d76ecc16147548a
+LX000578,xed,kl-ú-klà,v,,,,3d2f1ce5cd92bb71969236733f365f83 ; 4a7e5bfbd6d5604d6ed513df939f7413
+LX000579,xed,klàkú,n,,,,82fb3389e01b66c2c39ef50e49942e9d ; 93ac555dd385080f89d73859278655a9
+LX000580,xed,klùlúx,n,,,,7c652c13aa05ec2ec32c0084bf989916 ; f37b19cc1629dfaa0c07425399c3a137
+LX000581,xed,klá-m-klà,v,,,,230a54a25f684615a9e0abfe82dada84 ; c5f4567d81d83c9c49c1b68ccb373f38
 LX000582,xed,klànághwklà,v,,,,
-LX000583,xed,klà-ná-gh-w-klà,v,,,,6c40a89e602e2938a87c29995075480b
-LX000584,xed,klá-ná-ghá-klá,v,,,,6da1d759e9201eaf81c9b048fa236c2a
-LX000585,xed,klà-ná-klà,v,,,,200d7258773bae2c8121446aa25aeddf
-LX000586,xed,klá-p-klà,v,,,,ac5870e02a8f7b630de53f236752009c
-LX000587,xed,klìpí,n,,,,76b742ce6703822e86d760cca403ea3e
-LX000588,xed,klìwtír,n,,,,9e6044c6043068f90c7fbc18edb52159
+LX000583,xed,klà-ná-gh-w-klà,v,,,,6c40a89e602e2938a87c29995075480b ; 75f0f7acff881276e6ba8477aace6c02
+LX000584,xed,klá-ná-ghá-klá,v,,,,30d1509ac4c0257e948b63ae2942029d ; 6da1d759e9201eaf81c9b048fa236c2a
+LX000585,xed,klà-ná-klà,v,,,,200d7258773bae2c8121446aa25aeddf ; cf02d9d3b2666179e810a5ad32f5b307
+LX000586,xed,klá-p-klà,v,,,,ac5870e02a8f7b630de53f236752009c ; ea7526a77633644c4de96d53e389662c
+LX000587,xed,klìpí,n,,,,2aba545676e96989e847d1bd3f4887a3 ; 76b742ce6703822e86d760cca403ea3e
+LX000588,xed,klìwtír,n,,,,8e66e9fe577fdfa4acd90a8562109b50 ; 9e6044c6043068f90c7fbc18edb52159
 LX000589,xed,klíwíɗ,adj,,,,
-LX000590,xed,klìwíɗ,n,,,,3d3fae5c7f16f985347dbe52b939706b
+LX000590,xed,klìwíɗ,n,,,,1c2246844eeabc8d84816a04c20d6258 ; 3d3fae5c7f16f985347dbe52b939706b
 koza,xed,koza,n,,,,
-LX000591,xed,krì,n,,,,4b2621b8e7ae8cdc0c01c26bf6601e02
+LX000591,xed,krì,n,,,,4b2621b8e7ae8cdc0c01c26bf6601e02 ; e78c20bd0d86b959e01b7a47f33c2145
 LX000592,xed,krà mták,n,,,,
-LX000593,xed,krám,n,,,,9fb1d36d10081b676858d6529f974046
-LX000594,xed,krámásá,n,,,,b99600a2f7f33e74a743a3bff9740d2a
-LX000595,xed,krístàŋ,n,,,,9d5f32d19eecf20376a03f96483ff997
-LX000596,xed,ksá,v.tr,pl. kásá,,,cac81495ba87f0643eedf5068d71aa13
-LX000597,xed,ks-ú-ksà,v,,,,3be358a45d4b3621035f484f055e298f
-LX000598,xed,ksàl,n,,,,1449cf185f37c8ab9059c02d6afbed58
-LX000599,xed,ksá-m-ksà,v,,,,b3477a9a82bd58992255334a9fa4ff2c
-LX000600,xed,ks-íŋ-ksà,v,,,,bd1e26771239eacfb842b15cb969f692
+LX000593,xed,krám,n,,,,5333b3293ada591a71b79c4263f46485 ; 9fb1d36d10081b676858d6529f974046
+LX000594,xed,krámásá,n,,,,16e053e15ad8136581d7118cbd3f0685 ; b99600a2f7f33e74a743a3bff9740d2a
+LX000595,xed,krístàŋ,n,,,,9d5f32d19eecf20376a03f96483ff997 ; c188509184ab44a0455b2c540bf22804
+LX000596,xed,ksá,v.tr,pl. kásá,,,c744ff9e975997e78723942108d07280 ; cac81495ba87f0643eedf5068d71aa13
+LX000597,xed,ks-ú-ksà,v,,,,3be358a45d4b3621035f484f055e298f ; 63587367ad3ed0d973c1106cb7e5ab7c
+LX000598,xed,ksàl,n,,,,1449cf185f37c8ab9059c02d6afbed58 ; 61e177137747c8a005929e9d70c33e6f
+LX000599,xed,ksá-m-ksà,v,,,,1aea89e943a35997f3ba81c5b643d671 ; b3477a9a82bd58992255334a9fa4ff2c
+LX000600,xed,ks-íŋ-ksà,v,,,,01edd97f411106eab3e393ec4c78e36b ; bd1e26771239eacfb842b15cb969f692
 LX000601,xed,ksíŋksà,v,,,,
-LX000602,xed,ksá-ná-f-ksà,v,,,,e6c341da3568ea1f5545577fc2050153
-LX000603,xed,ksí’í,n,,,,9b33c4af11ff4cf5dedb39f23fddbcba
+LX000602,xed,ksá-ná-f-ksà,v,,,,d6cedc50d1a3c0d100f253df055348ab ; e6c341da3568ea1f5545577fc2050153
+LX000603,xed,ksí’í,n,,,,9b33c4af11ff4cf5dedb39f23fddbcba ; d763a86abface45abe0feae09fe67d81
 LX000604,xed,ksí’à,n,infinitve: 'ksí’áy',,,
-LX000605,xed,kvə́m,n,,,,b8292dfb197ab87e0c0bdf34643b19f3
+LX000605,xed,kvə́m,n,,,,b8292dfb197ab87e0c0bdf34643b19f3 ; e3704fb3bf7a4a811506deb196d00de9
 LX000606,xed,kwɗìbízìm,n,,,,
 LX000607,xed,kwɗákà y,n,,,,
 LX000608,xed,kwɗúm,n,,,,
@@ -623,12 +623,12 @@ LX000615,xed,kwráßáhlá,n,,,,
 LX000616,xed,kwsíɗà,n,,,,
 LX000617,xed,kwvàt,n,,,,
 kwz-,xed,kwz-,v,,,,
-LX000618,xed,kwá,adv,,,,3d3c67deafe068ef5fc5124b6c028f33
-LX000619,xed,kwá,conj,,,,d2f765897bc1d3892d74a814ab854e00
-LX000620,xed,kwá də̀r,adv,,,,ff2c87bd05162a19abb91513e8855ad2
-LX000621,xed,kwá də̀r wà-ní,adv,,,,314fbc291fd1804fbaeed48003cefdf3
-LX000622,xed,kwá də̀r-gát-sí,adv,,,,bbf17e9eb44dd28d110cadbe193072f4
-LX000623,xed,kwá də̀r-wát-sí,adv,,,,bd7914e6d0600955865b5cd6b0847a6f
+LX000618,xed,kwá,adv,,,,3d3c67deafe068ef5fc5124b6c028f33 ; eef23d0c14526b432bcd4371355acd47
+LX000619,xed,kwá,conj,,,,4338926c636e234c1360686700d47f19 ; d2f765897bc1d3892d74a814ab854e00
+LX000620,xed,kwá də̀r,adv,,,,c8120cde2e9aa4cdda48e6772c645a08 ; ff2c87bd05162a19abb91513e8855ad2
+LX000621,xed,kwá də̀r wà-ní,adv,,,,314fbc291fd1804fbaeed48003cefdf3 ; d90e23aa44df53b1a9e57904d3cbe373
+LX000622,xed,kwá də̀r-gát-sí,adv,,,,bbf17e9eb44dd28d110cadbe193072f4 ; db9a0a709b2456f51d75c3ad1101c15f
+LX000623,xed,kwá də̀r-wát-sí,adv,,,,193234c251fb214de2b27bfef55aba36 ; bd7914e6d0600955865b5cd6b0847a6f
 LX000624,xed,kwà kùsà-mà-kú,v,kwàkwàsà,,,
 LX000625,xed,kwé sé bè,n,,,,
 LX000626,xed,kwá tá sí ìmí,n,,,,
@@ -657,55 +657,55 @@ LX000647,xed,kzlù,n,,,,
 LX000648,xed,kzlà,v.intr,reduplicated form without extensions is disallowed,la forme rédupliquée n’est pas autorisée sans extensions,,
 LX000649,xed,kzlàkú,vn,,,,
 LX000650,xed,kà,prep,,,,
-LX000651,xed,kí,adv,,,,570d9907a4b28b4cadee910478dc08a3
+LX000651,xed,kí,adv,,,,570d9907a4b28b4cadee910478dc08a3 ; 7df52eee7bca5aecc69f03ff6fac71f3
 LX000652,xed,kó,conj,,,,
 LX000653,xed,ká,gram,,,,
 LX000654,xed,kà,gram,,,,
 LX000655,xed,kí,gram,,,,
 LX000656,xed,-kú,gram,,,,
-LX000657,xed,kí dà ghí,quant,,,,5567de178800b9f3adfd3dcb2abdaf5e
+LX000657,xed,kí dà ghí,quant,,,,2b8b0b2bb5c72180cca6d6b7dd78fe69 ; 5567de178800b9f3adfd3dcb2abdaf5e
 LX000658,xed,kà wák,adv,,,,
-LX000659,xed,kà xótxótà (xwátxwátà),adj,,,,375fa7b84a9359fd602fed620d2c08ea
+LX000659,xed,kà xótxótà (xwátxwátà),adj,,,,375fa7b84a9359fd602fed620d2c08ea ; cddc8150e7a490786d1c46d6480d661f
 LX000660,xed,ká ‘ú,n,,,,
-LX000661,xed,kàbgà,conj,,,,79e8e6cad6ed4463f31f02680a3cb0ec
-LX000662,xed,kóbò,n,,,,3dfbb0902e17ea5ab04e41c13b68275a
-LX000663,xed,kòbàrà,n,,,,68f5122df44d84825a2fe45f53d7e028
+LX000661,xed,kàbgà,conj,,,,79e8e6cad6ed4463f31f02680a3cb0ec ; b77c27966b01584dc9089cf23a25b211
+LX000662,xed,kóbò,n,,,,3dfbb0902e17ea5ab04e41c13b68275a ; 47bf06055c96b5451be380ad885be6f7
+LX000663,xed,kòbàrà,n,,,,68f5122df44d84825a2fe45f53d7e028 ; 911b4798df59c0248eb86a69cc59e4b6
 LX000664,xed,kùɗákày,n,,,,
 LX000665,xed,kúɗúm,n,,,,
-LX000666,xed,kàfày,n,,,,82384fc75bd51fd5c6a263aa0f907b43
+LX000666,xed,kàfày,n,,,,1db3004bc609f05fc62cda036ff96721 ; 82384fc75bd51fd5c6a263aa0f907b43
 LX000667,xed,kághá,pron,,,,
-LX000668,xed,kúkwlá,n,,,,3a5ee3ce4ddf89b5b4bd02938fe10845
+LX000668,xed,kúkwlá,n,,,,3a5ee3ce4ddf89b5b4bd02938fe10845 ; 52e31c60af26840f6dab99099f164bee
 LX000669,xed,kàkí,adv,,,,
 LX000670,xed,kúkù,n,,,,
-LX000671,xed,kùl,prep,,,,4ab562619192e48b2a29650d9427e1e6
+LX000671,xed,kùl,prep,,,,49e10f685aa259b81f7de10958f10a67 ; 4ab562619192e48b2a29650d9427e1e6
 LX000672,xed,kál-,v,,,,
 LX000673,xed,kálá,v.tr,,,,
-LX000674,xed,kàlímì,n,,,,a9b24f718d51580e624ecdc8918e42eb
-LX000675,xed,kúlùŋ,n,,,,50f15cfbcc6a47a80f5ff2583986b8b5
-LX000676,xed,kúmbrà,n,,,,7c3111c19236d24a699cde45d7a3489a
-LX000677,xed,kúmtúr,n,,,,4239f2640ff53ba2dbe49b075f458f4b
-LX000678,xed,kúmà,v.tr,can be used with human object but not in the reduplicated form,"peut s’employer avec un objet humain, mais pas à la forme rédupliquée",,fe30406b6783f5c54998ef54d901ddf8
-LX000679,xed,kùmà,n,,,,5bc9d61e91b8035f9ae1192690429280
-LX000680,xed,kúmìyá,n,,,,955f2f05c5d7d194c9b4d8a4e857505f
+LX000674,xed,kàlímì,n,,,,376c5252a36df89c9823cb1b0afc1968 ; a9b24f718d51580e624ecdc8918e42eb
+LX000675,xed,kúlùŋ,n,,,,15f6b48d759f625e77656e799e733053 ; 50f15cfbcc6a47a80f5ff2583986b8b5
+LX000676,xed,kúmbrà,n,,,,7c3111c19236d24a699cde45d7a3489a ; f970b4e0193a4cf1530e3117bf17e080
+LX000677,xed,kúmtúr,n,,,,4239f2640ff53ba2dbe49b075f458f4b ; fedfc744ac9007efd5e505721eb20f5c
+LX000678,xed,kúmà,v.tr,can be used with human object but not in the reduplicated form,"peut s’employer avec un objet humain, mais pas à la forme rédupliquée",,9132fb527a3bd410bddda7caa3fbd1ee ; fe30406b6783f5c54998ef54d901ddf8
+LX000679,xed,kùmà,n,,,,5bc9d61e91b8035f9ae1192690429280 ; 6a8562a208426a8a7d62b2cc1353c38d
+LX000680,xed,kúmìyá,n,,,,955f2f05c5d7d194c9b4d8a4e857505f ; 959329f3393bd512f652368833f8bac1
 LX000681,xed,"kùn, kùnì",gram,,,,
-LX000682,xed,kàpá,v.tr,,,,4fb6d7c8afa440e9ba91b8559a3bf5be
-LX000683,xed,kàpú,n,,,,678fa965dade915adf27a77747742b43
+LX000682,xed,kàpá,v.tr,,,,4fb6d7c8afa440e9ba91b8559a3bf5be ; 7d763a6472b05c6fc733e6bd3dd23b2f
+LX000683,xed,kàpú,n,,,,2754ba9392dce4b2da5a9730e8562915 ; 678fa965dade915adf27a77747742b43
 LX000684,xed,kúrzlà,v.tr,,,,
-LX000685,xed,kúrzlákú,vn,,,,c3a7447df7085ff00f4cac3879aecf70
+LX000685,xed,kúrzlákú,vn,,,,923183c7299ad9dfa54eb7633bb2bd48 ; c3a7447df7085ff00f4cac3879aecf70
 LX000686,xed,kùráɓáhlá,n,,,,
-LX000687,xed,kùrúkù,adv,,,,b4cb8c3dbbb70fc17986fc1aedbcf174
-LX000688,xed,káràm,n,,,,c33382e605e019333d36cb824cd6ccc3
-LX000689,xed,kásá,v.tr.pl,,,,04e065a8dd597e44b6be9adf1499da93
+LX000687,xed,kùrúkù,adv,,,,896504ff470026051ca7596d599c2fed ; b4cb8c3dbbb70fc17986fc1aedbcf174
+LX000688,xed,káràm,n,,,,c33382e605e019333d36cb824cd6ccc3 ; dd0f27f0db00d97bdf43432b6fd347ec
+LX000689,xed,kásá,v.tr.pl,,,,04e065a8dd597e44b6be9adf1499da93 ; 288403ec2784655d503427ad3c379451
 LX000690,xed,kát-,v,,,,
-LX000691,xed,kátsíáwà,n,,,,701a2e543ddd17fcb65c0f3f666c7a5c
-LX000692,xed,kátú,vn,,,,bf7f0e6130c4e7d86c2683695967907c
-LX000693,xed,kátá,v unsp,,,,ccaff9e9791568f773a19bfd911c767c
+LX000691,xed,kátsíáwà,n,,,,701a2e543ddd17fcb65c0f3f666c7a5c ; af1566b652be639a75e28240cdd8000b
+LX000692,xed,kátú,vn,,,,46c733dc2f762ef49e2a143a68c87551 ; bf7f0e6130c4e7d86c2683695967907c
+LX000693,xed,kátá,v unsp,,,,bf2715bec9f3a6928251d65630e058cf ; ccaff9e9791568f773a19bfd911c767c
 LX000694,xed,kátá,v,,,,
-LX000695,xed,kítìkw,adj,,,,1252733d45946cf0b0a32f851bffaeb2
-LX000696,xed,kùtùmbá pálà,n,,,,6e3bb66c9fea71d9d807cc085338174e
-LX000697,xed,kávghà kávghà,adj,,,,25ac1b1c49a057f1ed488410bcfa1040
-LX000698,xed,kùwá,n,,,,3980c19798f470b2a54cd2cd6f0bbda6
-LX000699,xed,káwày,adv,,,,2ea89403e9081201b20c136915b3c96c
+LX000695,xed,kítìkw,adj,,,,1252733d45946cf0b0a32f851bffaeb2 ; 42e8c2e2dcdb38c6e1c97270a765a827
+LX000696,xed,kùtùmbá pálà,n,,,,6e3bb66c9fea71d9d807cc085338174e ; 837f33f7543c7ca985f83bf0ff46c7d3
+LX000697,xed,kávghà kávghà,adj,,,,25ac1b1c49a057f1ed488410bcfa1040 ; 541ae7cfb42e1b1b3b6c514bbe1f445f
+LX000698,xed,kùwá,n,,,,0499a59707d5440bbb3757ced7f81624 ; 3980c19798f470b2a54cd2cd6f0bbda6
+LX000699,xed,káwày,adv,,,,2ea89403e9081201b20c136915b3c96c ; e98705864d22a60dc049bcd8b44fd4b9
 LX000700,xed,kày,adv,,,,
 LX000701,xed,kày,interj,,,,
 LX000702,xed,káy,gram,,,,
@@ -715,12 +715,12 @@ LX000705,xed,kùzl-,v,,,,
 LX000706,xed,kùzlà,v,,,,
 LX000707,xed,kùzlàkú,vn,,,,
 LX000708,xed,kùzà,v.intr,,,,
-LX000709,xed,kàzàlgár,n,,,,b4bef1a3f8a88f938c7103a152f19c41
-LX000710,xed,kùzún,n,,,,7f0077f01ff2dc988ef5d80ba6bbf7e1
-LX000711,xed,kùzún-kùzún,adj,,,,83e909403a6b37cf3f2ee5d3887f34d5
-LX000712,xed,kì’yá,adj,,,,1e0078e345b5f3268b2f6bbd9c24291e
-LX000713,xed,ká’ù,n,,,,a3d28770f81486213196c81ef733b839
-LX000714,xed,kù’úáxà,n,,,,bb35a4503e6d1ae7c5d2bc99a2dd796d
+LX000709,xed,kàzàlgár,n,,,,a4c8dfde34ff7c3af115cc18965c3834 ; b4bef1a3f8a88f938c7103a152f19c41
+LX000710,xed,kùzún,n,,,,5b2bf87dc089072c8e566b201d633240 ; 7f0077f01ff2dc988ef5d80ba6bbf7e1
+LX000711,xed,kùzún-kùzún,adj,,,,7d5b782ce272bd55be89dd82847b8ccd ; 83e909403a6b37cf3f2ee5d3887f34d5
+LX000712,xed,kì’yá,adj,,,,1e0078e345b5f3268b2f6bbd9c24291e ; 6373b36d6de2b37e0a8703d753e1e902
+LX000713,xed,ká’ù,n,,,,a3d28770f81486213196c81ef733b839 ; a565a4c168ebbf8c0caca4f3f40d366d
+LX000714,xed,kù’úáxà,n,,,,9a34cda33918f2a9a9401540eaf34135 ; bb35a4503e6d1ae7c5d2bc99a2dd796d
 LX000715,xed,lɓá,v.tr,,,,
 LX000716,xed,ldə́ŋ,n,,,,
 ldgh-,xed,ldgh-,v,,,,
@@ -774,279 +774,279 @@ LX000761,xed,láxà,n,,,,
 LX000762,xed,lázgláftà,n,,,,
 LX000763,xed,lúà,n,,,,
 LX000764,xed,"-lù, -lú",pron,,,LX000763,
-LX000765,xed,mbɗà,v,,,,1607272cb12cec65a68a5619e37c2935
-LX000766,xed,mbɗàkú,vn,,,,a5f8fe8ee33e4106f14c43ab4e3cd9ac
-LX000767,xed,mbɗìmkàlà,n,,,,a603ad250484dfd0ec1f745ded7a2020
-LX000768,xed,mbgá,n,,,,3e90bdebad810fe8866d0599db534f4a
-LX000769,xed,mbgá klèr,n,,,,294fd13fa3cfd6783159299f7f6e3efd
-LX000770,xed,mblì,n,,,,210b2c230a6f0c7cd18388a32648f279
-LX000771,xed,mblàm,n,,,,fe77c5aec1553453e8e0dbf66493bc13
+LX000765,xed,mbɗà,v,,,,1607272cb12cec65a68a5619e37c2935 ; fb4fe26bc127c2c8a51c8c5b6ae0bd6d
+LX000766,xed,mbɗàkú,vn,,,,54b5b66f035d9b8545a915ea31995c3d ; a5f8fe8ee33e4106f14c43ab4e3cd9ac
+LX000767,xed,mbɗìmkàlà,n,,,,5b5dff6e2bc00398efc4a9c4a6b0f0e7 ; a603ad250484dfd0ec1f745ded7a2020
+LX000768,xed,mbgá,n,,,,1bcfba02525e2d2747e5394147940629 ; 3e90bdebad810fe8866d0599db534f4a
+LX000769,xed,mbgá klèr,n,,,,294fd13fa3cfd6783159299f7f6e3efd ; 88c56d432a281d0927e8558b8cc4c24c
+LX000770,xed,mblì,n,,,,210b2c230a6f0c7cd18388a32648f279 ; bc505c869f8c3052d09b03745765f883
+LX000771,xed,mblàm,n,,,,f0f5f01d248895ad79df0ba3703b4d0b ; fe77c5aec1553453e8e0dbf66493bc13
 LX000772,xed,mbrə́zánà,n,,,,
-LX000773,xed,mbrákú,n,,,,921663deca98ea02828c14b812f29023
+LX000773,xed,mbrákú,n,,,,7f371f287d50d71633f5650688be3ece ; 921663deca98ea02828c14b812f29023
 LX000774,xed,mbsá,v.tr,,,,
 LX000775,xed,mbwghù,n,,,,
 LX000776,xed,mbxà’w,n,,,,
-LX000777,xed,mbzà,v.intr/tr,,,,b56a73fa402a8725b65c75abfd190921
-LX000778,xed,mbzàkú,vn,,,,523d3eca6f8aceccac64abed4b7695e3
-LX000779,xed,mbà,v unsp,,,,8d8af068dc94269125c4182059a040ba
-LX000780,xed,mbí zìm,n,,,,be3a92ed1534baf4d38bfffaba9d1535
+LX000777,xed,mbzà,v.intr/tr,,,,b56a73fa402a8725b65c75abfd190921 ; fe3dfb51ad9dcc3fcfad1c46728a9882
+LX000778,xed,mbzàkú,vn,,,,2a563c9152a49ab26116af5896497c40 ; 523d3eca6f8aceccac64abed4b7695e3
+LX000779,xed,mbà,v unsp,,,,8d8af068dc94269125c4182059a040ba ; f1286af8477ebc5c76f2ab1d589bcbb9
+LX000780,xed,mbí zìm,n,,,,4aef003f820b97b8d742783f16fdaf0d ; be3a92ed1534baf4d38bfffaba9d1535
 LX000781,xed,mbìɓí,n,,,,
-LX000782,xed,mbàɗ,adv,,,,aae57f6112f0b3493b3053fe4ad96c00
-LX000783,xed,mbàɗá,n,,,,5b6678ae818c122154de31a2e7415a78
-LX000784,xed,mbàɗá,v.intr,"ungrammatical with direct or indirect object markers: *mbà?ìxá mbà?á for 'he walked for me', for making somebody walk around see the verb 'wáwà': take a walk","agrammatical avec les marqueurs d’objet direct ou indirect, *mbà?ìxá mbà?á pour 'il a marché pour mo' ou 'mbà?ànámbà?á' pour 'il l’a fait marcher', pour 'promener quelqu'un', voir le verbe 'wáwà':se promener",,3deb5be1dd5cd7bccd17855cfc502d63
-LX000785,xed,mbéɗèw,n,,,,5ddba26b4c65c665753e33a5da396966
+LX000782,xed,mbàɗ,adv,,,,aae57f6112f0b3493b3053fe4ad96c00 ; bd98e8d17e8cac93c2477c717942e041
+LX000783,xed,mbàɗá,n,,,,5b6678ae818c122154de31a2e7415a78 ; d75712402ea880398ac4f9b9a6fcc0b6
+LX000784,xed,mbàɗá,v.intr,"ungrammatical with direct or indirect object markers: *mbà?ìxá mbà?á for 'he walked for me', for making somebody walk around see the verb 'wáwà': take a walk","agrammatical avec les marqueurs d’objet direct ou indirect, *mbà?ìxá mbà?á pour 'il a marché pour mo' ou 'mbà?ànámbà?á' pour 'il l’a fait marcher', pour 'promener quelqu'un', voir le verbe 'wáwà':se promener",,0721f5dd3afdd0372cc5c47742094fd2 ; 3deb5be1dd5cd7bccd17855cfc502d63
+LX000785,xed,mbéɗèw,n,,,,427360fc7203c82078123561dc80810e ; 5ddba26b4c65c665753e33a5da396966
 LX000786,xed,mbùghù,n,,,,
-LX000787,xed,mbím,adj,,,,1ffb0be93975f281eb0302c6de0cc114
-LX000788,xed,mbàmbà,n,,,,db2f9e134f900351d0830bd4d3a5d91c
-LX000789,xed,mbítsá,np,,,LX000790,27e08e59ce9273aa41ee68184c95ba04
+LX000787,xed,mbím,adj,,,,1c9d67e9e5830ea6badc62d9eb5a2f0b ; 1ffb0be93975f281eb0302c6de0cc114
+LX000788,xed,mbàmbà,n,,,,89e19d7833f4973f668bab51cd778f84 ; db2f9e134f900351d0830bd4d3a5d91c
+LX000789,xed,mbítsá,np,,,LX000790,27e08e59ce9273aa41ee68184c95ba04 ; e11aa0f2951507f0b1d909599d01b46e
 LX000790,xed,mbítsá,v.intr,,,,
-LX000791,xed,mbútì,n,,,,ceddf577277d9d10cdb6b1712b53a582
-LX000792,xed,mbàzá,v.intr,"takes cognate object, requires the third person singular object if a nominal object is added","prend l’objet cognat, exige l’objet de 3e personne singulier si on ajoute un objet nominal",,d9e0021fe9ee43272122a62113d6d7d7
-LX000793,xed,mbàzá,n,,,,be671a2b2bd08741512c0e7d78423183
-LX000794,xed,mbízà,n,,,,c6418b07faeab399d1709c2a7d7c7ba9
+LX000791,xed,mbútì,n,,,,ceddf577277d9d10cdb6b1712b53a582 ; e258da7012bfb50fd1c7ddc468979a71
+LX000792,xed,mbàzá,v.intr,"takes cognate object, requires the third person singular object if a nominal object is added","prend l’objet cognat, exige l’objet de 3e personne singulier si on ajoute un objet nominal",,7d2031911b3a65683c3f3589f4f7b3b0 ; d9e0021fe9ee43272122a62113d6d7d7
+LX000793,xed,mbàzá,n,,,,01f47f2c217b3e3db90ee9ed4133ccf2 ; be671a2b2bd08741512c0e7d78423183
+LX000794,xed,mbízà,n,,,,6ee836b5ab5a827b1fe4b1ef1218a0d8 ; c6418b07faeab399d1709c2a7d7c7ba9
 LX000795,xed,mbùzàmbùzà,n,"the powder causes intense itching of the skin, cannot be washed off with water alone","cette poudre provoque d’intenses démangeaisons, on ne peut s’en débarraser en se lavant simplement avec de l’eau",,
 LX000796,xed,mbù’á,v,,,,
 LX000797,xed,mə́dmə́ddày,n,,,,
-LX000798,xed,mghám,n,,,,2c98a4013842a6b65e1be9fcaf2ddcff
-LX000799,xed,mghámá gàhlá,n,,,,94387a0a0ba2934128aacde7fae639c3
+LX000798,xed,mghám,n,,,,2c98a4013842a6b65e1be9fcaf2ddcff ; ef271adc5d6cf3bcde03d5839c660d1a
+LX000799,xed,mghámá gàhlá,n,,,,94387a0a0ba2934128aacde7fae639c3 ; e402026e93b4641867a500873d2f2511
 mitsika,xed,mitsika,n,,,,
-LX000800,xed,mkwì,n,,,,3fe15ee414dfd81dc76ae6213b68e3c6
-LX000801,xed,mndə̀r,n,,,,743f3564d569c571b6438181dc9b91c5
-LX000802,xed,mndə̀rgà,n,,,,6a3aa06bd65ed0c37a4385fd9b2d0a6a
-LX000803,xed,mndà,v unsp,,,,1eb58346a96c851189b6bcdaa3481124
-LX000804,xed,mndú,n,,,,7233f4271016fbe9ce3d41a693767416
-LX000805,xed,mndèghí,n,,,,0506eaa152921515cd0640b4106ab029
-LX000806,xed,mndán,gram,,,,8dc13b7442ef4788233b5f2965c3393f
-LX000807,xed,mndà-ná-f-mndà,v.tr,,,,80b0776415205aadbd5b64f242a8f104
-LX000808,xed,mná,v,with the extension f ‘up’ means ‘accuse’,"avec l’extension f “en haut”, signifie ‘accuser'",,41c8622f7304d71ba1f822b169fbb5ce
-LX000809,xed,mnák,n,,,,c9635779ec9ea11f39c8ed71341fa87e
-LX000810,xed,mnámnà,v,,,,0d95c2aaa9928551397e1374c4523ca1
-LX000811,xed,mná-n-mnà,v,,,,816c19359c3b0107d4252eb610a07c03
+LX000800,xed,mkwì,n,,,,3fe15ee414dfd81dc76ae6213b68e3c6 ; 8ac4d1aea44f9cd5e9e51c459a6e5f82
+LX000801,xed,mndə̀r,n,,,,743f3564d569c571b6438181dc9b91c5 ; a448c8e092db45c9bf8e52563dd62382
+LX000802,xed,mndə̀rgà,n,,,,06ec762f954ea1e4ccbc32d0e3bd9aa5 ; 6a3aa06bd65ed0c37a4385fd9b2d0a6a
+LX000803,xed,mndà,v unsp,,,,054fefe7d918588139f3c8cc6ec4fa3d ; 1eb58346a96c851189b6bcdaa3481124
+LX000804,xed,mndú,n,,,,7233f4271016fbe9ce3d41a693767416 ; 91febee9b0eafdf351cde126b10b2025
+LX000805,xed,mndèghí,n,,,,0506eaa152921515cd0640b4106ab029 ; db44417a3d7ee71dfede81be3abe6c5f
+LX000806,xed,mndán,gram,,,,239754ba67dfb0a7392ea82feba118a7 ; 8dc13b7442ef4788233b5f2965c3393f
+LX000807,xed,mndà-ná-f-mndà,v.tr,,,,2e3044fae6ff71c1da6f5a45a43c5ec9 ; 80b0776415205aadbd5b64f242a8f104
+LX000808,xed,mná,v,with the extension f ‘up’ means ‘accuse’,"avec l’extension f “en haut”, signifie ‘accuser'",,41c8622f7304d71ba1f822b169fbb5ce ; 6ee8e1dbe51ffc6e37a599661e4879ad
+LX000809,xed,mnák,n,,,,c9635779ec9ea11f39c8ed71341fa87e ; d9ee420b6fe27a6191d17d6321fd18b8
+LX000810,xed,mnámnà,v,,,,0d95c2aaa9928551397e1374c4523ca1 ; af59f7c78166672409d16796ef6183ba
+LX000811,xed,mná-n-mnà,v,,,,54db88b2e287959c8cac995f085c6543 ; 816c19359c3b0107d4252eb610a07c03
 LX000812,xed,mná-nà-ghá-mná,v,,,,
 LX000813,xed,msàk,num,,,,
-LX000814,xed,mtà,v.intr,there is no reduplicated form without extensions,pas de forme rédupliquée sans extensions,,64320d49dd9d119164d35bd5e3d391c8
-LX000815,xed,mtá,adj,,,,2eda08d4354fff8fba51dc341c828c1c
-LX000816,xed,mták,n,,,,495da3f8ed0b3e42282fdd3f025bdd60
-LX000817,xed,mtàkú,n,,,,476d89bbf9f8f788b8e0f843d799720e
-LX000818,xed,mtúmtà,v,,,,4b25684de3939a08796c492e6a656583
-LX000819,xed,mtàrák,n,,,,468d5bdb890328dccad01900a2fd6459
-LX000820,xed,má,n,,,,7ee5c0af2a674860dd5531957038569e
+LX000814,xed,mtà,v.intr,there is no reduplicated form without extensions,pas de forme rédupliquée sans extensions,,64320d49dd9d119164d35bd5e3d391c8 ; d4a60d08c5a4d9c594b2e887c1ffd587
+LX000815,xed,mtá,adj,,,,2eda08d4354fff8fba51dc341c828c1c ; 563b28887da60edeebd090adc0d120f8
+LX000816,xed,mták,n,,,,495da3f8ed0b3e42282fdd3f025bdd60 ; 78c887df16cb96502a2d6cb66d181807
+LX000817,xed,mtàkú,n,,,,2e4e461673efcf7d974b705fb5dd21fe ; 476d89bbf9f8f788b8e0f843d799720e
+LX000818,xed,mtúmtà,v,,,,4b25684de3939a08796c492e6a656583 ; 54f95001089104a2fbbc914f734c21cb
+LX000819,xed,mtàrák,n,,,,468d5bdb890328dccad01900a2fd6459 ; 623ac625419505ad52fdb3ecd078865e
+LX000820,xed,má,n,,,,7ee5c0af2a674860dd5531957038569e ; ea38312cb6b7b44bb4864d3b76da6f93
 LX000821,xed,mà,prep,,,,
 LX000822,xed,mà,gram,,,,
 LX000823,xed,mì,n,,,,
 LX000824,xed,mù,prep,,,,
 LX000825,xed,mà,gram,,,,
-LX000826,xed,mà mú,adv,,,,627634e43aa629185a084cbaaa6b491f
-LX000827,xed,má ndá,adv,,,,0c66ce200f9588a8d197cbe160bcc726
+LX000826,xed,mà mú,adv,,,,01a8a2ab60a4fe886d47a618aadc6072 ; 627634e43aa629185a084cbaaa6b491f
+LX000827,xed,má ndá,adv,,,,0c66ce200f9588a8d197cbe160bcc726 ; c83af5293fc06334d6c267e5e9f5e007
 LX000828,xed,má pɗàkà,n,,,,
-LX000829,xed,má xdí xdí,n,,,,6e14c47f6427c1edef5a20250d62ac4d
+LX000829,xed,má xdí xdí,n,,,,68d22af05dcb0e35c6e3bed504e3e017 ; 6e14c47f6427c1edef5a20250d62ac4d
 LX000830,xed,mà xúɗí,n,,,,
-LX000831,xed,máɓə̀hl,n,,,,15f878743f9228485ede1636cf03254d
+LX000831,xed,máɓə̀hl,n,,,,15f878743f9228485ede1636cf03254d ; fad6fb7b9492e964d50721ee48435770
 LX000832,xed,máɓə́rgə̀də̀v,n,,,,
 LX000833,xed,máɓərgədvə,n,,,,
-LX000834,xed,mábá,n,,,,be5d54599b4ea3bb1fd0863bebd4c790
-LX000835,xed,màdə̀mbə́zlà,n,,,,bbf057fa3e43767027a116223848f703
-LX000836,xed,màdvà,n,,,,fa839a6110f6738e6d2c2676cb64f701
+LX000834,xed,mábá,n,,,,1239f983430d68032a5b661db69912ae ; be5d54599b4ea3bb1fd0863bebd4c790
+LX000835,xed,màdə̀mbə́zlà,n,,,,bbf057fa3e43767027a116223848f703 ; c9c40a42a647fdd4b549cf657801b7ea
+LX000836,xed,màdvà,n,,,,c3bafeef03ab0cd51222649abc7edcec ; fa839a6110f6738e6d2c2676cb64f701
 LX000837,xed,mídz-,n,,,,
-LX000838,xed,mádzə̀fdzə̀f,n,,,,8aa15669d10ca8e7cd97f818fa6158ea
+LX000838,xed,mádzə̀fdzə̀f,n,,,,43cc6282d6a364884688148ae7b6f075 ; 8aa15669d10ca8e7cd97f818fa6158ea
 LX000839,xed,mídzá,n,,,,
-LX000840,xed,mádzák,n,,,,292bf67d12ca3fb3315479c5c4094674
-LX000841,xed,mìdà,prep,,,,15b625c51b99e6d7b5d8d3d07df9e72e
-LX000842,xed,múdúbí,n,,,,41d6b389a52561989c724d9ed56c785d
-LX000843,xed,màdùfágèɗ,n,,,,a179a327b71803115bb1a1ae6a8dc843
-LX000844,xed,mídón,n,,,,2f7cdf05e921db17a51c22e666837664
-LX000845,xed,màdúndì,n,,,,49ff7c304985f23736ee447487989dbc
+LX000840,xed,mádzák,n,,,,292bf67d12ca3fb3315479c5c4094674 ; 9b285fa661c8e80365cf30b90a8b5884
+LX000841,xed,mìdà,prep,,,,15b625c51b99e6d7b5d8d3d07df9e72e ; 68c799d6c7b80c06660c5c14f8f286bf
+LX000842,xed,múdúbí,n,,,,117724da5f0849cd0283c6e1a8a5cdea ; 41d6b389a52561989c724d9ed56c785d
+LX000843,xed,màdùfágèɗ,n,,,,a179a327b71803115bb1a1ae6a8dc843 ; d4dc9428292513e48966398b3c39fb80
+LX000844,xed,mídón,n,,,,011cfd24c6942203bcfa587a7e11476c ; 2f7cdf05e921db17a51c22e666837664
+LX000845,xed,màdúndì,n,,,,49ff7c304985f23736ee447487989dbc ; 7f76ada65d8499168d5856bca08468fb
 LX000846,xed,m`dáráyá,n,,,,
 LX000847,xed,mó-ghzú,np,,,,
 LX000848,xed,màgwyà,n,,,,
-LX000849,xed,màgzlə̀mbə́rə̀m,n,,,,0a278ce2785c0df73df93e07adcdba27
-LX000850,xed,mágá,v,cannot be followed by a nominal object in the sense of producing something,ne peut être suivi d’un complément d’objet nominal dans le sens de ‘fabriquer quelque chose’,,97c6dad0cf9e303135a621bc15409f39
-LX000851,xed,mágá súní,v,,,,e7326e8b8196d2f08a76431617f6ba44
-LX000852,xed,mágá tá jàháŋgàl,v,,,,bf59cfe8018693ac3d15ad0352790212
+LX000849,xed,màgzlə̀mbə́rə̀m,n,,,,0a278ce2785c0df73df93e07adcdba27 ; b78ff4b0b2a813809a1bde3331ae7680
+LX000850,xed,mágá,v,cannot be followed by a nominal object in the sense of producing something,ne peut être suivi d’un complément d’objet nominal dans le sens de ‘fabriquer quelque chose’,,97c6dad0cf9e303135a621bc15409f39 ; a4429d933a3facd69d82742a42de07a0
+LX000851,xed,mágá súní,v,,,,78eefa8d9ef6f2b7cf698ba6cac855c1 ; e7326e8b8196d2f08a76431617f6ba44
+LX000852,xed,mágá tá jàháŋgàl,v,,,,3140864125eedf87738785848836be74 ; bf59cfe8018693ac3d15ad0352790212
 LX000853,xed,màgàsàr,n,,,,
 LX000854,xed,mágúyà,n,,,,
-LX000855,xed,mùgúzùr,n,,,,37c8fedd52d6024985839a4f4d170bf0
-LX000856,xed,màhlə́mtsə̀k,n,,,,24b133232c200949cfa880684d078aab
-LX000857,xed,máhlkétéghwá,n,,,,b7a9578ca1a06b0861a4e61ad7ad2b35
-LX000858,xed,máhlák,n,,,,aef5187c2b6d90af8036d9056eabfbd7
-LX000859,xed,màhlìví ndzà,n,,,,c84fd14d073063bc0db24f48d79c9dc2
-LX000860,xed,máhù,n,,,,03551dedf1c8fbf5850b651114701175
+LX000855,xed,mùgúzùr,n,,,,37c8fedd52d6024985839a4f4d170bf0 ; 8b2e6a8d4363dd0daf72f1802d08a8cc
+LX000856,xed,màhlə́mtsə̀k,n,,,,24b133232c200949cfa880684d078aab ; 94ed97de286c1c80f54017fc7dde9211
+LX000857,xed,máhlkétéghwá,n,,,,9d570c88d9f9daae0f1473bba2817a58 ; b7a9578ca1a06b0861a4e61ad7ad2b35
+LX000858,xed,máhlák,n,,,,aef5187c2b6d90af8036d9056eabfbd7 ; f65711ab2f3cf01eea48baa12b42c73a
+LX000859,xed,màhlìví ndzà,n,,,,1571c5d6564bf23ddb672db2f3b20355 ; c84fd14d073063bc0db24f48d79c9dc2
+LX000860,xed,máhù,n,,,,03551dedf1c8fbf5850b651114701175 ; e756d89cc34b980095d0e3ca65549479
 LX000861,xed,mùhúl,n,,,,
 LX000862,xed,mòhàvá,np,,,,
 LX000863,xed,míjí,n,vocative: form of address to one’s own or to somebody’s else mother in-law; possessive forms are formed with the root 'mídzá',terme d’addresse pour sa propre belle-mère ou pour celle de quelqu'un d’autre; les formes possessives sont formées sur la racine 'mídzá',,
-LX000864,xed,mákɗàkátándándán,n,,,,26ffbbb3f4b664420e546a7f4c5b130c
+LX000864,xed,mákɗàkátándándán,n,,,,26ffbbb3f4b664420e546a7f4c5b130c ; 31c0daf87a9e697b0d512f10e58a85ef
 LX000865,xed,màkwlékwlè,n,,,,
-LX000866,xed,mákwà,n,,,,061f242a6ac485e7617753fb7f5d64aa
+LX000866,xed,mákwà,n,,,,061f242a6ac485e7617753fb7f5d64aa ; 896563183e412fbb9f474a1d1d65459b
 LX000867,xed,mákú,n,,,,
-LX000868,xed,mákùlékùlá,n,,,,e02d809564bce7e6e6f6c6bbcbc9098a
-LX000869,xed,mùkúmà,n,,,,cb7a74466465384f641b73cd7272c17f
-LX000870,xed,mákárántá,n,,,,dcc56ecae09d5fe8ce5ea2b7d5096af4
-LX000871,xed,mùkú’,num,,,,a33d298ef95f0ad385807df03e2471c9
-LX000872,xed,màl,adj,,,,23bca0b86ec7b0181bf89346cfee7cc5
-LX000873,xed,màlá,v unsp,,,,8d385f637ca44d698a46c6abe27551b8
-LX000874,xed,màlí,n,,,,5f7c651db42e1e8137ca9955e2c9d510
+LX000868,xed,mákùlékùlá,n,,,,dfd183ed83588c8fa3e32baab80bf20a ; e02d809564bce7e6e6f6c6bbcbc9098a
+LX000869,xed,mùkúmà,n,,,,35ee83c8afb8124bd0c043ced2aabed3 ; cb7a74466465384f641b73cd7272c17f
+LX000870,xed,mákárántá,n,,,,d338261e9c81ccf8f7c79afe4cbaaac7 ; dcc56ecae09d5fe8ce5ea2b7d5096af4
+LX000871,xed,mùkú’,num,,,,917768a83fea825a42186fae9824ad18 ; a33d298ef95f0ad385807df03e2471c9
+LX000872,xed,màl,adj,,,,23bca0b86ec7b0181bf89346cfee7cc5 ; d6dc1ef24a8e368bfef14697f4bf7cf7
+LX000873,xed,màlá,v unsp,,,,3015c6afdad0ad081ec0d1a3aace4075 ; 8d385f637ca44d698a46c6abe27551b8
+LX000874,xed,màlí,n,,,,5f7c651db42e1e8137ca9955e2c9d510 ; 978f05b51f76963309595769c4b55149
 LX000875,xed,málá,adj,,,,
-LX000876,xed,málá,n,,,,0cc985557f47ff55014c8f31314d0eca
+LX000876,xed,málá,n,,,,0cc985557f47ff55014c8f31314d0eca ; 5b3648b06bbe398cca1c108c21f6fa5f
 LX000877,xed,màlàghwmàlà,v,,,,
 LX000878,xed,mìndrímímì,n,,,,
-LX000879,xed,mìndrìmímì,n,,,,b2e2b39fc541e9638295836e20504ffd
-LX000880,xed,mìndrìmímì,adj,,,,b2e2b39fc541e9638295836e20504ffd
-LX000881,xed,mándá,adv,,,,16c3285e502c724a41233171f5d7ad8f
-LX000882,xed,múndùxwá,n,,,,ae27796e7eb68e9dbb50baeba9e5e3fe
-LX000883,xed,mángá,adv,,,,4cc1e08cbe90771c305fc47e66b6b129
-LX000884,xed,màngà,n,,,,10bc8c0816f779a37ae011bd3727c70b
+LX000879,xed,mìndrìmímì,n,,,,544410c9085b45ffcd859450c673c4c4 ; b2e2b39fc541e9638295836e20504ffd
+LX000880,xed,mìndrìmímì,adj,,,,544410c9085b45ffcd859450c673c4c4 ; b2e2b39fc541e9638295836e20504ffd
+LX000881,xed,mándá,adv,,,,16c3285e502c724a41233171f5d7ad8f ; a106242316311f316070671ce7438b9b
+LX000882,xed,múndùxwá,n,,,,a6dc5d292bdf7e5c2cf1cd9187762f00 ; ae27796e7eb68e9dbb50baeba9e5e3fe
+LX000883,xed,mángá,adv,,,,4cc1e08cbe90771c305fc47e66b6b129 ; 92ae21e7345cb2cddcf3a180295bc5cc
+LX000884,xed,màngà,n,,,,10bc8c0816f779a37ae011bd3727c70b ; a6a716e2ae69c351d137598f96ccf8f0
 LX000885,xed,míntghà,n,,,,
 LX000886,xed,mántsá,adv,,,,
 LX000887,xed,mántsá má,gram,,,,
-LX000888,xed,mìnzìkw’,n,,,,524935192ae808507e1f99718b0e22f0
-LX000889,xed,mìnzíl,n,,,,4a35ab89c7646e5abf36eaef18ff6e86
-LX000890,xed,màná,v,,,,f666fceead3623cc04f06b4849d12d11
-LX000891,xed,màná,v,,,,bf8c5a26947129e7fc52ddf9e063fd90
-LX000892,xed,mùpùxwà,n,,,,060d13f0472914a683970f785c90576b
-LX000893,xed,màrwà,n,,,,85795ddb9f541d8c7959bc2e0fffa2b7
-LX000894,xed,màrwàghàtálàkw,n,,,,0be485d9e3ed8adf9d9802a7ee6be990
-LX000895,xed,màrá,v.intr,,,,b541478204cadb24a689aae36531d023
-LX000896,xed,màràkw,n,,,,afc5406b7acd29cbe47789f95d861ef6
+LX000888,xed,mìnzìkw’,n,,,,524935192ae808507e1f99718b0e22f0 ; 94a2a9a36d1405d665af70d8ef2a4e76
+LX000889,xed,mìnzíl,n,,,,4a35ab89c7646e5abf36eaef18ff6e86 ; 5344ec9d3bee3c8034679d5ee38c7470
+LX000890,xed,màná,v,,,,6ff0f188eceb1cc78bc44b75a0577bac ; f666fceead3623cc04f06b4849d12d11
+LX000891,xed,màná,v,,,,94206343eaa01789056ca88ed6e9a92c ; bf8c5a26947129e7fc52ddf9e063fd90
+LX000892,xed,mùpùxwà,n,,,,060d13f0472914a683970f785c90576b ; 8c2b097f7b22a9a20ec4f01301ae6a65
+LX000893,xed,màrwà,n,,,,85795ddb9f541d8c7959bc2e0fffa2b7 ; e36e87bd229a70b0aad032605ebba51d
+LX000894,xed,màrwàghàtálàkw,n,,,,0be485d9e3ed8adf9d9802a7ee6be990 ; 34ef9a1e41fc6fa8505246f3caafc71d
+LX000895,xed,màrá,v.intr,,,,362c7767b0ede8533a394e9b370f8c32 ; b541478204cadb24a689aae36531d023
+LX000896,xed,màràkw,n,,,,0a7e15ce847e26119cf7deb4d786c911 ; afc5406b7acd29cbe47789f95d861ef6
 LX000897,xed,màràkw tà dá kwàsáy’,n,,,,
 LX000898,xed,mìstí,n,,,,
-LX000899,xed,mì-stí,prep,,,,e4edb03c5f7c163fff86cbabb5eaf1c8
-LX000900,xed,místík,n,,,,f3d692958a2e2417094dfb2d2578c542
-LX000901,xed,mìs-á-,prep,,,,83c6288e3c61a54fa7baa3a2c1c01852
-LX000902,xed,másá,v,,,,831e50c4336e2847ec36c9ffe6ff2d59
-LX000903,xed,másáɓì,n,,,,dd3858819bfee23fa3f57a2d3feb701f
+LX000899,xed,mì-stí,prep,,,,c945494df9e6acedff8fe86587e0de33 ; e4edb03c5f7c163fff86cbabb5eaf1c8
+LX000900,xed,místík,n,,,,457178ce13e5bb0d7cbae9a1559d3a3e ; f3d692958a2e2417094dfb2d2578c542
+LX000901,xed,mìs-á-,prep,,,,83c6288e3c61a54fa7baa3a2c1c01852 ; c76260cdb369c9b97ca0f1e14510c0ed
+LX000902,xed,másá,v,,,,831e50c4336e2847ec36c9ffe6ff2d59 ; f3a251a6d9657f743ccdcb9ab1f01749
+LX000903,xed,másáɓì,n,,,,066924a40c289ee1cf65b655818a4cec ; dd3858819bfee23fa3f57a2d3feb701f
 LX000904,xed,másá-f-másá,v,,,,
 LX000905,xed,más-ú-másá,v,,,,
-LX000906,xed,mìsí-mìsím,adj,,,,71ad57531289b71e83d2fed78d1b5504
+LX000906,xed,mìsí-mìsím,adj,,,,71ad57531289b71e83d2fed78d1b5504 ; eba5ca7e81021ab33d9d3993932dfc32
 LX000907,xed,más-íŋ-másá,v,,,,
-LX000908,xed,mátrə́ghày,n,,,,284c70c49adbb9c65a3ad63800f3406b
+LX000908,xed,mátrə́ghày,n,,,,284c70c49adbb9c65a3ad63800f3406b ; 6052be199169a99b4976567458db1b03
 LX000909,xed,màtrìɗíɗì,n,,,,
-LX000910,xed,mùtsá,v.tr,reduplicated form without extensions is ungrammatical,les formes rédupliquées sans extensions sont agrammaticales,,71a3b9b43ebb1027b6f4aa749bb04d93
-LX000911,xed,mìtsìtsì’ìà,n,,,,684c3a317075c245b841df3a2649d9ce
+LX000910,xed,mùtsá,v.tr,reduplicated form without extensions is ungrammatical,les formes rédupliquées sans extensions sont agrammaticales,,71a3b9b43ebb1027b6f4aa749bb04d93 ; 810dd26f15541e49dafce0a5643754b0
+LX000911,xed,mìtsìtsì’ìà,n,,,,684c3a317075c245b841df3a2649d9ce ; b6455c429c224d262cbe04329ecf7e2b
 LX000912,xed,màtsàwtsàw,n,,,,
-LX000913,xed,mútá,n,,,,10637eb961cb7bfdc127eb5dd2406ea7
+LX000913,xed,mútá,n,,,,10637eb961cb7bfdc127eb5dd2406ea7 ; 1fbd411af01538d054310b2cd5498736
 LX000914,xed,mátákám,n,,,,
-LX000915,xed,mútúlgús,n,,,,7c7b02915f99bb54de23d62bf74d3ae6
-LX000916,xed,mìtítkwíɗ,n,,,,de86f5af066de1d1b8aa7dfb06cc8588
+LX000915,xed,mútúlgús,n,,,,7c7b02915f99bb54de23d62bf74d3ae6 ; 964d47de08a8cb20ec951d17adfe7c9c
+LX000916,xed,mìtítkwíɗ,n,,,,680627a50864421443f77246395f0249 ; de86f5af066de1d1b8aa7dfb06cc8588
 LX000917,xed,mátéwélwél,n,,,,
 LX000918,xed,mátéwézlwézl,n,,,,
-LX000919,xed,múvùs,n,,,,4332185aa5b3865f69be572a05c17cbf
-LX000920,xed,màxbá,n,"at the end of a period of two or three years, if these animals had young ones, one gives one or two young ones to the person who raised them","au bout de deux ou trois ans, si ces animaux ont eu des petits, on en donne un ou deux à la personne qui les a élevés",,654b170dbbec14e45cd015c2f29af00e
-LX000921,xed,màxtsím,n,,,,fc71d327a3c5f747edf4dc14dad4415a
-LX000922,xed,múxtús,n,,,,0564f9705ea27c58c75e95ef0e3e43f0
-LX000923,xed,máxàɗék,np,,,,ca13956399823c46ed3ba3b9e5912f15
+LX000919,xed,múvùs,n,,,,4332185aa5b3865f69be572a05c17cbf ; 6ae4239496fdb6df637adc5e1e3c34f3
+LX000920,xed,màxbá,n,"at the end of a period of two or three years, if these animals had young ones, one gives one or two young ones to the person who raised them","au bout de deux ou trois ans, si ces animaux ont eu des petits, on en donne un ou deux à la personne qui les a élevés",,654b170dbbec14e45cd015c2f29af00e ; cefc8c16b78a679b8531e0a78402c5de
+LX000921,xed,màxtsím,n,,,,083481239ca434c02f725da4ea851ffe ; fc71d327a3c5f747edf4dc14dad4415a
+LX000922,xed,múxtús,n,,,,0564f9705ea27c58c75e95ef0e3e43f0 ; 23d2d3c0e6aeb785f1d5f60c7c0e1a37
+LX000923,xed,máxàɗék,np,,,,ca13956399823c46ed3ba3b9e5912f15 ; da592c16b216eedd37feacd9e3a9cfbd
 LX000924,xed,mùxúl,n,,,,
-LX000925,xed,màxínàk,n,,,,ef209c9a99569b3a65b368fdf07137f6
-LX000926,xed,máyá,n,,,,f72d223a96d1cef86adce6d5c78d99d6
-LX000927,xed,mázghúzghú,n,,,,d68b260c57232114d7a030a491675ea4
-LX000928,xed,màzlə̀mndáwày,n,"Reputed to move forward and backward without turning. It is not killed even when it appears in the compound. Apparently, it is difficult to distinguish between its head and its tail",On dit qu’il peut avancer ou reculer sans se retourner. On ne le tue pas même si on le trouve à l’intérieur de la concession. Il est difficile d’en distinguer la tête de la queue,,3bca044f8971a8beac762a895cf89f1c
-LX000929,xed,màá,v,see 'mà mú' for negative existential,voir 'mà mú' pour l’existentiel négatif,,8af3871e31e759e1d6fb097949000df1
-LX000930,xed,mìíŋtghà,n,,,,4702f49605eda3bf4ee8b6fceb0f0b64
-LX000931,xed,mì’í,n,"both singular 'màràkw' wife, woman, and plural mì’í ‘wives’ can be used with numerals larger than one, with the nominal plural marker '–xà' added the noun 'mì’í' doesn’t mean ‘wives’ anymore, but rather means ‘women’","le singulier màràkw ‘épouse, femme’ et le pluriel mì’í ‘épouses’ peuvent l’un et l’autre s’employer avec des numéraux supérieurs à un, si on ajoute la marque de pluriel '-xà', le nom 'mì’í' ne signifie plus ‘épouses’, mais plutôt ‘femmes",,1aa1675869aa33f00d6e101144005e83
+LX000925,xed,màxínàk,n,,,,c813cd56d436c44d94dd72d9a383f44f ; ef209c9a99569b3a65b368fdf07137f6
+LX000926,xed,máyá,n,,,,861e4796bc50895e855a143b0b4612b1 ; f72d223a96d1cef86adce6d5c78d99d6
+LX000927,xed,mázghúzghú,n,,,,a84b44c99ffb580554dede19c6f969a7 ; d68b260c57232114d7a030a491675ea4
+LX000928,xed,màzlə̀mndáwày,n,"Reputed to move forward and backward without turning. It is not killed even when it appears in the compound. Apparently, it is difficult to distinguish between its head and its tail",On dit qu’il peut avancer ou reculer sans se retourner. On ne le tue pas même si on le trouve à l’intérieur de la concession. Il est difficile d’en distinguer la tête de la queue,,3bca044f8971a8beac762a895cf89f1c ; ff51c29f0b5220ca33e0281d0a79b9a5
+LX000929,xed,màá,v,see 'mà mú' for negative existential,voir 'mà mú' pour l’existentiel négatif,,8af3871e31e759e1d6fb097949000df1 ; fdc3ea36bc2dcde82352d9067aa51335
+LX000930,xed,mìíŋtghà,n,,,,4702f49605eda3bf4ee8b6fceb0f0b64 ; dd7476e476b85eeb1846818ef28c3880
+LX000931,xed,mì’í,n,"both singular 'màràkw' wife, woman, and plural mì’í ‘wives’ can be used with numerals larger than one, with the nominal plural marker '–xà' added the noun 'mì’í' doesn’t mean ‘wives’ anymore, but rather means ‘women’","le singulier màràkw ‘épouse, femme’ et le pluriel mì’í ‘épouses’ peuvent l’un et l’autre s’employer avec des numéraux supérieurs à un, si on ajoute la marque de pluriel '-xà', le nom 'mì’í' ne signifie plus ‘épouses’, mais plutôt ‘femmes",,1aa1675869aa33f00d6e101144005e83 ; 97624559b333540ab30ca66d6fc29f71
 LX000932,xed,mì’íxà tà dzáwá skwì,n,,,,
 LX000933,xed,ndɓá dzvú,v.tr,,,,
 LX000934,xed,ndə̀sàn,num,,,,
-LX000935,xed,ndfíŋ,n,,,,4378fcd1d12182616016f3faeadc1f98
-LX000936,xed,ndfáŋ,num,,,,adc15a0a247de2ecc5d3f35e0282d290
-LX000937,xed,ndghà,v.intr,the subject is the vessel; in the transitive construction with 'ná' the object is the vessel,"le sujet est le récipient, dans la construction transitive avec 'ná' l’objet est le récipient",,752a909ccb1335d592baabf791ea587f
-LX000938,xed,ndghàkú,vn,,,,6e2fa7e0b8fc0b9424cedab5c66c0810
-LX000939,xed,ndghánàfndghá,v,,,,617cc47e45ac645b9e3e9d2f7a057ded
-LX000940,xed,ndgà,v.intr,the reduplicated form of ndgà without extensions is ungrammatical,la forme rédupliquée sans extensions est agrammaticale,,5e2551ba7498ccc99cade097e4aa5c59
-LX000941,xed,ndgàkú,n,,,,f89a3b3b80cae0c1e4cc678db17be526
-LX000942,xed,ndrá,v,,,,a1f9d297267bc478534313bb453c3170
-LX000943,xed,ndrú,vn,,,,2b2725f7977d78ce304670fe96886cc6
+LX000935,xed,ndfíŋ,n,,,,4378fcd1d12182616016f3faeadc1f98 ; d11840fddcdc30a237e7cd0aa6d21ecd
+LX000936,xed,ndfáŋ,num,,,,8050ab8dae5308b12f2791ee4a11fb50 ; adc15a0a247de2ecc5d3f35e0282d290
+LX000937,xed,ndghà,v.intr,the subject is the vessel; in the transitive construction with 'ná' the object is the vessel,"le sujet est le récipient, dans la construction transitive avec 'ná' l’objet est le récipient",,752a909ccb1335d592baabf791ea587f ; da23d2adba47bf2af267a9f6e0706aa8
+LX000938,xed,ndghàkú,vn,,,,6e2fa7e0b8fc0b9424cedab5c66c0810 ; caa3a3d3138448e4627c17d46b86f273
+LX000939,xed,ndghánàfndghá,v,,,,617cc47e45ac645b9e3e9d2f7a057ded ; 96728a0d9495ca842aa84aebdc1fc663
+LX000940,xed,ndgà,v.intr,the reduplicated form of ndgà without extensions is ungrammatical,la forme rédupliquée sans extensions est agrammaticale,,54731e904f5ab1c31bab74eee2137ac0 ; 5e2551ba7498ccc99cade097e4aa5c59
+LX000941,xed,ndgàkú,n,,,,bc019ade4def32f35ad9f7b913dcc065 ; f89a3b3b80cae0c1e4cc678db17be526
+LX000942,xed,ndrá,v,,,,41521d08854917f21d1f8361b4401c34 ; a1f9d297267bc478534313bb453c3170
+LX000943,xed,ndrú,vn,,,,045f4be37a1f78a9423501ed3bbac9fd ; 2b2725f7977d78ce304670fe96886cc6
 LX000944,xed,ndrá-ghzú,np,,,,
-LX000945,xed,ndrá-ghá-ndrá,v,,,,68162b56b05b0794a1dc699bb200f80a
+LX000945,xed,ndrá-ghá-ndrá,v,,,,51a0b2b9ead98aeb7b878ad33bef8161 ; 68162b56b05b0794a1dc699bb200f80a
 LX000946,xed,ndsàŋ,num,,,,
 LX000947,xed,ndzɗá,n,,,,
 LX000948,xed,ndzɗà,v.intr,,,,
 LX000949,xed,ndzvà,v.tr,,,,
 LX000950,xed,ndzà,v.intr,,,,
-LX000951,xed,ndzéghwá,n,,,,4af9b6d5fbfccf079590b8031d08268f
-LX000952,xed,ndzùgù,vn,,,,400ee9278d5a867b40ed8facb7bd6c9b
-LX000953,xed,ndzàkú,vn,,,,2bba382be958a8cf657d773c3923de4f
-LX000954,xed,ndzúm,n,,,,2c16dc3f73978886da791369d07c8720
-LX000955,xed,ndzáwá,n,,,,f8d9dbf74a7b336f370042b9d83f5354
-LX000956,xed,ndzàzlámà,n,,,,b6b2d442a29826643e0f6ab875571ca2
+LX000951,xed,ndzéghwá,n,,,,42e343f238e9cfbe8bfa500accadab39 ; 4af9b6d5fbfccf079590b8031d08268f
+LX000952,xed,ndzùgù,vn,,,,400ee9278d5a867b40ed8facb7bd6c9b ; edcb4ff14a79603cfc16eea4b7793dce
+LX000953,xed,ndzàkú,vn,,,,2bba382be958a8cf657d773c3923de4f ; 2e5dcbd3a8f81be6b2e69f1d3ddd0887
+LX000954,xed,ndzúm,n,,,,2c16dc3f73978886da791369d07c8720 ; cdfe63aaf819d3c1ccf57c0e9c1d8634
+LX000955,xed,ndzáwá,n,,,,228043fde1e7f38779d616f917dc3f22 ; f8d9dbf74a7b336f370042b9d83f5354
+LX000956,xed,ndzàzlámà,n,,,,b6b2d442a29826643e0f6ab875571ca2 ; d20b4a2fb9e1ec88a7bf0a1cfaf7d177
 LX000957,xed,ndà,v.tr,,,,
 LX000958,xed,ndá,prep,derives possessive predications,dérive les prédicats statifs,,
 LX000959,xed,ndí,prep,,,,
 LX000960,xed,ndèghùvà,n,,,,
-LX000961,xed,ndígà,adv,,,,8e2ea6174c7a8ac0762e0f92af73165a
-LX000962,xed,ŋɗàk,n,,,,59924262b64b1bbf43d850a17ce272d8
-LX000963,xed,ndálí,n,,,,0bae3754e8b1391df774a2530ef40689
-LX000964,xed,ndándánà,adv,,,LX000967,e8fee65b51776d854225e9b2a892687d
+LX000961,xed,ndígà,adv,,,,5d885b629628ceda0ac62c9cccba12fa ; 8e2ea6174c7a8ac0762e0f92af73165a
+LX000962,xed,ŋɗàk,n,,,,59924262b64b1bbf43d850a17ce272d8 ; eca060ab6b1ff71180bfb79207ea0cdf
+LX000963,xed,ndálí,n,,,,0bae3754e8b1391df774a2530ef40689 ; e20a6372de662b3c988355a21bebdc41
+LX000964,xed,ndándánà,adv,,,LX000967,b6c33f32fe60aabdb7b42114aa98570e ; e8fee65b51776d854225e9b2a892687d
 LX000965,xed,ndàná,v.intr,,,,
-LX000966,xed,ndànú,n,,,,7cb154b3bfd218f30ea883782d7acd77
-LX000967,xed,ndánáná,adv,,,LX000964,6dcd5f5f76415d5d255f8dd7b796e24f
-LX000968,xed,ndàná-p-ndàná,v,,,,ee7fa2856fa5914880f6e80678babab6
-LX000969,xed,ndírì,adj,,,,5fbe8eba119ef6e2d4458d6e89325543
-LX000970,xed,ndùrà,n,,,,93b857218230236631fbba98b5023c82
+LX000966,xed,ndànú,n,,,,7cb154b3bfd218f30ea883782d7acd77 ; e355afc0b7ad8382d8b9e5653d90094f
+LX000967,xed,ndánáná,adv,,,LX000964,6dcd5f5f76415d5d255f8dd7b796e24f ; 81a859c41ff6cab2c05ce2976ebbc210
+LX000968,xed,ndàná-p-ndàná,v,,,,0c2ccaddadf520c2e303cebb9b8661d8 ; ee7fa2856fa5914880f6e80678babab6
+LX000969,xed,ndírì,adj,,,,5fbe8eba119ef6e2d4458d6e89325543 ; 63b7f263396150030169a49e7834bdfd
+LX000970,xed,ndùrà,n,,,,93b857218230236631fbba98b5023c82 ; 940dd6f8c9d0b6406ccc77c8bbeb1132
 LX000971,xed,ndús,adv,,,,
-LX000972,xed,ndùsá,adj,,,,6d467410b7add24d92baee070399b468
-LX000973,xed,ndùsá,v.intr,,,,da9bb4f78c272a543d7b10ba7c598041
+LX000972,xed,ndùsá,adj,,,,6d467410b7add24d92baee070399b468 ; da6ee4c95b0f3fbc3e66f6d9fa3577b0
+LX000973,xed,ndùsá,v.intr,,,,da9bb4f78c272a543d7b10ba7c598041 ; e22a262ee4798254556099e23100e1ba
 LX000974,xed,ndùsá-ndùsá,adj,,,,
-LX000975,xed,ndì’ír,n,,,,0b46f35f38e0abd749b2adbd42146878
-LX000976,xed,ndá’árá,n,,,,e2b343e3f36a9147089e84845583edc4
+LX000975,xed,ndì’ír,n,,,,0b46f35f38e0abd749b2adbd42146878 ; 9b3865bcd3d720652b6b8bba2e05dd2d
+LX000976,xed,ndá’árá,n,,,,bf2d0ed07383c0dceaa13e16a947d9cf ; e2b343e3f36a9147089e84845583edc4
 LX000977,xed,nə̀,q,,,,
 LX000978,xed,ngə́rwák,n,,,,
-LX000979,xed,nghú,n,,,,6974d046c93ba0bbb23c4b2d22e35d79
-LX000980,xed,nghá vlì,n,,,,76bafc68bf333581c5c5ab1dae9fcddc
-LX000981,xed,nghá-f-nghá,v,,,,478767fba5ebd6f2f24a2466f5818f9b
-LX000982,xed,nghàkú,vn,,,,14b8b34fc01a477f41cd45060f0199fd
-LX000983,xed,nglə́vghá,n,,,,eba592468517abb04cb6fc610d67c066
+LX000979,xed,nghú,n,,,,6974d046c93ba0bbb23c4b2d22e35d79 ; 770c03fb7533e5f62a65314c5ce59aed
+LX000980,xed,nghá vlì,n,,,,2dd8bc4c68643700e940525925f0fc12 ; 76bafc68bf333581c5c5ab1dae9fcddc
+LX000981,xed,nghá-f-nghá,v,,,,2cc5ca1c91b02f7e8d3946b8fe2b5695 ; 478767fba5ebd6f2f24a2466f5818f9b
+LX000982,xed,nghàkú,vn,,,,14b8b34fc01a477f41cd45060f0199fd ; 3a5c39b6288a4b753791073e0f129347
+LX000983,xed,nglə́vghá,n,,,,38f71a600a6395e486bc29e86d0fc978 ; eba592468517abb04cb6fc610d67c066
 LX000984,xed,nglá,v.tr,,,,
-LX000985,xed,nglú,v,,,,ba504b49521796719be1b70676323d06
-LX000986,xed,ngrá,adj,,,,31211a95d62fa6953509991b1dadde48
-LX000987,xed,ngwlíŋ,n,,,,fff374f081897df25f610f24f445e338
-LX000988,xed,ngwàɗàk,n,,,,4e9c0ee973a7d66f317a7f38f8e0c0ea
+LX000985,xed,nglú,v,,,,39ae4f04401d4975a0a0e7455eaf7cf6 ; ba504b49521796719be1b70676323d06
+LX000986,xed,ngrá,adj,,,,31211a95d62fa6953509991b1dadde48 ; 878d6b659aa6211d4097675322e517a1
+LX000987,xed,ngwlíŋ,n,,,,217b0516afd4d49009f49e5fc8fc3c2d ; fff374f081897df25f610f24f445e338
+LX000988,xed,ngwàɗàk,n,,,,023948f180d984cc58cb43ac32db6cf3 ; 4e9c0ee973a7d66f317a7f38f8e0c0ea
 LX000989,xed,ngwàhlàr,n,,,,
-LX000990,xed,ngwàlèghwèɗ,n,,,,654ce3b083c2e5de33c8d34ddf3c84de
-LX000991,xed,ngwèrngwér,n,,,,2afd09d35540aa80cd2bf3e466e1c133
+LX000990,xed,ngwàlèghwèɗ,n,,,,3f6421a7cfe9eb0272b221e1b1cd51bc ; 654ce3b083c2e5de33c8d34ddf3c84de
+LX000991,xed,ngwèrngwér,n,,,,2afd09d35540aa80cd2bf3e466e1c133 ; ce09d6bd278a838eb3d300ca5cec998b
 LX000992,xed,ngà,v.tr,,,,
 LX000993,xed,ngá,gram,,,,
-LX000994,xed,ngá rgwá,np,,,,c1ea7e0dead9487be18c08d48b610ccb
-LX000995,xed,ngàbù,n,,,,ef04684437066bb3367e94a454c68455
+LX000994,xed,ngá rgwá,np,,,,adc8b41de5bb1fe0f31735b21a04e481 ; c1ea7e0dead9487be18c08d48b610ccb
+LX000995,xed,ngàbù,n,,,,98031e7835ba5629b130ea9422cc0719 ; ef04684437066bb3367e94a454c68455
 LX000996,xed,ngúɗíts,n,,,,
-LX000997,xed,ngíghìm,n,,,,9fb76abf235b9fdb3e9f51c2bd262583
-LX000998,xed,ngàhl ɗàfá,n,,,,cfc11aaeba7316234f834fac38a8b999
-LX000999,xed,ngálíbwá,n,,,,e35f24a7c0dda31c2d34887f32113a38
+LX000997,xed,ngíghìm,n,,,,4937649d278270b228c60fddad7ea73e ; 9fb76abf235b9fdb3e9f51c2bd262583
+LX000998,xed,ngàhl ɗàfá,n,,,,cfc11aaeba7316234f834fac38a8b999 ; fd11a29391345ff83d608669371a3adc
+LX000999,xed,ngálíbwá,n,,,,53dbf38d3b0251dc7cdb79da4ea06fc9 ; e35f24a7c0dda31c2d34887f32113a38
 LX001000,xed,ŋgúlíkà,n,,,,
-LX001001,xed,ngùlúm,n,,,,df2bf53f537889c4c2ca8b931de0d5e9
-LX001002,xed,ngàlàwáy’,n,,,,6aea797b12afc75bd179dd966df0b49d
+LX001001,xed,ngùlúm,n,,,,436c4d120710362b648f9092b11938a6 ; df2bf53f537889c4c2ca8b931de0d5e9
+LX001002,xed,ngàlàwáy’,n,,,,6aea797b12afc75bd179dd966df0b49d ; e83edca2cd0473fafbe8fb5fae163dd7
 LX001003,xed,ngàmngám,n,,,,
-LX001004,xed,ngánglù,vn,,,,8f1baac3890498141ba5dea145c9fcb4
-LX001005,xed,ngúrná,n,,,,4cb513d2ba2d63dcfc80a7a4558f30a7
-LX001006,xed,ngúrzlùŋ,n,,,,81dc9670a520cd1912834c3ce95b5c11
+LX001004,xed,ngánglù,vn,,,,53cdd944e09406f90a7394e0f41781d7 ; 8f1baac3890498141ba5dea145c9fcb4
+LX001005,xed,ngúrná,n,,,,4cb513d2ba2d63dcfc80a7a4558f30a7 ; c7768098237f40d77b453c2e4f83b40a
+LX001006,xed,ngúrzlùŋ,n,,,,81dc9670a520cd1912834c3ce95b5c11 ; d57287ad4cc493eba39d9cd90f3c4a9e
 LX001007,xed,ngàtsá,v.tr,,,,
-LX001008,xed,ngízlì,n,,,,348b49d7fbcd88a69a3162d4b5938efd
-LX001009,xed,ngì’í,v,,,,9640b348ffd5d5e90b268cd14f24ff67
-LX001010,xed,ngù’úál,n,,,,e30573b9ab686d44ac1f14c95e42ca3e
-LX001011,xed,ŋká’,n,,,,24e4e755af19fefb5dfd61275ad68795
-LX001012,xed,nnghá,v.tr,pl. 'nághá': voir ; not object directional,,,9592620ac00d9775f5552c281e154031
-LX001013,xed,ntfàŋ,n,,,,61ef7dcaf81ad6007fb6991d7fdcfc7c
-LX001014,xed,nzɗá,n,,,,a58cb22eb981ab111f73dc18d23e34a4
-LX001015,xed,nzéghwí,n,,,,712ef51f9fffc2073c2378469985479f
+LX001008,xed,ngízlì,n,,,,348b49d7fbcd88a69a3162d4b5938efd ; 873f7c71662bcdb43bb44fadcdba9773
+LX001009,xed,ngì’í,v,,,,165c628abdfaf94bb994a05d0f6652ff ; 9640b348ffd5d5e90b268cd14f24ff67
+LX001010,xed,ngù’úál,n,,,,913056f9e1321ff82de5f038260143aa ; e30573b9ab686d44ac1f14c95e42ca3e
+LX001011,xed,ŋká’,n,,,,24e4e755af19fefb5dfd61275ad68795 ; 8139e5f2259ada63e6283eafb057029f
+LX001012,xed,nnghá,v.tr,pl. 'nághá': voir ; not object directional,,,941b54f59f8508034bdc2f41363bd6f5 ; 9592620ac00d9775f5552c281e154031
+LX001013,xed,ntfàŋ,n,,,,61ef7dcaf81ad6007fb6991d7fdcfc7c ; 96695bf2799fb8616c916a57356cd23c
+LX001014,xed,nzɗá,n,,,,64f43247a7f2e32e7a5ba0f833422d30 ; a58cb22eb981ab111f73dc18d23e34a4
+LX001015,xed,nzéghwí,n,,,,081e965574354f24aea64e40efe801fd ; 712ef51f9fffc2073c2378469985479f
 LX001016,xed,nà,v,,,,
 LX001017,xed,ná,gram,,,,
 LX001018,xed,ná,dem,,,,
 LX001019,xed,nà,dem,,,,
-LX001020,xed,nù,vn,,,,c31d6d50414a3d8b8417872ab3a8f5ea
+LX001020,xed,nù,vn,,,,bb3bcb1365a0efc9a3d6f69fe07dc861 ; c31d6d50414a3d8b8417872ab3a8f5ea
 LX001021,xed,ní,pron,,,,
-LX001022,xed,ŋùɗùf,n,,,,9128fe908183c3036824373965e52d9b
-LX001023,xed,nághú,vn,,,,b1823697ca877069bd97ee2e184e7447
+LX001022,xed,ŋùɗùf,n,,,,8521ed050e774794c9aff837a10d5701 ; 9128fe908183c3036824373965e52d9b
+LX001023,xed,nághú,vn,,,,5d508d08e58062af47a3ebf3643aa697 ; b1823697ca877069bd97ee2e184e7447
 LX001024,xed,ŋúhlín,adj,,,,
-LX001025,xed,ním,n,,,,d79b0ae495225e3ba240c1326521a3e5
-LX001026,xed,nímáy,n,,,,f25616c998283a42971024982179b183
+LX001025,xed,ním,n,,,,d79b0ae495225e3ba240c1326521a3e5 ; fe4aa80c867cba5b20f2bf3febaa9373
+LX001026,xed,nímáy,n,,,,847132b2581a850a2daa7a7acce56b7a ; f25616c998283a42971024982179b183
 LX001027,xed,nánà,v.intr,,,,
-LX001028,xed,nìslá,n,,,,b510e83f0c6bd812df709864b04effbe
-LX001029,xed,nàsàr,n,,,,dc367f8a97f921e9b7b9421a8eadebd7
-LX001030,xed,nùtsá,n,,,,d0a3ef41f897f11b2b216d8919e643c1
+LX001028,xed,nìslá,n,,,,254c2772141c07ba29a7f58bff5ba1c6 ; b510e83f0c6bd812df709864b04effbe
+LX001029,xed,nàsàr,n,,,,dc367f8a97f921e9b7b9421a8eadebd7 ; e92ce95c990def74af4956220ec6ffb9
+LX001030,xed,nùtsá,n,,,,898489411cf7fc353966268583c6853d ; d0a3ef41f897f11b2b216d8919e643c1
 LX001031,xed,nìvì,n,,,,
-LX001032,xed,nàxáɗìk,n,,,,60bb0429fa3a362a19a03fdf0dc01ae9
+LX001032,xed,nàxáɗìk,n,,,,44c0f68c1a26293b8f3420bc1a6c632b ; 60bb0429fa3a362a19a03fdf0dc01ae9
 LX001033,xed,níà,q,,,,
-LX001034,xed,nú’wá,v.tr,,,,a04b6a611465cd29e212fbaa73a8d3a0
+LX001034,xed,nú’wá,v.tr,,,,71ebe800e0b4fc6669e6957355cdf3da ; a04b6a611465cd29e212fbaa73a8d3a0
 LX001035,xed,nù’ù,vn,,,,
-LX001036,xed,nù’à,v,,,,e92eb467002c41fdb01bc2aeff3df37a
+LX001036,xed,nù’à,v,,,,2e1f54df9828edc295d0ca86d6f6e943 ; e92eb467002c41fdb01bc2aeff3df37a
 LX001037,xed,nìžéryà,n,,,,
 LX001038,xed,pɗú,n,,,,
 LX001039,xed,pɗà,v.intr,,,,
@@ -1118,71 +1118,71 @@ LX001104,xed,ráyá,v.tr,,,,
 LX001105,xed,ráyá,n,,,,
 LX001106,xed,ràzú,n,,,,
 LX001107,xed,ràzá,v,,,,
-LX001108,xed,sdúk,adv,,,,c1a5656b590eabc211cfbd51dbd060e0
-LX001109,xed,sɗúk,n,,,,8cea60331f7d87c21f826791146186fa
-LX001110,xed,sə̀rɗə́k,n,,,,5391c230eeb1815fb3e5113ce4fe5b93
-LX001111,xed,sə́rkám,n,,,LX001507,fa5981e3fb8860fd5fba0950da8f3c12
-LX001112,xed,sə́ská,v.tr,,,,22d0d6120fe659c1de36ebd446e9ebe8
+LX001108,xed,sdúk,adv,,,,bd88d1879f078d2b154775c493e09ad2 ; c1a5656b590eabc211cfbd51dbd060e0
+LX001109,xed,sɗúk,n,,,,869362e59f7493cebf4fd5c48a1bc87f ; 8cea60331f7d87c21f826791146186fa
+LX001110,xed,sə̀rɗə́k,n,,,,2a997ca0aab60969178a24f1755e7eb1 ; 5391c230eeb1815fb3e5113ce4fe5b93
+LX001111,xed,sə́rkám,n,,,LX001507,8db7ec9a9519dc3e8b66719d48cc58c1 ; fa5981e3fb8860fd5fba0950da8f3c12
+LX001112,xed,sə́ská,v.tr,,,,16edc04870133bfc158e629703b809da ; 22d0d6120fe659c1de36ebd446e9ebe8
 LX001113,xed,sgá-nà-ghá-sgà,v,,,,
 LX001114,xed,shà,v unsp,,,,
-LX001115,xed,shàkú,n,,,,6d55e90318383865b083e1c8cb66978e
-LX001116,xed,skwì,n,,,,d28100c6a38849060d093fbefb9cc4ac
-LX001117,xed,skwá,v.tr,,,,6a88a918442ed0c848fb243a94f1dcae
+LX001115,xed,shàkú,n,,,,414a4653a5724dc573746aa7cfc94a3b ; 6d55e90318383865b083e1c8cb66978e
+LX001116,xed,skwì,n,,,,8819ca742b2b16cc78d3352e4984208d ; d28100c6a38849060d093fbefb9cc4ac
+LX001117,xed,skwá,v.tr,,,,636b00fa6c2c2911742396a3abd4c577 ; 6a88a918442ed0c848fb243a94f1dcae
 LX001118,xed,skwá zwàŋ,n,,,,
 LX001119,xed,skwázwàŋ,n,,,,
-LX001120,xed,skù tùrtúk,n,,,,14c7ca72be29b507832a076f309318e7
-LX001121,xed,skú zwàn,n,,,LX001118,88854cd5f14dd519c869569e3284a907
-LX001122,xed,skálú,n,,,,fe5cd0758b2757ac4fd781f5fb2ef001
-LX001123,xed,skálá,v unsp,,,,8b952e01ece240f834fea86ac27c3688
-LX001124,xed,slá,n,,,,f8dffaa8bb5bf0723080c3d9cf1f0745
-LX001125,xed,slùxá,adj,,,,42891eb5b9f2928bc6906fcd2ba3230e
+LX001120,xed,skù tùrtúk,n,,,,14c7ca72be29b507832a076f309318e7 ; 71bd00163f99d3af0058c10494f8aa1b
+LX001121,xed,skú zwàn,n,,,LX001118,88854cd5f14dd519c869569e3284a907 ; f13cf6137f094e2379c2ed26e801235d
+LX001122,xed,skálú,n,,,,55724cdf48fd3174894f45f73697e37e ; fe5cd0758b2757ac4fd781f5fb2ef001
+LX001123,xed,skálá,v unsp,,,,337fedeaf2acee5fe978e9117ffa8dac ; 8b952e01ece240f834fea86ac27c3688
+LX001124,xed,slá,n,,,,ca14309e7048f5491f9feebb0b265599 ; f8dffaa8bb5bf0723080c3d9cf1f0745
+LX001125,xed,slùxá,adj,,,,42891eb5b9f2928bc6906fcd2ba3230e ; cbb90d3fc00fddd3e19d21d65d9cb712
 LX001126,xed,sngà,v.tr,,,,
-LX001127,xed,snà,v.intr,"non obj-directional (non orienté vers l’objet) ; without the object marker 'n', even with a nominal object, the verb is subject directional","sans le marqueur d’objet 'n', même en présence d’un objet nominal, le verbe est orienté vers le sujet",,59b2925c33af634dacdaf80c02e95e05
+LX001127,xed,snà,v.intr,"non obj-directional (non orienté vers l’objet) ; without the object marker 'n', even with a nominal object, the verb is subject directional","sans le marqueur d’objet 'n', même en présence d’un objet nominal, le verbe est orienté vers le sujet",,59b2925c33af634dacdaf80c02e95e05 ; 848d300c4e54da0f1d91aa6e66021a78
 LX001128,xed,snà-snà,v,,,,
 LX001129,xed,spá,v.tr,reduplicated form without extensions is ungrammatical,la forme rédupliquée sans extensions est agrammaticale,,
-LX001130,xed,stí,n,,,,dc6924468a2b82c667e58f07b1ed8054
-LX001131,xed,stíx,n,,,,e8fb154b94d219d8b4a71efd7471f152
-LX001132,xed,stíx,adj,,,,e8fb154b94d219d8b4a71efd7471f152
-LX001133,xed,swíɗ,n,"content of the stomach is often used by seers, the juice of the stomach is used to make sauce 'màtsàwtsàw'","souvent employé par les devins, le liquide présent dans la panse sert à faire une sauce 'màtsàwtsàw'",,c48fdba27646470aeafbad24d887b651
-LX001134,xed,swák,n,,,,dcf8e54a9a5a138bcbfe1a5bf0bcff81
+LX001130,xed,stí,n,,,,795e6ecab3c2d4eb60b91925e8cfb2df ; dc6924468a2b82c667e58f07b1ed8054
+LX001131,xed,stíx,n,,,,00391e03d210ffb097634e8765f15936 ; e8fb154b94d219d8b4a71efd7471f152
+LX001132,xed,stíx,adj,,,,00391e03d210ffb097634e8765f15936 ; e8fb154b94d219d8b4a71efd7471f152
+LX001133,xed,swíɗ,n,"content of the stomach is often used by seers, the juice of the stomach is used to make sauce 'màtsàwtsàw'","souvent employé par les devins, le liquide présent dans la panse sert à faire une sauce 'màtsàwtsàw'",,c48fdba27646470aeafbad24d887b651 ; d986f533a4f3ca48cd16c00124d32711
+LX001134,xed,swák,n,,,,da94eb73e92e626e40c81e16888d6681 ; dcf8e54a9a5a138bcbfe1a5bf0bcff81
 LX001135,xed,swáxì,n,,,,
 LX001136,xed,sà,v,,,,
 LX001137,xed,sí,gram,,,,
 LX001138,xed,sá,v,,,,
-LX001139,xed,sù,v,,,,d6771b9fbd6eea0a8b88178d61543f09
-LX001140,xed,sìɓlíkwà,n,,,,8a3966d37445693b81c299c1a780b597
-LX001141,xed,sìdí,n,,,,663914e261bfff36b20b8f20ee75aeb7
-LX001142,xed,súɗà,v.intr,,,,ff9bdacb574567eb5dcd1bf44a20777f
+LX001139,xed,sù,v,,,,d038dd0663aecc48cb76b2a90fd18d1b ; d6771b9fbd6eea0a8b88178d61543f09
+LX001140,xed,sìɓlíkwà,n,,,,8a3966d37445693b81c299c1a780b597 ; fb91dea01b5df27fd4bcadd6a1d373af
+LX001141,xed,sìdí,n,,,,663914e261bfff36b20b8f20ee75aeb7 ; 79901019f83d4acc6e9a3598980eb005
+LX001142,xed,súɗà,v.intr,,,,6ce0e7e5a7a1589cffa43e5270ada0ca ; ff9bdacb574567eb5dcd1bf44a20777f
 LX001143,xed,sá-f-sà,v,,,,
-LX001144,xed,sìfí,n,,,,3bda9f33e7588cab2da68f5ec4c6de61
+LX001144,xed,sìfí,n,,,,3bda9f33e7588cab2da68f5ec4c6de61 ; a3381207cacc65ae3986d042d0b23c04
 LX001145,xed,sáfá,n,,,,
 LX001146,xed,sáfà vzlàzláŋ,n,,,,
-LX001147,xed,sìfìtík,n,,,,cd0c2a20425bf2117b5de78df5b2c3fb
+LX001147,xed,sìfìtík,n,,,,8fc3ed343e7bd0132cb3be6226700e2a ; cd0c2a20425bf2117b5de78df5b2c3fb
 LX001148,xed,sá-gh-w-sá,v,,,,
 LX001149,xed,sá-gh-wá-sá,v,,,,
 LX001150,xed,sà-gh-wá-sà,v,,,,
 LX001151,xed,sá-ghà-sá,v,,,,
 LX001152,xed,sà-ghá-sà,v,,,,
-LX001153,xed,sígà,n,,,,04a073ac11851872ac581494ea5182a9
+LX001153,xed,sígà,n,,,,04a073ac11851872ac581494ea5182a9 ; 6ccbf2385ff0ab7bd00d76b690300b5f
 LX001154,xed,sà-gá-ghà-sà,v,,,,
-LX001155,xed,sìkú,vn,,,,b2f67cc822addf43a2abb345dc5fedf4
+LX001155,xed,sìkú,vn,,,,57bf0b33770fad15bba3e43d79742b1c ; b2f67cc822addf43a2abb345dc5fedf4
 LX001156,xed,sà-kú,vn,,,,
-LX001157,xed,súkùr,n,,,,94a0444b523ef30139e839909921e8fe
-LX001158,xed,sùlkúm,n,,,,3b5fea3e0bd040ceb41c5320ced17a32
-LX001159,xed,súlá,v,,,,40166ebaafd74d981922d893843f5755
-LX001160,xed,sílìk,n,,,,42664e18767d25543d0fb88f5e6f2fe1
-LX001161,xed,sùlám,n,,,,e03a3178361eecc0fd5226ee5c6dbc08
+LX001157,xed,súkùr,n,,,,94a0444b523ef30139e839909921e8fe ; c06d2de433e80ccc353b4cdabf7df9e9
+LX001158,xed,sùlkúm,n,,,,3b5fea3e0bd040ceb41c5320ced17a32 ; 7f4001f233f90bf0e26b5f89510414d3
+LX001159,xed,súlá,v,,,,40166ebaafd74d981922d893843f5755 ; 904b7086d5c37812b977bfb5f51050f0
+LX001160,xed,sílìk,n,,,,42664e18767d25543d0fb88f5e6f2fe1 ; 506ab9c0ee8c24b62b974de0004b1017
+LX001161,xed,sùlám,n,,,,e03a3178361eecc0fd5226ee5c6dbc08 ; e23368519523a9db95742d66e9076b65
 LX001162,xed,sá-m-sà,v,,,,
 LX001163,xed,símì,n,they grow in the ponds in the mountains around Tourou,pousse dans les mares des montagnes qui entourent Tourou,,
-LX001164,xed,sùmà hlà,n,,,,bd16d8399c2c1809d6f03a5c80bd4be4
+LX001164,xed,sùmà hlà,n,,,,0b5967b83a8a05bcff5ddcc449e8e062 ; bd16d8399c2c1809d6f03a5c80bd4be4
 LX001165,xed,súŋ,other,,,,
-LX001166,xed,sínglàk,n,,,,947151b7793751cbd7746f9ec943ddc8
+LX001166,xed,sínglàk,n,,,,4e7a57e138e13dc4ee4d32f26e38103b ; 947151b7793751cbd7746f9ec943ddc8
 LX001167,xed,sìngúlímì,n,,,,
 LX001168,xed,súŋkùr,n,,,,
 LX001169,xed,s-ín-sà,v,,,LX001136,
 LX001170,xed,s-ú-n-sà,v,,,,
 LX001171,xed,sánì,other,,,,
-LX001172,xed,súŋà,other,,,,faa5718917f77c01a6a5b9cb461b4e26
+LX001172,xed,súŋà,other,,,,09f57aa4d5c8cf2bd76cff17bf0cf12f ; faa5718917f77c01a6a5b9cb461b4e26
 LX001173,xed,sán-à mndú,n,,,,
 LX001174,xed,sán-à màràkw,n,,,,
 LX001175,xed,sán-à skwí,n,,,,
@@ -1191,451 +1191,451 @@ LX001177,xed,sà-p-sà,v.tr,,,,
 LX001178,xed,sárák,n,,,,
 LX001179,xed,s-ù-sà,v,,,,
 LX001180,xed,sá-sà,v,,,,
-LX001181,xed,sìsínà,n,,,,50b478691b9e1e2932f3af9277126286
-LX001182,xed,sàwí,v,,,,075c9ac507a488df6e1d35cbc2f9d4d8
-LX001183,xed,sáwárà,n,,,,fbd5252e4b4e04881e89e4d5c7986676
+LX001181,xed,sìsínà,n,,,,04def7951df080a645117ea4c0fd3b95 ; 50b478691b9e1e2932f3af9277126286
+LX001182,xed,sàwí,v,,,,075c9ac507a488df6e1d35cbc2f9d4d8 ; f332a8b2c166bf0155d6697f4a76e8fc
+LX001183,xed,sáwárà,n,,,,c4b51030b13e40ce14f2c25dab9107ba ; fbd5252e4b4e04881e89e4d5c7986676
 LX001184,xed,sà-wá-sà,v,,,,
 LX001185,xed,sá-wà-sá,v,,,,
 LX001186,xed,sú’wít,n,,,,
 LX001187,xed,sá’à,n,,,,
 LX001188,xed,tɓán,n,,,,
-LX001189,xed,tɗà,v,,,,2bf53b697590086b594c50edca2475a2
+LX001189,xed,tɗà,v,,,,2bf53b697590086b594c50edca2475a2 ; 8905132168758e8ab43d32cfc5356b3a
 LX001190,xed,tɗík,adj,"about space outside and in only, shade, not about color","espace extérieur ou intérieur, ombre, ne se dit pas d’une couleur",,
-LX001191,xed,tɗúkwà,adj,,,,5d96f72006d9ceaae9334a977edd2a12
-LX001192,xed,tɗíŋtɗà,v,,,,401f7f96edb46f424e60e70c6435a659
-LX001193,xed,tɗ-ú-tɗà,v,,,,636d10e5b742b3c256d1b676f0e7a0cf
-LX001194,xed,tɗátɗà,v.tr,,,,a05407dea0cc46588dff052d170899c7
-LX001195,xed,tə̀m,n,,,,2af03876e0b6caa709e9f22f45962b1b
+LX001191,xed,tɗúkwà,adj,,,,5d96f72006d9ceaae9334a977edd2a12 ; 6e52eb609436cf229dace2a901a3fa19
+LX001192,xed,tɗíŋtɗà,v,,,,401f7f96edb46f424e60e70c6435a659 ; dce85b97dd677c6e8e8f17363f5edc92
+LX001193,xed,tɗ-ú-tɗà,v,,,,636d10e5b742b3c256d1b676f0e7a0cf ; ca2af5c9c55011fee174fe1e987abc9e
+LX001194,xed,tɗátɗà,v.tr,,,,a05407dea0cc46588dff052d170899c7 ; cc433afcb3abe7038108812c94bfe878
+LX001195,xed,tə̀m,n,,,,2af03876e0b6caa709e9f22f45962b1b ; 2cc914865a77a47d0200adced98ae7cb
 LX001196,xed,tə̀mbáy,num,,,,
 LX001197,xed,tə̀mbáy,num,,,,
 LX001198,xed,tə́ŋ,adj,,,,
-LX001199,xed,tə́rtséné’,adj,,,,69cfc3692c335c9478ad32fc582559aa
-LX001200,xed,tə́rzékw,adj,,,,6ff7e757715eddfea5057ddf4e4c0713
-LX001201,xed,tfá,v.tr,,,,2b57a25f486d10d26f2f39c07907a2f7
-LX001202,xed,tghà,n,,,,fb8324773b95108f2511e56e30599339
-LX001203,xed,tghás,num,,,,6e84dfa41db4aa919cbc979a0411ac80
-LX001204,xed,trə̀tsàtsá,n,,,,4e260da87debbdf1ee777668ccf72c23
-LX001205,xed,tsɗá,v.tr,,,,7849ca08ed47ea91360c0d4fb8ccb5d8
-LX001206,xed,tsɗém,adj,,,,2cc80820f00b4695e00e89e0aeae0c0f
-LX001207,xed,tsə́lɓú,n,,,,4d973894b83528525026727b277f7a7b
+LX001199,xed,tə́rtséné’,adj,,,,145087903c52942b0c4f81b64fbccc5d ; 69cfc3692c335c9478ad32fc582559aa
+LX001200,xed,tə́rzékw,adj,,,,6ff7e757715eddfea5057ddf4e4c0713 ; f5f233e64f3c64535a0ebe53ba65317d
+LX001201,xed,tfá,v.tr,,,,2b57a25f486d10d26f2f39c07907a2f7 ; c27398618f2c08182819decd0796b21e
+LX001202,xed,tghà,n,,,,3e89233073c179db7dae2ccf5c395666 ; fb8324773b95108f2511e56e30599339
+LX001203,xed,tghás,num,,,,1c1181a582378dddb00016af4bb74536 ; 6e84dfa41db4aa919cbc979a0411ac80
+LX001204,xed,trə̀tsàtsá,n,,,,4e260da87debbdf1ee777668ccf72c23 ; f810667fbe565f5d55c9a8f71ab3f07d
+LX001205,xed,tsɗá,v.tr,,,,7849ca08ed47ea91360c0d4fb8ccb5d8 ; c69ae701a0a89c62ac9e30913ab7933a
+LX001206,xed,tsɗém,adj,,,,2cc80820f00b4695e00e89e0aeae0c0f ; 8b1922b6aec8c5d64e284fc79591d4e1
+LX001207,xed,tsə́lɓú,n,,,,4d973894b83528525026727b277f7a7b ; ad727b18367f764e6a49084982428d0e
 LX001208,xed,tsə́lɓá,v.intr,,,,
 LX001209,xed,tsə́mə́k,n,,,,
-LX001210,xed,tsə̀rhlá,n,,,,66fc393da292a7d1eab0661124400363
-LX001211,xed,tsghá,v.tr,,,,b432e1f1fd34e55481a1641b86be2fc2
-LX001212,xed,tshà,n,,,,e97795378fdb12e4189ac3e452872dc5
-LX001213,xed,tshá,v,,,,18bcdc3842794b180abf71508b6428ba
-LX001214,xed,tskú,vn,,,,509422c831990d39a33d69c36505ccd5
-LX001215,xed,tská,v.tr,,,,c1c0df68d518a608b2b263f636699868
-LX001216,xed,tskáɗàk,n,,,,cdf9eb14a2330a7382cb84158c27c38d
-LX001217,xed,tsxwál,n,,,,e9edc72062ebcedb5501c6accdc57c2b
-LX001218,xed,tsxwálá mbxwálì,n,,,,1e837a5fc107f69eb5fa566b0f33b983
-LX001219,xed,tsxwálá má fkálú fká,n,,,,914ca15427cb54c52dbb2d4d85de6d25
-LX001220,xed,ts-ù,v,,,,99055d7f5164285f990c950744498cbc
+LX001210,xed,tsə̀rhlá,n,,,,368c4ddf238f4290b2f537848590afe3 ; 66fc393da292a7d1eab0661124400363
+LX001211,xed,tsghá,v.tr,,,,b432e1f1fd34e55481a1641b86be2fc2 ; f9aa2375e1b3369238d15426e847553f
+LX001212,xed,tshà,n,,,,bc56766b054e39a020c7eba430a2d024 ; e97795378fdb12e4189ac3e452872dc5
+LX001213,xed,tshá,v,,,,18bcdc3842794b180abf71508b6428ba ; b90c3ceb50c09de80b5e58285a1dc5cd
+LX001214,xed,tskú,vn,,,,19ab6f61998e5d3b5296e54ab343e0e2 ; 509422c831990d39a33d69c36505ccd5
+LX001215,xed,tská,v.tr,,,,c1c0df68d518a608b2b263f636699868 ; d4e3b2711b7a94fc2eaddeccac87dae4
+LX001216,xed,tskáɗàk,n,,,,9ac1febf640a2590972ab537f15c9596 ; cdf9eb14a2330a7382cb84158c27c38d
+LX001217,xed,tsxwál,n,,,,4e2360d9e96d8ee554f55e282eaceb29 ; e9edc72062ebcedb5501c6accdc57c2b
+LX001218,xed,tsxwálá mbxwálì,n,,,,1e837a5fc107f69eb5fa566b0f33b983 ; 3b6637a614b4653285bc23220dbeec26
+LX001219,xed,tsxwálá má fkálú fká,n,,,,731f3c8bae713248205a81762c728a2b ; 914ca15427cb54c52dbb2d4d85de6d25
+LX001220,xed,ts-ù,v,,,,99055d7f5164285f990c950744498cbc ; a4e86d637e17d040f8d3a5142c0dc3ca
 LX001221,xed,tsà,v.tr,,,,
 LX001222,xed,tsá,dem,,,,
 LX001223,xed,tsá,v.tr,,,,
 LX001224,xed,tsí,pron,,,,
 LX001225,xed,tsùɓá,v.tr,,,,
-LX001226,xed,tsìɗí,n,,,,de3fcbb7d64ed01aab480919fca56e45
+LX001226,xed,tsìɗí,n,,,,5de598534675d489848e0c5eda11c01d ; de3fcbb7d64ed01aab480919fca56e45
 LX001227,xed,tsìɗà,v.intr,cannot be transitivized,"intransitif seulement, ne peut être transitivisé",,
 LX001228,xed,tsùɗáy,n,,,,
-LX001229,xed,tsúfá,n,,,,57e42642df93298e4e3e3f2affe80b4e
-LX001230,xed,tsùghwbùr,n,,,,86e0dd7762a543b4dafde27b2c835a1c
+LX001229,xed,tsúfá,n,,,,57e42642df93298e4e3e3f2affe80b4e ; 9f23f4df0efad410febff4bd647d5cc8
+LX001230,xed,tsùghwbùr,n,,,,1e79ba9e9b52eaf1fdc6cb186fdf9ef8 ; 86e0dd7762a543b4dafde27b2c835a1c
 LX001231,xed,tsághá,v,,,,
 LX001232,xed,tsàhlá,v.tr,,,,
-LX001233,xed,tsíhlà,v.tr,,,,3bf44e35a38c583ea61bdde5c34b6094
+LX001233,xed,tsíhlà,v.tr,,,,3670322372922fbc1b521880442b363e ; 3bf44e35a38c583ea61bdde5c34b6094
 LX001234,xed,tsúhà,v.intr,,,,
-LX001235,xed,tsúkwá,v.tr,,,,2de2f43692967c5f4e4bcd20e6ef6e24
+LX001235,xed,tsúkwá,v.tr,,,,2de2f43692967c5f4e4bcd20e6ef6e24 ; 340d887ccae088f77bf79f6dd7d30875
 LX001236,xed,tsákálá,v.tr,,,,
-LX001237,xed,tsál,v.intr,,,,aad5d4c4faa25f3004b08eb69950574f
-LX001238,xed,tsímá,n,,,,fd84945e13219a0032bdbafd02776ba5
-LX001239,xed,tsínìk,n,,,,cd65af578f17502691f9cebc2361e83f
+LX001237,xed,tsál,v.intr,,,,964a487ca2d8884c755f57372dfa3995 ; aad5d4c4faa25f3004b08eb69950574f
+LX001238,xed,tsímá,n,,,,4f388d76a34caf2cea4e96ae600c4a5e ; fd84945e13219a0032bdbafd02776ba5
+LX001239,xed,tsínìk,n,,,,171738168a00308b56b9201360883b91 ; cd65af578f17502691f9cebc2361e83f
 LX001240,xed,tsà-ná-ptsà,v,,,,
-LX001241,xed,tsírá,v.intr,the only object allowed is cognate object,le seul objet admis est l’objet cognat,,f913bb1d935941355185119684f9f717
-LX001242,xed,tsírá-kú,n,,,,c65c65df6ee1c6f871bbac5e5ea389ce
-LX001243,xed,tsítsí,n,,,,0f440a5a57d6d66f175b7b22dba32504
-LX001244,xed,tsátsú,n,,,,4bf87fe7893e6e5a648ab7418ea8b1c5
+LX001241,xed,tsírá,v.intr,the only object allowed is cognate object,le seul objet admis est l’objet cognat,,1472886e64089995aaa7eb8c8b04f798 ; f913bb1d935941355185119684f9f717
+LX001242,xed,tsírá-kú,n,,,,c65c65df6ee1c6f871bbac5e5ea389ce ; db0ae02fa517ccae41170aead9730c34
+LX001243,xed,tsítsí,n,,,,0f440a5a57d6d66f175b7b22dba32504 ; 96f914a05e3ac4260685237dff8a2188
+LX001244,xed,tsátsú,n,,,,4bf87fe7893e6e5a648ab7418ea8b1c5 ; 4fd2c716119d0bdf8d26944d52d401ce
 LX001245,xed,tsítsí ɗíf,n,,,,
 LX001246,xed,tsítsá ghùbùgúm,n,,,,
 LX001247,xed,tsítsí ghǝ́ŋ,n,,,,
 LX001248,xed,tsítsá lgút,n,,,,
-LX001249,xed,tsùtsúrì,n,,,,ebf0340639c9e78c78a3913a15694490
+LX001249,xed,tsùtsúrì,n,,,,ebf0340639c9e78c78a3913a15694490 ; f953f421112f0dda0f662e55f2b41a8a
 LX001250,xed,tséxwér,n,,,,
 LX001251,xed,tsù’wà,v.tr,,,,
-LX001252,xed,tsú’úáŋ,n,,,,2b401dd8a1cc7badabdfc97ff68a783d
-LX001253,xed,tví,n,,,,7f99882008370cb7a7615729d9325d4b
-LX001254,xed,twɗúk,adj,,,,554be1d44383cba30e0802aff9b850c5
-LX001255,xed,twàk,n,,,,705bfb54977bd6fdce906bb49196db8b
-LX001256,xed,txá,v,,,,2120923afe819e71a21bc4a87984743f
+LX001252,xed,tsú’úáŋ,n,,,,2b401dd8a1cc7badabdfc97ff68a783d ; feeaeb12cad501d1bdb07e3d9e4ec41c
+LX001253,xed,tví,n,,,,7f99882008370cb7a7615729d9325d4b ; a76f35e9b9fb896211015df4d73580f3
+LX001254,xed,twɗúk,adj,,,,554be1d44383cba30e0802aff9b850c5 ; 66a9632b38048b634027f7e51b28dece
+LX001255,xed,twàk,n,,,,568b72d3901fccd883cee57ab6d390ee ; 705bfb54977bd6fdce906bb49196db8b
+LX001256,xed,txá,v,,,,2120923afe819e71a21bc4a87984743f ; e7b1edcc3e366c96952f8a35fd2675d6
 LX001257,xed,txà,v.tr,,,,
-LX001258,xed,txùrúm,n,,,,558034f10ca1676446cc2fdeb7418f40
+LX001258,xed,txùrúm,n,,,,2f4ebfe55ea83521e1abf90eb84b5868 ; 558034f10ca1676446cc2fdeb7418f40
 LX001259,xed,tì,prep,,,,
 LX001260,xed,tò,adj,,,,
-LX001261,xed,tá,v.tr,,,,3e865582b3061268d3bc389d2dbc4860
+LX001261,xed,tá,v.tr,,,,3e865582b3061268d3bc389d2dbc4860 ; adcbd92e1a77c5f423e7e25a5b1b1186
 LX001262,xed,tà,prep,,,,
 LX001263,xed,tà,gram,,,,
 LX001264,xed,tá,gram,,,,
 LX001265,xed,tà,v unsp,,,,
 LX001266,xed,tà,gram,,,,
 LX001267,xed,-tá,gram,,,,
-LX001268,xed,tà sìdí,prep phrase,,,,1becc01111e53e70c9349c88e17d3cd3
+LX001268,xed,tà sìdí,prep phrase,,,,1becc01111e53e70c9349c88e17d3cd3 ; 57388a3ceb8a8fe89bf05398a541652b
 LX001269,xed,táɓ,adv,,,,
-LX001270,xed,tàbú,n,,,,21e2fb64a7f4c96905927c628acadd16
-LX001271,xed,tàbí,prep,,,,644cbdd9b994645e934dabe423047c6f
-LX001272,xed,tàbà,n,,,,ff4a4486a14a6fee77d8b8d949d998a9
-LX001273,xed,tìdà,prep,,,,93edc27161daf6656e5de367cccaa543
+LX001270,xed,tàbú,n,,,,1628658d308cb08bbe155a4635dbd3c6 ; 21e2fb64a7f4c96905927c628acadd16
+LX001271,xed,tàbí,prep,,,,644cbdd9b994645e934dabe423047c6f ; 89cce80805d67466d3bcd0aa47e1d29b
+LX001272,xed,tàbà,n,,,,eba853ac4b8a1c36f19b359c8f9ec56d ; ff4a4486a14a6fee77d8b8d949d998a9
+LX001273,xed,tìdà,prep,,,,8708810032b03c7436afe82eded16fb7 ; 93edc27161daf6656e5de367cccaa543
 LX001274,xed,táɗá,np,,,,
 LX001275,xed,tǝ̀ɗà,v.tr,,,,
 LX001276,xed,tà-dá-tà,v,,,,
-LX001277,xed,téekw or tékw,num,,,,8df53749869d39a301dc0f52a0e711f6
-LX001278,xed,tàfàlá,n,,,,b045f7da49fa5996e8c5106bf131277b
-LX001279,xed,tùghwbà,n,,,,2c0d3ae6f129f44d7d60d0e61b5b5cf4
-LX001280,xed,tùghwá,n,,,,a1d5d92ea3545286a36197fefaa74787
+LX001277,xed,téekw or tékw,num,,,,8df53749869d39a301dc0f52a0e711f6 ; bef79787286b952a2f48435bd4744028
+LX001278,xed,tàfàlá,n,,,,66fe786a8d2f1500dbe017b997c40ea8 ; b045f7da49fa5996e8c5106bf131277b
+LX001279,xed,tùghwbà,n,,,,2c0d3ae6f129f44d7d60d0e61b5b5cf4 ; 9acffe2ea8b378f503881f1e58a7f36d
+LX001280,xed,tùghwá,n,,,,a1d5d92ea3545286a36197fefaa74787 ; b5d6b2dac2c76f42b1909336471e331a
 LX001281,xed,tùghwázàk,n,,,,
-LX001282,xed,tághá,v.tr,,,,6647505ce453ea23e247c160ad4303e8
-LX001283,xed,tégwérì,n,,,,297e6296072ba5b3a4b2081a801a5cff
+LX001282,xed,tághá,v.tr,,,,6647505ce453ea23e247c160ad4303e8 ; 71c49035843aadbc06bc678e071fc1e1
+LX001283,xed,tégwérì,n,,,,297e6296072ba5b3a4b2081a801a5cff ; 6662c6ab0312cf0c3feb4b91afbf4b74
 LX001284,xed,tà-gá-ghà-tà,v,,,,
-LX001285,xed,túk,n,,,,80df738e8e7319eb8b909d92c6c32ebe
+LX001285,xed,túk,n,,,,80df738e8e7319eb8b909d92c6c32ebe ; cdc27651baeedf27fdee3ae33a14ed62
 LX001286,xed,túkwá,n,,,,
 LX001287,xed,tákà,adv,,,,
 LX001288,xed,tékúlémés,ideo,,,,
-LX001289,xed,tákázák,n,,,,a64270d396a41c2ffaa06871bf380206
+LX001289,xed,tákázák,n,,,,a64270d396a41c2ffaa06871bf380206 ; be9f90a319f4acff028834677750edaf
 LX001290,xed,tàlá,v.tr,,,,
-LX001291,xed,tálálóŋ,n,,,LX000443,164e0cddaf86b10e949a2c3c01cb6869
-LX001292,xed,tìm,n,,,,48166c0c6b0bde92c1fae98f0465a5b3
+LX001291,xed,tálálóŋ,n,,,LX000443,164e0cddaf86b10e949a2c3c01cb6869 ; 31e18c16395df976b3693db1f678f2fa
+LX001292,xed,tìm,n,,,,3664e43b33715169bf3fca12d0062474 ; 48166c0c6b0bde92c1fae98f0465a5b3
 LX001293,xed,túmbúr,adj,,,,
-LX001294,xed,témbér,quant,,,,fb390cd854b5ed89be1192b010da7d58
-LX001295,xed,tàmbàr,adj,,,,6cee60f3c1dcce9ed1df8ca6a16bab53
-LX001296,xed,túmbùrá kwá,n,,,,4c2b9bdaacdf0d158dda34cd459ddc0c
+LX001294,xed,témbér,quant,,,,27a5705fb8a1f012d9fb12127d0be300 ; fb390cd854b5ed89be1192b010da7d58
+LX001295,xed,tàmbàr,adj,,,,1eb776b8bf88901256e58bdaff54b248 ; 6cee60f3c1dcce9ed1df8ca6a16bab53
+LX001296,xed,túmbùrá kwá,n,,,,4c2b9bdaacdf0d158dda34cd459ddc0c ; 56dc944bf0d7920f143ff4ae0c51a398
 LX001297,xed,tùmbùzlá,adj,,,,
-LX001298,xed,tàmá,adv,,,,96200211d8594ec201593f03cd1410b5
+LX001298,xed,tàmá,adv,,,,96200211d8594ec201593f03cd1410b5 ; ed85cb8b4bbff7efdae1a27a3f1a8cc8
 LX001299,xed,tán,adv,,,,
 LX001300,xed,tán,pron,,,,
 LX001301,xed,tàn,pron,,,,
 LX001302,xed,tán tán,pron,,,,
-LX001303,xed,tíngə̀l,adv,,,,a4f30bd264cd16c93863391c978365e9
+LX001303,xed,tíngə̀l,adv,,,,5c874bf71d4e073ef300715510836403 ; a4f30bd264cd16c93863391c978365e9
 LX001304,xed,tíngìl,adj,,,,
-LX001305,xed,tíntà,v,,,,db14cf1db2f4196b4679971e3f824010
-LX001306,xed,tántán,adv,,,,81f7f5bbe2d036f3876c580ff18fd4cb
-LX001307,xed,tàŋwàlà ghúvì,n,,,,9d8ac25669faeefe1c22237f30a5e0a3
-LX001308,xed,tá-ná-f-tà,v.tr,,,,034ee7a251de1752563be2c67fbd5728
-LX001309,xed,tá-p-tà,v,,,,015c388c2a71ac3c3f27d87e68eabf4c
-LX001310,xed,tápá,v.intr,,,,76c8bd1a5ff0bde6ac333efb78d43d36
+LX001305,xed,tíntà,v,,,,06533acfbbce615588741375ed415970 ; db14cf1db2f4196b4679971e3f824010
+LX001306,xed,tántán,adv,,,,81f7f5bbe2d036f3876c580ff18fd4cb ; a7bdf6f15eadb9f090f368347db83d63
+LX001307,xed,tàŋwàlà ghúvì,n,,,,7dcc58573abe36ff2c50804df46499b9 ; 9d8ac25669faeefe1c22237f30a5e0a3
+LX001308,xed,tá-ná-f-tà,v.tr,,,,034ee7a251de1752563be2c67fbd5728 ; d1f25de83b3acac36f8049e8f701a928
+LX001309,xed,tá-p-tà,v,,,,015c388c2a71ac3c3f27d87e68eabf4c ; 786afde6320b32179a3d4e8540d4c68f
+LX001310,xed,tápá,v.intr,,,,76c8bd1a5ff0bde6ac333efb78d43d36 ; c0e4098e0784cec8dd6be9be7f0148f3
 LX001311,xed,tùrtúkw,num,,,,
-LX001312,xed,tùsájì,n,,,,4156c03a070c7da285930ab0c4e635d2
+LX001312,xed,tùsájì,n,,,,2b850b51dda099a5bf46bc6fda4b2f6b ; 4156c03a070c7da285930ab0c4e635d2
 LX001313,xed,t-ù-tà,v,,,LX001266,
-LX001314,xed,tátà,v,,,,d1599ddbc3ab29e7ebc53c1dbb291090
-LX001315,xed,títí’w,n,,,,1307ebc0d08ae29ee2a93343f58de7ac
-LX001316,xed,táw,n,,,,1bde11f67372da9805d973b741fa7221
-LX001317,xed,táwá,v.intr,,,,946918c6bebd7b0c85a991a7a506f5f8
+LX001314,xed,tátà,v,,,,1f04e9b416b73c67b19e2c987c0b5e18 ; d1599ddbc3ab29e7ebc53c1dbb291090
+LX001315,xed,títí’w,n,,,,1307ebc0d08ae29ee2a93343f58de7ac ; 6c7e8cae81aea21cd136b333a722cd59
+LX001316,xed,táw,n,,,,1bde11f67372da9805d973b741fa7221 ; d0be6d9be20a98b7e41963b0cc6542f0
+LX001317,xed,táwá,v.intr,,,,4f80d00bfa22b9fbd81f1a8ca98e92dd ; 946918c6bebd7b0c85a991a7a506f5f8
 LX001318,xed,táwá,v.intr,,,,
 LX001319,xed,táwà,v.intr,not object-directional,n’est pas orienté vers l’objet,,
-LX001320,xed,táwákrì,n,,,,cb6bde69e6914f6539b9af4139f0843a
+LX001320,xed,táwákrì,n,,,,a3d9c6f7c0517412f8737703438a5ec0 ; cb6bde69e6914f6539b9af4139f0843a
 LX001321,xed,tàxá,v,the complement is a verb or a verbal noun,le complément est un verbe ou un nom verbal,,
-LX001322,xed,tíytíy,n,,,,9b85bee8be7fd38804ffb9095385c795
-LX001323,xed,vdzí,n,,,,379aaefd235342caeeac2c78cac50b53
-LX001324,xed,vɗú,n,,,,dc26fbe50f361ca93519b7df13ca6026
-LX001325,xed,vɗá mbátú,n,,,,b23f4869ca0b22e206cf97825ebb7eff
-LX001326,xed,vghá,n,,,,a176751b393e188367612e206a7a0bd8
-LX001327,xed,vgìr,n,,,,fb45bdf4ec37bb20b68175258d562ee7
-LX001328,xed,vlá,v.tr,the thing given is marked by the preposition 'tá',l’objet donné est marqué par la préposition 'tá',,0f85a632e84abeff2fab0f68fd4146bd
-LX001329,xed,vlá,v,,,,64c1af0d17ffb59838a782ff5dea0eb6
-LX001330,xed,vlì,n,,,,18b3893ad13e7651c4a395d95de6c85e
-LX001331,xed,vlá-n-vlá,v,,,,31f23494618c822971b0d659bcb2eea0
-LX001332,xed,vlìŋà,n,,,,9f0e26fb900647a78bd55b31f8e842b6
-LX001333,xed,vlá-ná-ghá-vlá,v,,,,e609b60b41e1e6174f2ad641d3d742c1
-LX001334,xed,vl-í-vlà,v,,,,139a5e5d1b999d7a207c6b694f93a6b7
-LX001335,xed,vlá-vlà,v,,,,15b37af8ab73a4e75138e87834848b46
-LX001336,xed,vníxí,n,,,,3fd395da2e74ce7711e4a75866475edd
-LX001337,xed,vníxá,v,,,,68d9eef5ea5cea2fb738f8162502ffbf
-LX001338,xed,vrá,v.intr,,,,66c0f527343c28715f3a629b21acf778
-LX001339,xed,vvìrndízlìkw,n,,,,9a9376a66229bea6d7b836c775cdfefb
-LX001340,xed,vwàx,n,,,,08f96bdd369717adb3d73887d9a2ad85
-LX001341,xed,vzə̀k,n,,,,bbfdbf046ef3419520a8ad450ece74f7
+LX001322,xed,tíytíy,n,,,,4ce49495bd1b6fab9f490cd14e056dca ; 9b85bee8be7fd38804ffb9095385c795
+LX001323,xed,vdzí,n,,,,379aaefd235342caeeac2c78cac50b53 ; 77c56285fce7db64424db549f186a62c
+LX001324,xed,vɗú,n,,,,ba67e98392e4485acd065b21a3b2f034 ; dc26fbe50f361ca93519b7df13ca6026
+LX001325,xed,vɗá mbátú,n,,,,91999c6a8589ba21d14f36df92dc2ba6 ; b23f4869ca0b22e206cf97825ebb7eff
+LX001326,xed,vghá,n,,,,a176751b393e188367612e206a7a0bd8 ; b09f57855a2cc07723a2bda325ccf071
+LX001327,xed,vgìr,n,,,,a49ba8d448758897dc4f5936d0e2e44d ; fb45bdf4ec37bb20b68175258d562ee7
+LX001328,xed,vlá,v.tr,the thing given is marked by the preposition 'tá',l’objet donné est marqué par la préposition 'tá',,0f85a632e84abeff2fab0f68fd4146bd ; a62582cc7e3df55d3a155546058095b4
+LX001329,xed,vlá,v,,,,64c1af0d17ffb59838a782ff5dea0eb6 ; f977a1b21f57582095c1269338af03ce
+LX001330,xed,vlì,n,,,,18b3893ad13e7651c4a395d95de6c85e ; 9bc0b9bb9bd367000d41ed303a1626e6
+LX001331,xed,vlá-n-vlá,v,,,,31f23494618c822971b0d659bcb2eea0 ; 6e017a29a78849673924b0a0a47d4036
+LX001332,xed,vlìŋà,n,,,,9f0e26fb900647a78bd55b31f8e842b6 ; ea16f49bbe131058aabbac7b0e64ecad
+LX001333,xed,vlá-ná-ghá-vlá,v,,,,8a3b05ce157b12cca67b784a615fd9e2 ; e609b60b41e1e6174f2ad641d3d742c1
+LX001334,xed,vl-í-vlà,v,,,,139a5e5d1b999d7a207c6b694f93a6b7 ; b5180f79223a86eb3646a93923bb2962
+LX001335,xed,vlá-vlà,v,,,,15b37af8ab73a4e75138e87834848b46 ; 2f0e015c27ec08a2f7c35eaef8ae0777
+LX001336,xed,vníxí,n,,,,110efaa5e796a25934f7cfd13e3cb6fa ; 3fd395da2e74ce7711e4a75866475edd
+LX001337,xed,vníxá,v,,,,68d9eef5ea5cea2fb738f8162502ffbf ; 6a4833148a478603e17fc2e25acd8ba0
+LX001338,xed,vrá,v.intr,,,,2e04549b59ff46c98ae372b8674ad34c ; 66c0f527343c28715f3a629b21acf778
+LX001339,xed,vvìrndízlìkw,n,,,,257d3e2e30b979c3bd7d90e1912d83d1 ; 9a9376a66229bea6d7b836c775cdfefb
+LX001340,xed,vwàx,n,,,,08f96bdd369717adb3d73887d9a2ad85 ; 0d1343ec0d019dd1cb4517c7c0794151
+LX001341,xed,vzə̀k,n,,,,5152389543e08741d7fe948b77a4e6e5 ; bbfdbf046ef3419520a8ad450ece74f7
 LX001342,xed,vzlàzláŋ,n,,,,
-LX001343,xed,vzá,v,,,,09979bfd6cecea047b7699bb5ece6407
-LX001344,xed,vzá mándàzl,n,,,,183edb75c6ef3a4b0e22369e20d057a8
-LX001345,xed,vzá-f-vzá,v,,,,0f6cd7adcfc0ec5bfaa67930a9ff77f4
-LX001346,xed,vzákà,n,,,,2ddf72c6558acb8df849947fb4fa9682
-LX001347,xed,vzá-ná-ghá-vzá,v,,,,897767ccd42db77a8a284a383246e3f2
-LX001348,xed,vú,n,,,,ce633a22795190ce65631cb2ad015a34
-LX001349,xed,và,v.intr,,,,3197801b49c7b273c1bfec021585069b
-LX001350,xed,víɗím,n,,,,413199d02f5cc671226988a7575b48ee
-LX001351,xed,vàghú,n,,,,1096ece289e3c40003ff99710e687547
-LX001352,xed,vàghà,v.intr,,,,c6e8cf7ad1a7523cd4a9f9a8c55546e5
-LX001353,xed,vágwám,n,,,,8031e97167920c160b0eb69c4aed2e9a
-LX001354,xed,víkvík,n,,,,e172b08327ecad356464bf52efb3d184
-LX001355,xed,vàkú,n,,,,e27d13d948891b159d2c90669591dbd7
-LX001356,xed,vàlú,vn,,,,dfc68d3a2f3d1a22680d865fc0c0eb8e
+LX001343,xed,vzá,v,,,,09979bfd6cecea047b7699bb5ece6407 ; b2707dbc5a1d5606241e1dc3cb12856e
+LX001344,xed,vzá mándàzl,n,,,,183edb75c6ef3a4b0e22369e20d057a8 ; afcdc4bd73dc718896b9a758aa43201a
+LX001345,xed,vzá-f-vzá,v,,,,0f6cd7adcfc0ec5bfaa67930a9ff77f4 ; b5a1bfa2cc9a5802195a74620527b4f4
+LX001346,xed,vzákà,n,,,,2ddf72c6558acb8df849947fb4fa9682 ; 9662ddf18ceee8f423954a137cc6a2b8
+LX001347,xed,vzá-ná-ghá-vzá,v,,,,4ac9aee09f549a5c6b7fb85bf138c239 ; 897767ccd42db77a8a284a383246e3f2
+LX001348,xed,vú,n,,,,4665d05e977828b93f75fc6953ccb7a1 ; ce633a22795190ce65631cb2ad015a34
+LX001349,xed,và,v.intr,,,,3197801b49c7b273c1bfec021585069b ; 3d241837c7e80f269ce11feeaf0303eb
+LX001350,xed,víɗím,n,,,,413199d02f5cc671226988a7575b48ee ; a703150f07a15b37e4154e60ad4be45d
+LX001351,xed,vàghú,n,,,,1096ece289e3c40003ff99710e687547 ; 9ad6426c97cb6686d1049efab8961f23
+LX001352,xed,vàghà,v.intr,,,,c6e8cf7ad1a7523cd4a9f9a8c55546e5 ; fb5eb8175d0dfaf92c1c874522a989da
+LX001353,xed,vágwám,n,,,,5c3b6a8c7a81b1b20c70b112bd7ba250 ; 8031e97167920c160b0eb69c4aed2e9a
+LX001354,xed,víkvík,n,,,,46cbd90a4f5d77e319154189684d6fe2 ; e172b08327ecad356464bf52efb3d184
+LX001355,xed,vàkú,n,,,,4040a8a76e944574d597d1ef14a0ac03 ; e27d13d948891b159d2c90669591dbd7
+LX001356,xed,vàlú,vn,,,,3489784466407c98f70d0d14fe25af62 ; dfc68d3a2f3d1a22680d865fc0c0eb8e
 LX001357,xed,vàlà,v unsp,,,,
-LX001358,xed,vàlà-dá-vàlà,v,,,,80a6e38882042bb84e7cc2ec87abfee1
-LX001359,xed,vàlá-f-vàlá,v,,,,58fc6062964d1b27b54e8ad1c015867f
-LX001360,xed,vàlá-ghw-vàlá,v,,,,eb6396178eeec577373c368cdb43aad6
-LX001361,xed,vàlá-ghá-vàlá,v,,,,82b73d2305c0406b6c24c5807691ea7b
-LX001362,xed,vàlá-gá-ghà-vàlà,v,,,,c8520e870eac862b77c88a3a41ca5f65
-LX001363,xed,vàlà-gá-vàlà,v,,,,9ea00cf845950e6e7a02dd9b529b273e
-LX001364,xed,vàlà-k-vàlà,v,,,,586b5827169a256fab46339806ec1790
+LX001358,xed,vàlà-dá-vàlà,v,,,,80a6e38882042bb84e7cc2ec87abfee1 ; c920a9d0deec78f219142a1478231cd1
+LX001359,xed,vàlá-f-vàlá,v,,,,58fc6062964d1b27b54e8ad1c015867f ; 8a14483b4284d5de8b934637ccb69e00
+LX001360,xed,vàlá-ghw-vàlá,v,,,,35c444313dfaf07729e4797972783195 ; eb6396178eeec577373c368cdb43aad6
+LX001361,xed,vàlá-ghá-vàlá,v,,,,482339cab780e712b32d872a362a98ed ; 82b73d2305c0406b6c24c5807691ea7b
+LX001362,xed,vàlá-gá-ghà-vàlà,v,,,,2adfc413f5167bf9c77aca47e65a7106 ; c8520e870eac862b77c88a3a41ca5f65
+LX001363,xed,vàlà-gá-vàlà,v,,,,3ee11bb7a80b9c1842c17d33e3ba80d5 ; 9ea00cf845950e6e7a02dd9b529b273e
+LX001364,xed,vàlà-k-vàlà,v,,,,242f170455ded3ee227a5619be881bbb ; 586b5827169a256fab46339806ec1790
 LX001365,xed,vàlìkèrà,n,,,,
-LX001366,xed,vàlá-m-vàlá,v,,,,acf71156727aa4a413dafc8b3ff21dfd
+LX001366,xed,vàlá-m-vàlá,v,,,,5e00baadb4da7f694fa5bd424e750337 ; acf71156727aa4a413dafc8b3ff21dfd
 LX001367,xed,vàl-ín-vàlá,v,,,,
-LX001368,xed,vàlàŋwá,n,,,,4f9f488ec166028580b4495b231b6f12
-LX001369,xed,vàlá-p-vàlá,v,,,,bb3e849ceaae7365703300ef33c36f7c
+LX001368,xed,vàlàŋwá,n,,,,4f9f488ec166028580b4495b231b6f12 ; ce26ffd370df4b360a4c7e16e09c83f6
+LX001369,xed,vàlá-p-vàlá,v,,,,bb3e849ceaae7365703300ef33c36f7c ; c6140cf3cf26d52a6bb810b289fa37f8
 LX001370,xed,và-m-và,v.tr,,,,
 LX001371,xed,v-ín-và,v,,,,
-LX001372,xed,vànzíxà,n,,,,a54e9d62f7cc74b3ec1a8b8990037260
-LX001373,xed,vànzíxà dígìr,n,,,,7367dd7aeb42009316ca07cdb7bfff1e
+LX001372,xed,vànzíxà,n,,,,2a9b53b0461adf18a057c4f2c90a2eb7 ; a54e9d62f7cc74b3ec1a8b8990037260
+LX001373,xed,vànzíxà dígìr,n,,,,716e082618822dd801d20878cc770369 ; 7367dd7aeb42009316ca07cdb7bfff1e
 LX001374,xed,vàrà,n,,,,
-LX001375,xed,vàrà dvá,n,,,,a9ee4559870b11215c42ee603a8c4319
-LX001376,xed,vùs,n,,,,10d689b2a1b8df3ce9eda7c1dca5255e
-LX001377,xed,vávù,v,,,,6a7f4eff9b5acef0dfcfdb7718a480f3
+LX001375,xed,vàrà dvá,n,,,,a60c52440ccd6d8db3574268bd614e87 ; a9ee4559870b11215c42ee603a8c4319
+LX001376,xed,vùs,n,,,,10d689b2a1b8df3ce9eda7c1dca5255e ; 71fb46c7072bf1c99bcffb776261e7e1
+LX001377,xed,vávù,v,,,,6a7f4eff9b5acef0dfcfdb7718a480f3 ; f0e6dcc91ce02bcdf16d40be7324b1e7
 LX001378,xed,vàvàlàkú,v,,,,
-LX001379,xed,vìvìxá,n,,,,69a2801f14ecfff6dec34c00c1750dea
-LX001380,xed,vúvù’úkw,adj,,,,18427b8afd083a12548622a373d597e9
+LX001379,xed,vìvìxá,n,,,,69a2801f14ecfff6dec34c00c1750dea ; 877357a35b334017a5d952c8bdd09acc
+LX001380,xed,vúvù’úkw,adj,,,,18427b8afd083a12548622a373d597e9 ; 9d4a602834d2fb90141f2970a3b9c701
 LX001381,xed,víxà,v.tr,,,,
-LX001382,xed,víxá’w,n,,,,c796e6efa78b19dec073f6d561e88e02
-LX001383,xed,vàzák,n,,,,5b06ff805ff26e3a5c544941752af4f7
-LX001384,xed,wlìlík,n,,,,7792f0707e0ab696d7cd7eb510e0b13f
-LX001385,xed,wlíwá,n,,,,1ffd4f7bc621d778cdb277bf97c32ad9
-LX001386,xed,wrə́k,n,,,,2d2623ffe8bf8011d2145f4d08018cd7
+LX001382,xed,víxá’w,n,,,,af185feb580dd7f26a30c45cefda9d9e ; c796e6efa78b19dec073f6d561e88e02
+LX001383,xed,vàzák,n,,,,5b06ff805ff26e3a5c544941752af4f7 ; caedf21aea5975a7594e53e3ce38fe44
+LX001384,xed,wlìlík,n,,,,7792f0707e0ab696d7cd7eb510e0b13f ; f510fd3f6781c13ab70359f21d083b71
+LX001385,xed,wlíwá,n,,,,1ffd4f7bc621d778cdb277bf97c32ad9 ; d0b24456495af66aa792664583933fb4
+LX001386,xed,wrə́k,n,,,,0b7874e7af9e68b97efed8ef0d3476ed ; 2d2623ffe8bf8011d2145f4d08018cd7
 LX001387,xed,wù,v.tr,,,,
 LX001388,xed,wú,gram,,,,
 LX001389,xed,wù,gram,,,,
 LX001390,xed,wì,n,,,,
 LX001391,xed,wá,q,,,,
-LX001392,xed,wá,q,,,,32ac72315ea56f1b07373bfc65db3b45
+LX001392,xed,wá,q,,,,32ac72315ea56f1b07373bfc65db3b45 ; dad652d8ed2fb44c7590434b9ae27452
 LX001393,xed,wà,gram,,,,
-LX001394,xed,wà,v.intr,,,,86e206d3b81a9cdcfa71286b34dbdd3b
+LX001394,xed,wà,v.intr,,,,86e206d3b81a9cdcfa71286b34dbdd3b ; 9b7d5bb06f710fac9813f92bdc655557
 LX001395,xed,wà tí,q,,,,
-LX001396,xed,wà á,dem,,,,333e20481ca87c49d21bcba1da7bd7ab
-LX001397,xed,wùbú,n,,,,d2b9fad83cd0ca45af355bc676d18134
-LX001398,xed,wùbìsím,n,,,,f0922b220453ba5649a7608bb82fa410
+LX001396,xed,wà á,dem,,,,333e20481ca87c49d21bcba1da7bd7ab ; c26983f0663fecc9c78ce087110521bf
+LX001397,xed,wùbú,n,,,,cc5381e3fe6d3c4cf0888887c5b25df1 ; d2b9fad83cd0ca45af355bc676d18134
+LX001398,xed,wùbìsím,n,,,,3c60b7e9820ef98d7eb118a573fb7ae8 ; f0922b220453ba5649a7608bb82fa410
 LX001399,xed,wùdá,v,,,,
 LX001400,xed,wùdá,n,,,,
-LX001401,xed,wùdà,n,,,,deab7f8737452b759b4d1d9a2da7810d
+LX001401,xed,wùdà,n,,,,63e3fec46d68d235300df973aaa5fe41 ; deab7f8737452b759b4d1d9a2da7810d
 LX001402,xed,wùdà,n,,,,
-LX001403,xed,wùɗà,v,,,,f2a5738d562bc17c7c48608192026e18
-LX001404,xed,wùɗà,v.tr,,,,a3ec7783975de596035432028d9925b4
+LX001403,xed,wùɗà,v,,,,c110ec3234bf63ea8ba8238a0528c182 ; f2a5738d562bc17c7c48608192026e18
+LX001404,xed,wùɗà,v.tr,,,,a3ec7783975de596035432028d9925b4 ; acad4ebfbabb65d539a42452ea087d6a
 LX001405,xed,wúɗá,v,,,,
-LX001406,xed,wùɗà,n,,,,1a98b86323746eb0794316edc3acbd2c
-LX001407,xed,wùdà zúɗúm,n,,,,65c289118d95b57c87e1e78d028dd770
-LX001408,xed,wùdà-ná-f-wùdà,v,,,,d145c39e86156d14550144a353199ce0
+LX001406,xed,wùɗà,n,,,,1a98b86323746eb0794316edc3acbd2c ; 469da4c806a3d196b859d503ed152804
+LX001407,xed,wùdà zúɗúm,n,,,,65c289118d95b57c87e1e78d028dd770 ; d6f76a0283a4c7a0945634546b17972f
+LX001408,xed,wùdà-ná-f-wùdà,v,,,,ad677ba70a85ccfd9475c942d57a89df ; d145c39e86156d14550144a353199ce0
 LX001409,xed,wígì-ŋ,v,,,,
-LX001410,xed,wìrák,n,,,,3ac6ea684c4bbeef620953ef132340d8
-LX001411,xed,wìtghà,n,,,,88d551f19952615be6257c7fc87239f8
-LX001412,xed,wàtú,adv,,,,c6a6b2ee225f82385e8b3b565a552243
-LX001413,xed,wúták,n,,,,5860ddf4fa5657e5478463ea1fe78fab
-LX001414,xed,wáwà-kú-,n,,,,0d282acfde1b9bbab678a91495dc79e5
-LX001415,xed,wàxpálù,n,,,,89be0d1a6da74a5ccb85e1714cd9bd50
+LX001410,xed,wìrák,n,,,,3ac6ea684c4bbeef620953ef132340d8 ; 5f986b47f645629b3c8648d66b841f64
+LX001411,xed,wìtghà,n,,,,88d551f19952615be6257c7fc87239f8 ; 9c31dfb44d448e9c383e4609a4f287fa
+LX001412,xed,wàtú,adv,,,,6aebd783e5be3d936374331a05ed1d4e ; c6a6b2ee225f82385e8b3b565a552243
+LX001413,xed,wúták,n,,,,5860ddf4fa5657e5478463ea1fe78fab ; a6e08e1a97cb32850309d398b778cdb3
+LX001414,xed,wáwà-kú-,n,,,,0d282acfde1b9bbab678a91495dc79e5 ; 41930e4c7b456106562cee69e89537b0
+LX001415,xed,wàxpálù,n,,,,880236f7aae0b54cd29249e4bd476ef0 ; 89be0d1a6da74a5ccb85e1714cd9bd50
 LX001416,xed,wíxà,v,,,,
-LX001417,xed,wàxú,n,,,,0132bd74638ab60fd659834110392f10
-LX001418,xed,wàxá,v.intr,,,,5b3b0734c7c3ea74791798992afb4b6b
+LX001417,xed,wàxú,n,,,,0132bd74638ab60fd659834110392f10 ; b7d8a1a4d13085b8872ccb739628cc6a
+LX001418,xed,wàxá,v.intr,,,,5b3b0734c7c3ea74791798992afb4b6b ; eda47dbed752502eeecc91798c0232a4
 LX001419,xed,wáxà,v,,,,
-LX001420,xed,wúyá,v.tr,,,,d3b911be4b07e786a010f6f48e18da16
-LX001421,xed,wúyá,adv,,,,800c8321a60e958afb2869857bf67be4 ; ddd55e5b581b86978125130965c3dd10
-LX001422,xed,wíyà,other,,,,09cd39eed48f7f421332b021b6cec64e
-LX001423,xed,wízwíz,vn,,,,a5bea6a693f305a45ee870010b54adb0
-LX001424,xed,xɓùzá,adj,,,,c1d613e7c550c11e835488d00b75df1d
-LX001425,xed,xdə́r,n,,,,5b3736c266ee852692dead52d235bb34
-LX001426,xed,xdə́rá ngrá,n,,,,580613993d43839ed144b2e1408b953e
+LX001420,xed,wúyá,v.tr,,,,25618ad72f66467eb43dc8adda5c1c36 ; d3b911be4b07e786a010f6f48e18da16
+LX001421,xed,wúyá,adv,,,,0927561f51f20c0c0b690aa8051f90b2 ; 800c8321a60e958afb2869857bf67be4 ; bbf8bb34308046a5867553664f46539f ; ddd55e5b581b86978125130965c3dd10
+LX001422,xed,wíyà,other,,,,09cd39eed48f7f421332b021b6cec64e ; ddda65f388c68258f0df9ef448b8ced1
+LX001423,xed,wízwíz,vn,,,,8ffa195a3d056ee20eecbb45a7afe4b1 ; a5bea6a693f305a45ee870010b54adb0
+LX001424,xed,xɓùzá,adj,,,,05dc3aa12aba0175a063bb2600506611 ; c1d613e7c550c11e835488d00b75df1d
+LX001425,xed,xdə́r,n,,,,5b3736c266ee852692dead52d235bb34 ; 62b8fc5a4ae3a1d92dc8dcfd0361e015
+LX001426,xed,xdə́rá ngrá,n,,,,580613993d43839ed144b2e1408b953e ; fa83673f2d1cabe446eb1cdc4516d3f8
 LX001427,xed,xdzá,v,,,,
 LX001428,xed,xdí,n,,,,
 LX001429,xed,xə̀n,pron,,,,
-LX001430,xed,xə̀rfá,n,,,,1e20e085afbab80f1e510c7cc6d18a5e
-LX001431,xed,xgà,n,,,,4a388bc2f8a4e3642dcd6c440b3feee9
-LX001432,xed,xgá,n,,,,1590a11baae391ee103993ddb25d5795
-LX001433,xed,xgà,v.tr,,,,71d6ba47dbdeaab3e16147c799929678
-LX001434,xed,xkán,num,,,,b83ae30036e2342a577743f69366d273
+LX001430,xed,xə̀rfá,n,,,,1e20e085afbab80f1e510c7cc6d18a5e ; 73cc0af4724b5f4e34b86f15ba71a512
+LX001431,xed,xgà,n,,,,4a388bc2f8a4e3642dcd6c440b3feee9 ; 5ef43354846b27ee14d1756fc446bea7
+LX001432,xed,xgá,n,,,,1590a11baae391ee103993ddb25d5795 ; a53ed7876f213a966a11d0773661d963
+LX001433,xed,xgà,v.tr,,,,71d6ba47dbdeaab3e16147c799929678 ; 9c557f376987151d8bc51bf7efaeea19
+LX001434,xed,xkán,num,,,,61568c466d134dbc4aa42563a43c0dd0 ; b83ae30036e2342a577743f69366d273
 LX001435,xed,xkán msàk,num,,,,
-LX001436,xed,xlə́,vn,,,,9aef4f5acfb81cbac47d0c8c83a36db8
-LX001437,xed,xlá,v,,,,3d2fe686eacedc530ed6744245682508
-LX001438,xed,xlìbá,n,,,,d690f212ee59a09f07bb015885a971e4
-LX001439,xed,xná,v,,,,b06ba1471c429a267a9439b1ebcece66
-LX001440,xed,xpú,n,,,,f141be09d440484b9105c3f1d16dd97d
+LX001436,xed,xlə́,vn,,,,8c11dad2ec32cd9ea1e7b15880955e21 ; 9aef4f5acfb81cbac47d0c8c83a36db8
+LX001437,xed,xlá,v,,,,3d2fe686eacedc530ed6744245682508 ; e5418775adca46c8c099eb3c14774961
+LX001438,xed,xlìbá,n,,,,7939bc85e77d4bbe26df7c98c86c46c7 ; d690f212ee59a09f07bb015885a971e4
+LX001439,xed,xná,v,,,,b06ba1471c429a267a9439b1ebcece66 ; d940c8ddb251495b0fa3ce5a9296f99e
+LX001440,xed,xpú,n,,,,3cc5d5779d06f96939b8d9d52da63731 ; f141be09d440484b9105c3f1d16dd97d
 LX001441,xed,xpàɗá,v.tr,,,,
 LX001442,xed,xpèkwà,n,,,,
 LX001443,xed,xrfá,v unsp,,,,
-LX001444,xed,xtsíŋ,n,,,,a770035424278b9dc8cd17047dca600a
+LX001444,xed,xtsíŋ,n,,,,1ebbcfb545f4f5b917059f05126e93ba ; a770035424278b9dc8cd17047dca600a
 LX001445,xed,xvá-f-xvá,v,,,,
 LX001446,xed,xv-ú-n-xvá,v.tr,,,,
 LX001447,xed,xv-ú-xvá,v,,,,
 LX001448,xed,xwɗí,n,,,,
-LX001449,xed,xwátà,n,,,,a0ba694a3449d945561489d87d17453f
-LX001450,xed,xwátà,adj,,,,a0ba694a3449d945561489d87d17453f
-LX001451,xed,xwáyá,v.intr,,,,822ed12d861cb2684b429f01f22eb972
+LX001449,xed,xwátà,n,,,,14c93d7aedf6280667fada49bee1f68d ; a0ba694a3449d945561489d87d17453f
+LX001450,xed,xwátà,adj,,,,14c93d7aedf6280667fada49bee1f68d ; a0ba694a3449d945561489d87d17453f
+LX001451,xed,xwáyá,v.intr,,,,822ed12d861cb2684b429f01f22eb972 ; 9f79fa4d698761a6e4a53b498d2ef787
 LX001452,xed,xwáy-áy,v,,,,
-LX001453,xed,xwàzlá,n,,,,d206c356695ab99b6953179a736ebc9b
-LX001454,xed,xyá ghàzlǝ́rkà,n,,,,99b5c64688303ca03e9d2f839befff32
-LX001455,xed,xá,adv,,,,dc85dee374a0622d48cfe046c27d4eb6
+LX001453,xed,xwàzlá,n,,,,3150bc17c4dbf5e48693ea1846159bbc ; d206c356695ab99b6953179a736ebc9b
+LX001454,xed,xyá ghàzlǝ́rkà,n,,,,99b5c64688303ca03e9d2f839befff32 ; b91f46e7a0463019d13952a0b5809202
+LX001455,xed,xá,adv,,,,34459fcbc0315152601bc99346d2c367 ; dc85dee374a0622d48cfe046c27d4eb6
 LX001456,xed,-xà,gram,,,,
 LX001457,xed,xábá,v.tr.pl,xba: attach a single thing,,,
 LX001458,xed,xàɗ,gram,,,,
-LX001459,xed,xàd nà,adv,,,,e47e180487c9f533bdb61de7f6b8088e
-LX001460,xed,xàd yá,adv,,,,e03c65a07aba013cf86e1c113ce38181
-LX001461,xed,xìdzán,n,,,,f3a4d4cfa6c125354810deabbf33c2d8
-LX001462,xed,xàdà,adv,,,,1cbebbc0045cb50fbfab55107a6e748c
+LX001459,xed,xàd nà,adv,,,,e47e180487c9f533bdb61de7f6b8088e ; fbf287a5d03a7ac4594cd11fe43c7e28
+LX001460,xed,xàd yá,adv,,,,dc1506e324273819b91be035e38f00c7 ; e03c65a07aba013cf86e1c113ce38181
+LX001461,xed,xìdzán,n,,,,c05701c7bea885b42ec46e25751cc614 ; f3a4d4cfa6c125354810deabbf33c2d8
+LX001462,xed,xàdà,adv,,,,1cbebbc0045cb50fbfab55107a6e748c ; f172678201e11e14193b33a5aed1584f
 LX001463,xed,xúɗí,n,,,,
-LX001464,xed,xàɗú,n,,,,b4c874bfbb76ca6f0a4a91a8aaffd33a
+LX001464,xed,xàɗú,n,,,,22664fe0040c480ad47b8a5d60b7c45a ; b4c874bfbb76ca6f0a4a91a8aaffd33a
 LX001465,xed,xàɗú,gram,,,,
 LX001466,xed,xíɗá,v.intr,,,,
 LX001467,xed,xíɗá,n,xí?ákù: sagesse,,,
-LX001468,xed,xàdà á,adv,,,,a4f5dfa88bd543e019b41eee79ea5cf9
-LX001469,xed,xàɗík,n,,,,461e7d6408ffcd35bb3990a743398373
-LX001470,xed,xíɗá-kw,vn,,,,bd072fa2154cc1402e67895e2ee7b8fd
-LX001471,xed,xíɗáxíɗá,n,,,,ae576d293d0324c29539a814dc324d92
-LX001472,xed,xúfákú,n,,,,4579c00b42ac2b775e933d08bc27f7a5
+LX001468,xed,xàdà á,adv,,,,5c02afc0c01767d2f5eb8f914150437c ; a4f5dfa88bd543e019b41eee79ea5cf9
+LX001469,xed,xàɗík,n,,,,10d6df2572c08b8925481dc6783a424f ; 461e7d6408ffcd35bb3990a743398373
+LX001470,xed,xíɗá-kw,vn,,,,5ccb380b4fbc23f07aa90c10c1de6c99 ; bd072fa2154cc1402e67895e2ee7b8fd
+LX001471,xed,xíɗáxíɗá,n,,,,ae576d293d0324c29539a814dc324d92 ; b074e27fc2249a154301f20403fe7b02
+LX001472,xed,xúfákú,n,,,,4579c00b42ac2b775e933d08bc27f7a5 ; d2999553a7e5b3c068b8d8fd76a682f6
 LX001473,xed,xàghú,n,,,,
-LX001474,xed,xékì,n,,,,ff0bbf879d3cb898e75f526bc149296b
-LX001475,xed,xúl,n,,,,313d54b5fa72d7063fe5a093031d5f54
-LX001476,xed,xìlbá,n,,,,caae017743468e2f388de7496c88e079
+LX001474,xed,xékì,n,,,,db636d017673baa9f1a00a2721ef1270 ; ff0bbf879d3cb898e75f526bc149296b
+LX001475,xed,xúl,n,,,,313d54b5fa72d7063fe5a093031d5f54 ; ecf9d396c0138acc711871e647299786
+LX001476,xed,xìlbá,n,,,,7f0434d875bb136370bb337ef03821c8 ; caae017743468e2f388de7496c88e079
 LX001477,xed,xàlálày,n,,,,
 LX001478,xed,xùlámá ghzù,n,,,,
 LX001479,xed,xùlámá mbxwálì,n,,,,
 LX001480,xed,xùlámá skú,n,,,,
 LX001481,xed,xùlépété’,adj,,,,
-LX001482,xed,xáláwáy,adj,,,,556f0277fc680773dc9c05cb94029c70
-LX001483,xed,xúl’úá,n,,,,7cc2bca74112d824dadb085b93236071
+LX001482,xed,xáláwáy,adj,,,,5344ea5bfaf81deda1ff76a52ef1fa35 ; 556f0277fc680773dc9c05cb94029c70
+LX001483,xed,xúl’úá,n,,,,7cc2bca74112d824dadb085b93236071 ; e45c2fb75ea994eba11afd4caabfb225
 LX001484,xed,xúl’úá tá krì,n,,,,
-LX001485,xed,xàná,v.intr,,,,20e3a2b251bbb1306692c0af80f1d1d9
+LX001485,xed,xàná,v.intr,,,,094eded4c4dbe0a132fff73d5a4dccf8 ; 20e3a2b251bbb1306692c0af80f1d1d9
 LX001486,xed,xànà,v,,,,
-LX001487,xed,xàní,n,,,,f05aa8b8b0f7ad2227fc3543d351f47e
+LX001487,xed,xàní,n,,,,b6ea47fcb63569a92a480d2c14b876c3 ; f05aa8b8b0f7ad2227fc3543d351f47e
 LX001488,xed,xáná,v.tr.pl,,,,
 LX001489,xed,xànà-xànà,v.intr,,,,
-LX001490,xed,xùrfí,n,,,,1eb18c92f4690c7e191ebc67149ebecf
-LX001491,xed,xùrgú,n,,,,ed6c9cc265bd8acd508defb5180a7021
-LX001492,xed,xúrndzá,v.tr,,,,be41287dfe1439447d472a7ca9375c0f
-LX001493,xed,xìs,num,,,,a05aab98c7ef87142f73eb953bae2788
+LX001490,xed,xùrfí,n,,,,1eb18c92f4690c7e191ebc67149ebecf ; 2d74d11b8afb164ce5b1a47e5a2919b8
+LX001491,xed,xùrgú,n,,,,e1b349a10f9dbf460943553471ee4452 ; ed6c9cc265bd8acd508defb5180a7021
+LX001492,xed,xúrndzá,v.tr,,,,868c1a265e6b1db88feb8d3d0309d683 ; be41287dfe1439447d472a7ca9375c0f
+LX001493,xed,xìs,num,,,,2b129a687352763e1d2bf21f65b78b55 ; a05aab98c7ef87142f73eb953bae2788
 LX001494,xed,xìs sàmsàk,num,,,,
 LX001495,xed,xìs sàmsàk ndéŋ,num,,,,
 LX001496,xed,xìsà msàk,num,,,,
-LX001497,xed,xàsú’ù,n,,,,445f19a8559ac315c1202bba239d4262
-LX001498,xed,xútá,n,,,,b4ab1a95257b48a2c8711d546ebfffbc
+LX001497,xed,xàsú’ù,n,,,,445f19a8559ac315c1202bba239d4262 ; b9c0490e2fa79b9feaefd5aa3cc57fcc
+LX001498,xed,xútá,n,,,,39546fa4db980e6c4cf8d0e0bcdfb9eb ; b4ab1a95257b48a2c8711d546ebfffbc
 LX001499,xed,xùtá vdà,n,,,,
 LX001500,xed,xùtáf,num,,,,
 LX001501,xed,xùtáŋ,n,,,,
-LX001502,xed,xàvá,v.tr,,,,a8c1098d1e6e965a9ad3011955890484
-LX001503,xed,xúxúr,v.tr,,,,1184060af2970e75671d1fa60784cf2f
-LX001504,xed,xìyá,n,,,,bd2643a4fd014aebb75bf379651ddb4d
-LX001505,xed,xìyá-xìyá,n,,,,c2b2d80c1a431c4b9878942a89442c28
-LX001506,xed,xìzl,n,,,,29dc5fdc087c6dbf8ace037ffad36bcb
-LX001507,xed,xùzlà,n,,,,437a1c95297bedb6d06da727896bc80f ; c936458d3d5d04edaafee0febc01d30c
+LX001502,xed,xàvá,v.tr,,,,4e7894649bd4feb82c158e64e57fa3b3 ; a8c1098d1e6e965a9ad3011955890484
+LX001503,xed,xúxúr,v.tr,,,,1184060af2970e75671d1fa60784cf2f ; c1a5db488cbeeb89545870eeb6b2147e
+LX001504,xed,xìyá,n,,,,ae029ca5cb742666cd8a6cad0b727abf ; bd2643a4fd014aebb75bf379651ddb4d
+LX001505,xed,xìyá-xìyá,n,,,,0dcfde395e28fc329ad97eb6ae52df3b ; c2b2d80c1a431c4b9878942a89442c28
+LX001506,xed,xìzl,n,,,,29dc5fdc087c6dbf8ace037ffad36bcb ; 90fe3906ac787fe668aa7344ce60a81b
+LX001507,xed,xùzlà,n,,,,03e28740288c1bf0ba6a1704463b554c ; 13c0422873643527cece444f35b0a38b ; 437a1c95297bedb6d06da727896bc80f ; c936458d3d5d04edaafee0febc01d30c
 LX001508,xed,xú’wá,v.tr,,,,
-LX001509,xed,xú’ú,v.tr,,,,a9dfa1b1b6cde4e6bbbac663666e1634
+LX001509,xed,xú’ú,v.tr,,,,015cc3d84d8dc81ddb13b97211df7038 ; a9dfa1b1b6cde4e6bbbac663666e1634
 LX001510,xed,xú’ú,vn,,,,
-LX001511,xed,xí’ídí,n,,,,cf6ee7bfa2fbb8d7072333a41c0cda99
+LX001511,xed,xí’ídí,n,,,,bef032de04d14b36440089d757a76c96 ; cf6ee7bfa2fbb8d7072333a41c0cda99
 LX001512,xed,xí’ídá,v.tr,,,,
-LX001513,xed,xì’íá mùnzùfí,n,,,,92d45ebc7af03520d13239516dace683
-LX001514,xed,xì’íá páká’w,n,,,,c7e0a15de20e5bba5a6ec1268d093f17
-LX001515,xed,yyàw,other,,,,b4724226a060b3d3a4e8467c4c75654b
+LX001513,xed,xì’íá mùnzùfí,n,,,,4642f306e05543c4d9958b1960fb49b1 ; 92d45ebc7af03520d13239516dace683
+LX001514,xed,xì’íá páká’w,n,,,,b2befe8fba5200ce5ae48527fdea6dab ; c7e0a15de20e5bba5a6ec1268d093f17
+LX001515,xed,yyàw,other,,,,6d14c86db574bd963f0070ad928259f5 ; b4724226a060b3d3a4e8467c4c75654b
 LX001516,xed,yà,gram,,,,
 LX001517,xed,yá,dem,,,,
 LX001518,xed,yà,v.tr,,,,
-LX001519,xed,yíɓə̀r,n,,,,17aa6956dc88adb669265c99b6ad2172
-LX001520,xed,yídá’w,n,,,,573d6dd99fb3518cc5ee068f616c279f
-LX001521,xed,yàghá,gram,,,,bf79865e39a769a1b307faadb217b20c
-LX001522,xed,yàghá,v,,,,241f167fb70d41354e4b404503b4b431
-LX001523,xed,yàghí,adj,,,,383312a2b8d0aac54230c078d659a5af
-LX001524,xed,yàghí,n,,,,640bc219340d6f66e41bb595ef5b82f4
-LX001525,xed,yà-m-yà,v,,,,f726f55131ef5145d1131eeab10eb021
+LX001519,xed,yíɓə̀r,n,,,,17aa6956dc88adb669265c99b6ad2172 ; 3dc7c2072e8199f56b5aa82e67af258a
+LX001520,xed,yídá’w,n,,,,49c7931da28a6d7ac57eba9925445922 ; 573d6dd99fb3518cc5ee068f616c279f
+LX001521,xed,yàghá,gram,,,,b766c280103b8723c5eaea4b89fb6758 ; bf79865e39a769a1b307faadb217b20c
+LX001522,xed,yàghá,v,,,,241f167fb70d41354e4b404503b4b431 ; 966cfd4cbe0f77bed0a03da4516f86fc
+LX001523,xed,yàghí,adj,,,,1442a2bc4eaab0b3f09c130aaf2a1b55 ; 383312a2b8d0aac54230c078d659a5af
+LX001524,xed,yàghí,n,,,,3d2849be4fa30d3e72fffbb71a104361 ; 640bc219340d6f66e41bb595ef5b82f4
+LX001525,xed,yà-m-yà,v,,,,03431cec4bcbd678c7a12fe2d34eec2e ; f726f55131ef5145d1131eeab10eb021
 LX001526,xed,yà-n-f-yà,v,,,,
-LX001527,xed,yà-ná-ghù-yà,v,,,,8b044cadcaa9c3b5c163f83be840fce5
-LX001528,xed,yà-ná-yà,v,,,,c100042d97c5c4d94caad633559ed5cb
-LX001529,xed,yìvá,v,,,,4f27955e37f38050dcdbd91e702db670
-LX001530,xed,yàwú,adv,,,,a0d196901bdff10a7922d8da34626bd3
-LX001531,xed,yáwì,n,,,,3274d97ba02eb3dd11c579b907116299
-LX001532,xed,yáwà,adj,,,,9e3217a5465e40edb2f8900e2fc7cdf0
-LX001533,xed,y-ù-yà,v,,,,ea65127e5ef1f6fc16bb710c21396116
-LX001534,xed,yà-yà,v.tr,,,,55b483a67ddab85c27c64c0da4a515a7
-LX001535,xed,zbà,v,,,,aaa04bc516ab0ee3247278dc168a7881
-LX001536,xed,zɓá,v,,,,670451d18536cd07e9d6eee45cd097f6
-LX001537,xed,zɗá,adj,,,,f9b1404ab21e08ddd1bc787ef154da57
-LX001538,xed,zɗá vghání,v,,,,17230fac7435d1648306ef8ba8644058
+LX001527,xed,yà-ná-ghù-yà,v,,,,8b044cadcaa9c3b5c163f83be840fce5 ; 938c087835b22bb470ec3e3850a5a043
+LX001528,xed,yà-ná-yà,v,,,,4e759eccd32d40bae0c0d3f3ce93e9ec ; c100042d97c5c4d94caad633559ed5cb
+LX001529,xed,yìvá,v,,,,4f27955e37f38050dcdbd91e702db670 ; a830c6aeb3ca5a37166af735306e06ad
+LX001530,xed,yàwú,adv,,,,139f54e8defaadecb6efa1b60e0463d2 ; a0d196901bdff10a7922d8da34626bd3
+LX001531,xed,yáwì,n,,,,06eb14ffcbc639375aee78b0df0021f4 ; 3274d97ba02eb3dd11c579b907116299
+LX001532,xed,yáwà,adj,,,,1da7bee65f716875969632eeb7c54d06 ; 9e3217a5465e40edb2f8900e2fc7cdf0
+LX001533,xed,y-ù-yà,v,,,,58e8df563b592d3af2895bd8ec57025d ; ea65127e5ef1f6fc16bb710c21396116
+LX001534,xed,yà-yà,v.tr,,,,55b483a67ddab85c27c64c0da4a515a7 ; d194ecd86433d7a6aeef38e4ca70d2e5
+LX001535,xed,zbà,v,,,,7410be97477e99282aed53fd6800c0a0 ; aaa04bc516ab0ee3247278dc168a7881
+LX001536,xed,zɓá,v,,,,670451d18536cd07e9d6eee45cd097f6 ; 987ab871b1541b6a7014f3d6a2e5a488
+LX001537,xed,zɗá,adj,,,,448d62b4c4c0787633e78f62e9ddb958 ; f9b1404ab21e08ddd1bc787ef154da57
+LX001538,xed,zɗá vghání,v,,,,17230fac7435d1648306ef8ba8644058 ; 4863f4ecc6fb002834ebc54e7417a3f8
 LX001539,xed,zə́-gl-z-í,v,,,,
-LX001540,xed,zə́gláftà,n,,,,c19b03321ad953531b709a94eb346f36
-LX001541,xed,zə́m,n,,,,d97cf6b8e72d7cf7793cc0212f68378e
-LX001542,xed,zgwánà,n,,,LX001545,1c731df77d3a219ba881de49c6aae3d5
-LX001543,xed,zgì,n,,,,0a63593816f2557661dda17d4be29a2a
-LX001544,xed,zgú,n,,,,1be0f5cb17d41bca2f23823a326ccc36
-LX001545,xed,zgún,n,pl. zgwánà,,,f514f541d8cdd001af0d944809ca304a
-LX001546,xed,zldrá,v,,,,225f95b8f302682b3b364e69106763b8
+LX001540,xed,zə́gláftà,n,,,,21742fc8076907be484cefc1292f652e ; c19b03321ad953531b709a94eb346f36
+LX001541,xed,zə́m,n,,,,9e8a0d822ecbb15c423eb7aaaf4646dd ; d97cf6b8e72d7cf7793cc0212f68378e
+LX001542,xed,zgwánà,n,,,LX001545,1c731df77d3a219ba881de49c6aae3d5 ; d37764c710e2e123f27304fc9dd440ba
+LX001543,xed,zgì,n,,,,0a63593816f2557661dda17d4be29a2a ; 13608b49ddfb202e4261f6f4dee6696b
+LX001544,xed,zgú,n,,,,1be0f5cb17d41bca2f23823a326ccc36 ; da8d8b898c4438760a7c44def73b8d82
+LX001545,xed,zgún,n,pl. zgwánà,,,6236289c55cae4077a9c196a13249c6b ; f514f541d8cdd001af0d944809ca304a
+LX001546,xed,zldrá,v,,,,225f95b8f302682b3b364e69106763b8 ; f0dec9462168af0903b75afcd496ccc3
 LX001547,xed,zlə̀mbà,v unsp,,,,
 LX001548,xed,zlə̀mbàkú,vn,,,,
-LX001549,xed,zlə́ŋ,n,,,,05091caa6a6c99ca5de90b57e1e5757f
-LX001550,xed,zlə̀rdzí,n,,,,f1664408e6d1f36543f2302ae2ed5378
+LX001549,xed,zlə́ŋ,n,,,,05091caa6a6c99ca5de90b57e1e5757f ; 95b1788ab7c7cec166a4b97b5a99396d
+LX001550,xed,zlə̀rdzí,n,,,,47a16898fdf1fef8cb35c0ef182802c2 ; f1664408e6d1f36543f2302ae2ed5378
 LX001551,xed,zlghà,v,,,,
-LX001552,xed,zlgháwì,n,,,,c4fee7d13a7b9457c17fcba037fc8e38
-LX001553,xed,zlmbùx,n,,,,d77ec3c5be2be5fc9b7a8b2a48d88e09
+LX001552,xed,zlgháwì,n,,,,66acac14e6b5ad7d73e393d909e152f7 ; c4fee7d13a7b9457c17fcba037fc8e38
+LX001553,xed,zlmbùx,n,,,,1468648652be1990e54c0f763c890f4e ; d77ec3c5be2be5fc9b7a8b2a48d88e09
 LX001554,xed,zlrá,v,,,,
 LX001555,xed,zlrá,v.tr,takes liquid as object and not the container,prend pour objet le liquide et pas le récipient,,
 LX001556,xed,zlrá-f-,v,,,,
-LX001557,xed,zlrímì,n,,,,ee2bb4dc9971b4dc4d31a65bfd67d8e3
-LX001558,xed,zlá,v,,,,0156029926672cf39c7297d386be37a3
-LX001559,xed,zlíbí,n,,,,36830667c4aaa808f10b3f32f88529c9
-LX001560,xed,zlàɓà,n,,,,0bded99f6eb9627533d746b3e6ec515c
-LX001561,xed,zlàgú,n,,,,413503f5d9563ab5bc5efe740e7b22c2
-LX001562,xed,zlìgàmà,n,,,,fea82f9bc582b2b828015c112c7c4885
-LX001563,xed,zlámbák,n,,,,bc08b5cb1599a6afe9242437612b50da
-LX001564,xed,zlàmbàkàtàghə̀rzlá,n,,,,5448efb8c4a32e60a5a5ccbb7fc412b8
-LX001565,xed,zlùngùts,n,,,,25755df9cf603f01c9ae258e38e80894
+LX001557,xed,zlrímì,n,,,,225dbc30f5d11d985e61007c8e34cba6 ; ee2bb4dc9971b4dc4d31a65bfd67d8e3
+LX001558,xed,zlá,v,,,,0156029926672cf39c7297d386be37a3 ; fb391edd61db4507e28bb484d0af157f
+LX001559,xed,zlíbí,n,,,,36830667c4aaa808f10b3f32f88529c9 ; 6409537623c26dd4cb7114d65f29950b
+LX001560,xed,zlàɓà,n,,,,0bded99f6eb9627533d746b3e6ec515c ; 9be94252fa7a1b0a03420d2773ff2ea0
+LX001561,xed,zlàgú,n,,,,2f56f3ceb14125460208e1cdb9908fd6 ; 413503f5d9563ab5bc5efe740e7b22c2
+LX001562,xed,zlìgàmà,n,,,,2eb272077eb8093da340a5426c1be16e ; fea82f9bc582b2b828015c112c7c4885
+LX001563,xed,zlámbák,n,,,,bc08b5cb1599a6afe9242437612b50da ; df2f73df746bcf5f4907fc09fb849ef1
+LX001564,xed,zlàmbàkàtàghə̀rzlá,n,,,,431a7106b6a11646fe42f843a9863fb3 ; 5448efb8c4a32e60a5a5ccbb7fc412b8
+LX001565,xed,zlùngùts,n,,,,25755df9cf603f01c9ae258e38e80894 ; e09e88c7f8cbb9323bc173978669877b
 LX001566,xed,zlàŋwáɗàk,n,,,,
-LX001567,xed,zlàràvú,n,,,,d1c690ff01d6a7d9d730460fab434294
+LX001567,xed,zlàràvú,n,,,,6a1a6fbd04feae71d40331a7f4533095 ; d1c690ff01d6a7d9d730460fab434294
 LX001568,xed,zlàvák,n,,,,
-LX001569,xed,zlèwét,n,,,,8b4f934d736662a610d7dfa1a3be0595
+LX001569,xed,zlèwét,n,,,,8b4f934d736662a610d7dfa1a3be0595 ; 987dbb39b41a347bf35dfa74d3f5f0d6
 LX001570,xed,zláx,adv,,,,
-LX001571,xed,zlíxà,n,,,,df89003771bb5e3e6d5c4b86c9150ba1
-LX001572,xed,zláxú,n,,,,ed515b7ef3721995e152056588a9ce27
-LX001573,xed,zláxákú,vn,,,,cf358b5831f1e29eb10439e6d54df3cf
-LX001574,xed,zlày,v,,,,b53d5f2928a2f061455b50442fc06648
+LX001571,xed,zlíxà,n,,,,cae06b6d357c5a645cb8d5d14d3394d2 ; df89003771bb5e3e6d5c4b86c9150ba1
+LX001572,xed,zláxú,n,,,,819484561bb2f1de9ba8e9dbd1cfa2be ; ed515b7ef3721995e152056588a9ce27
+LX001573,xed,zláxákú,vn,,,,cf358b5831f1e29eb10439e6d54df3cf ; e5324fc9685e7c2bac6b67d4d0d556c7
+LX001574,xed,zlày,v,,,,90fca9e9fa3e9e68fd08cbcd1795f0eb ; b53d5f2928a2f061455b50442fc06648
 LX001575,xed,zlày,prep,,,,
-LX001576,xed,zlày,adv,,,,3041beb38fed46ff72871ff88393d2b1
+LX001576,xed,zlày,adv,,,,3041beb38fed46ff72871ff88393d2b1 ; 53e981df52a0a30f993bfb19508c4015
 LX001577,xed,zlày,gram,,,,
-LX001578,xed,zlìzlám,n,,,,f3de54372bf7e162fa4f0a2b5bc1394e
-LX001579,xed,zlízlàr,n,,,,73230bf6f6a04917cd43699c6ed59be1
-LX001580,xed,zlú’ú,vn,,,,43a4538d496d6e42a7d308f04d62b5ed
-LX001581,xed,zváxw,n,,,,002c848d1725bb5b063caa7cc7bac89c
-LX001582,xed,zwán,n,,,,73dcaec9899521151501d13cb8ea2bb4
+LX001578,xed,zlìzlám,n,,,,5531583fc4433e0c5c58a83b77216968 ; f3de54372bf7e162fa4f0a2b5bc1394e
+LX001579,xed,zlízlàr,n,,,,73230bf6f6a04917cd43699c6ed59be1 ; 86e21cac174610bca05d0803cacfa1dd
+LX001580,xed,zlú’ú,vn,,,,43a4538d496d6e42a7d308f04d62b5ed ; e6ef8b52dad1e2ea535463f9e5f7ef6c
+LX001581,xed,zváxw,n,,,,002c848d1725bb5b063caa7cc7bac89c ; 5aab48c6e7f627eb4c45845a8adb347a
+LX001582,xed,zwán,n,,,,73dcaec9899521151501d13cb8ea2bb4 ; 81e272d1c151d66fc423bc73832a120e
 LX001583,xed,zwáŋ gláf-glù,n,,,,
-LX001584,xed,zwán-ì,n,,,,1da7f455363bd4d6345d7e0f1da45cd0
-LX001585,xed,zú,vn,,,,48774fc106b7a9e6ebfdf2a97e7bb32c
-LX001586,xed,zà,v.intr,,,,189d7b83308ef5fee88f405ada619a1e
+LX001584,xed,zwán-ì,n,,,,1da7f455363bd4d6345d7e0f1da45cd0 ; 7061d23816b5ff879086cc44976b4707
+LX001585,xed,zú,vn,,,,48774fc106b7a9e6ebfdf2a97e7bb32c ; 50419b2167f0bc19bc325d659b8dec2d
+LX001586,xed,zà,v.intr,,,,189d7b83308ef5fee88f405ada619a1e ; 72b129ad7f678bc535b3d9b4be12d8ba
 LX001587,xed,zá,v.tr,,,,
-LX001588,xed,zá mndú,v,,,,585d9e4bb40bd0bb7bd2b00c0fe6dba5
-LX001589,xed,zídìkw,n,,,,251affd2f2b7193473bbb9fd070de97f
-LX001590,xed,zúɗúm,n,,,,260d170731f5a704200e4403c39222b3
-LX001591,xed,zà-dá-zà,v,,,,748c0dd109e8a3c208a7b1efb999b02a
-LX001592,xed,zíghwɗìkw,n,,,,4b8075bcfc53143d8fdad1b7e98cf70b
-LX001593,xed,zàghwál,n,,,,41a01c0e314e0902bb5f4be6ba3c9a5d
+LX001588,xed,zá mndú,v,,,,585d9e4bb40bd0bb7bd2b00c0fe6dba5 ; cda5fa166a319d38085e9899ce7cc669
+LX001589,xed,zídìkw,n,,,,251affd2f2b7193473bbb9fd070de97f ; 4203602e09f6d2b06d3acc281f8153f8
+LX001590,xed,zúɗúm,n,,,,260d170731f5a704200e4403c39222b3 ; 328d51a49558a665774fde5f1387782e
+LX001591,xed,zà-dá-zà,v,,,,748c0dd109e8a3c208a7b1efb999b02a ; d6906a26195debdae3f14e9d8ad126cd
+LX001592,xed,zíghwɗìkw,n,,,,4b8075bcfc53143d8fdad1b7e98cf70b ; fbec25da74cc51034d0db9baa6795433
+LX001593,xed,zàghwál,n,,,,41a01c0e314e0902bb5f4be6ba3c9a5d ; bfd48d894c8b1a0b7b148d64333da491
 LX001594,xed,zá-ghá-zá,v,,,,
-LX001595,xed,zà-gá-f-zà,v,,,,6ccbaee3405f50e530ce1d6cc26dfc62
-LX001596,xed,zà-gá-ghà-zà,v,,,,11b42d9712b4f3e0e44519e6e25a1d5a
+LX001595,xed,zà-gá-f-zà,v,,,,6ccbaee3405f50e530ce1d6cc26dfc62 ; fb243fc3362a3698469f6ab28b00e624
+LX001596,xed,zà-gá-ghà-zà,v,,,,11b42d9712b4f3e0e44519e6e25a1d5a ; c0dda07fd9daf99a901f40eb03d7e534
 LX001597,xed,zéhwí,n,,,,
-LX001598,xed,zák zák,n,,,,33f94cb3b8a2809fd7a5f54233698878
+LX001598,xed,zák zák,n,,,,33f94cb3b8a2809fd7a5f54233698878 ; 6d0d9f1fc216dcd9276eba34b37dbb82
 LX001599,xed,zà-k-zà,v,,,,
-LX001600,xed,zálá,n,,,,f8d14c2d75d0900a7fa5e4f63915c2a3
-LX001601,xed,zálám,n,,,,326123204481c7f358eb48f7d9fd53aa
+LX001600,xed,zálá,n,,,,f8aa0110e8f3b052aa45387fa51cc308 ; f8d14c2d75d0900a7fa5e4f63915c2a3
+LX001601,xed,zálám,n,,,,326123204481c7f358eb48f7d9fd53aa ; feba493f68b0eb39ee3d903817018b37
 LX001602,xed,zàmblákà,n,,,,
-LX001603,xed,zàmbá,n,,,,4782cc02b2086640baa7aafc7e1c7639
-LX001604,xed,zàmànà,n,,,,4f2e42214f7fa595b4460d81704e60ce
-LX001605,xed,zíndíŋ,n,,,,90444703ae75432ea7c1836750a21aff
-LX001606,xed,zíngá,n,,,,a1100420c35412ecb80d2a158acb42b2
-LX001607,xed,zàŋwá,n,,,,ca1adb32476001bd51580c820b551c77
-LX001608,xed,z-íŋ-zà,v,,,,afc6ae219992c5a6558758f43f934c9e
-LX001609,xed,zènzéŋ,n,,,,6be66c2dcec7a08af4a38f47c8439f1f
-LX001610,xed,zèŋ-zèŋ,n,,,,108cfa2c0d87ba898cf6dc8d2bd0aa76
-LX001611,xed,zà-ná-ghá-zá,v,,,,b5ec26777ddf8ca02d9b72b60a5eb233
-LX001612,xed,zìnàk,n,,,,1dfd5c112bf7cab7f9cef16e196e672d
-LX001613,xed,zà-ná-p-zà,v,,,,5dda5dcc8847e746bb0b659101a34131
+LX001603,xed,zàmbá,n,,,,4782cc02b2086640baa7aafc7e1c7639 ; b59e179ca721fcc1df37e5851436fc76
+LX001604,xed,zàmànà,n,,,,4f2e42214f7fa595b4460d81704e60ce ; e86c7db9e47f80ca3b150d03bd190776
+LX001605,xed,zíndíŋ,n,,,,90444703ae75432ea7c1836750a21aff ; b120ac566ad8918be837240b17d359e5
+LX001606,xed,zíngá,n,,,,14a31fc27e21e5964c8148c5cf5c40be ; a1100420c35412ecb80d2a158acb42b2
+LX001607,xed,zàŋwá,n,,,,5d2df22f1f344005e9dce4ee7a89fbb4 ; ca1adb32476001bd51580c820b551c77
+LX001608,xed,z-íŋ-zà,v,,,,6495217c1b48d719e4c9621c86c53ca8 ; afc6ae219992c5a6558758f43f934c9e
+LX001609,xed,zènzéŋ,n,,,,6be66c2dcec7a08af4a38f47c8439f1f ; c8150b0611a42face579d5b3ea210616
+LX001610,xed,zèŋ-zèŋ,n,,,,108cfa2c0d87ba898cf6dc8d2bd0aa76 ; 9596e59226f88e7dbe319f4853ecd3e5
+LX001611,xed,zà-ná-ghá-zá,v,,,,4f8bcc63cdc99d15a43dc65f1a32984c ; b5ec26777ddf8ca02d9b72b60a5eb233
+LX001612,xed,zìnàk,n,,,,1dfd5c112bf7cab7f9cef16e196e672d ; 7cd35d523ac9d6c88eb94e44a4822cf7
+LX001613,xed,zà-ná-p-zà,v,,,,5dda5dcc8847e746bb0b659101a34131 ; 633b75e08aaeb296d164e2279590681c
 LX001614,xed,zá-p-zà,v,,,,
-LX001615,xed,zà-p-zà,v,,,,4345b401d197352775db589da70a0a61
-LX001616,xed,zívr,n,,,,84ce4a69dc4641fc264b5f29058ce5e4
-LX001617,xed,závzává,n,,,,bc32ee0d049fc36d09efc7ccb8c1be3c
-LX001618,xed,zává,n,,,,a6894f24a02ff96653be624381176785
-LX001619,xed,zává tá ksú tá jvú,v,,,,7a1bfc098cac3b8d99fa5353d9c7635a
-LX001620,xed,zává tá màlízà,n,,,,92e2a3855845c68da7f15f4852db2860
-LX001621,xed,zàváɗ,n,,,,c7476ef99ad162f96dc031beddc8dab6
-LX001622,xed,zívàk,n,,,,232365ca7c2eab353ad7af22308aa8df
-LX001623,xed,zìwàzìwà,n,,,,c29152a4f09b556faac8e76ed4bad11e
-LX001624,xed,zìí,v,,,,23ffee1cca5cc7f5001564e802f5a176
-LX001625,xed,zì’yá,v.tr,,,,b5dca27c90788d423b47222ee164fd1f
+LX001615,xed,zà-p-zà,v,,,,4345b401d197352775db589da70a0a61 ; 728c7a0c0a5a27c5e539e5532a1f1a23
+LX001616,xed,zívr,n,,,,2c281987a9daa29f0e2f57200e808407 ; 84ce4a69dc4641fc264b5f29058ce5e4
+LX001617,xed,závzává,n,,,,a52ac1c3df0a9b6f6a4bf02957694fec ; bc32ee0d049fc36d09efc7ccb8c1be3c
+LX001618,xed,zává,n,,,,a6894f24a02ff96653be624381176785 ; db093870af4c4030b9ec3272bd75b5c8
+LX001619,xed,zává tá ksú tá jvú,v,,,,710038bfcd065e5699a560acee2de56d ; 7a1bfc098cac3b8d99fa5353d9c7635a
+LX001620,xed,zává tá màlízà,n,,,,92e2a3855845c68da7f15f4852db2860 ; ee0d0381c402e79ded203d1317bb8168
+LX001621,xed,zàváɗ,n,,,,031e54231bde82d0127bb0d42f137a17 ; c7476ef99ad162f96dc031beddc8dab6
+LX001622,xed,zívàk,n,,,,0099845c0b8a7cbef04cdac11ab595c9 ; 232365ca7c2eab353ad7af22308aa8df
+LX001623,xed,zìwàzìwà,n,,,,741f87b56c2a3244a84dff8fa404575a ; c29152a4f09b556faac8e76ed4bad11e
+LX001624,xed,zìí,v,,,,11a1a3df8f3948815a4b62b42ddbbb9e ; 23ffee1cca5cc7f5001564e802f5a176
+LX001625,xed,zì’yá,v.tr,,,,794a94cacef31d49c85b6a83e749018d ; b5dca27c90788d423b47222ee164fd1f
 LX001626,xed,zù’ú,n,,,,
 LX001627,xed,-ì,gram,,,,
 LX001628,xed,-í,pron,,,,
@@ -1649,24 +1649,24 @@ LX001636,xed,ì,dem,,,,
 LX001637,xed,ó,interj,,,,
 LX001638,xed,ì,gram,,,,
 LX001639,xed,á dúŋà,adv,,,,
-LX001640,xed,ùbú,n,,,,20386b05df8ce2654cb6faa6dda02426
-LX001641,xed,ùdzú,n,,,,ada85ae95a39bee9456d2af7f6899739
-LX001642,xed,ùdà tímì,n,,,,f2369e899b7cb02631cd0c3054ebd7dc
-LX001643,xed,ìmí,n,,,,e31b4d4ca99c833b7022d19723738156
+LX001640,xed,ùbú,n,,,,20386b05df8ce2654cb6faa6dda02426 ; 905c7e7946265bfb69d11d543a356e9e
+LX001641,xed,ùdzú,n,,,,ada85ae95a39bee9456d2af7f6899739 ; b3790b251977b4c346391862430fdccc
+LX001642,xed,ùdà tímì,n,,,,4d30c33538027a0f6349a1744c5f2815 ; f2369e899b7cb02631cd0c3054ebd7dc
+LX001643,xed,ìmí,n,,,,619c1c35b9a15365e41eff0e5ed52978 ; e31b4d4ca99c833b7022d19723738156
 LX001644,xed,àmá,conj,,,,
-LX001645,xed,índà,quant,,,,9ea49226b1b23b6f6b64b905c2a3e8e0
+LX001645,xed,índà,quant,,,,9ea49226b1b23b6f6b64b905c2a3e8e0 ; cb36b6b5710c5d8757131b1cf4cef9c7
 LX001646,xed,íŋnì,pron,,,,
-LX001647,xed,ìná,adj,,,,7935675a89da93cdbeb12ffbc7bf998b
-LX001648,xed,ìnàkú,vn,,,,0ed8bc23b185687c44abe97cf8d4d7ca
+LX001647,xed,ìná,adj,,,,7935675a89da93cdbeb12ffbc7bf998b ; e7424deff77b548b968c70dcf7e9e241
+LX001648,xed,ìnàkú,vn,,,,0ed8bc23b185687c44abe97cf8d4d7ca ; c209575a9e2fc0e5409a3413eaa94999
 LX001649,xed,ùrná,n,,,,
-LX001650,xed,ùrná ghwàndàlá,n,,,,3e71f4d2feffa939381cabf34d2b0570
-LX001651,xed,ùrná kúkù,n,,,,2ca29ddadc72b0f4edc15d9881b51b10
-LX001652,xed,ùrná tá xdí,n,,,,7a77d709d92f7ae5da948bc5c721b474
+LX001650,xed,ùrná ghwàndàlá,n,,,,3e71f4d2feffa939381cabf34d2b0570 ; 94f2636dfa12f003efe670cc32698cc0
+LX001651,xed,ùrná kúkù,n,,,,2ca29ddadc72b0f4edc15d9881b51b10 ; 80b67db911011ca18e17ca7ff0615bc3
+LX001652,xed,ùrná tá xdí,n,,,,585ba871b9309917da4a324aab3c117d ; 7a77d709d92f7ae5da948bc5c721b474
 LX001653,xed,àrí,conj,,,,
-LX001654,xed,ìrí,n,,,,2055d9babfb9e06840f296d31e2ff3e7
-LX001655,xed,ús,n,,,,ad2d58ad7c34513903ac4110b13e5b01
+LX001654,xed,ìrí,n,,,,00610ef625278f4e9b6eb8b7a0673f20 ; 2055d9babfb9e06840f296d31e2ff3e7
+LX001655,xed,ús,n,,,,ad2d58ad7c34513903ac4110b13e5b01 ; b2a21c1da50df7d02a58bd24d719b8cc
 LX001656,xed,àsé,subord,,,,
-LX001657,xed,ùvá,n,,,,3acc54d8d9e8cabbaa576a984c8aebc5
+LX001657,xed,ùvá,n,,,,3acc54d8d9e8cabbaa576a984c8aebc5 ; e7ee92b2c1fcd9d296d600aaf2a958d5
 LX001658,xed,ƒwáɗ,num,,,,
 LX001659,xed,ƒwáɗ msàk,num,,,,
 LX001660,xed,-áy,gram,"verb with this marker is one of the citation forms of the verb, for most verbs, the form with the marker 'ay' is not represented, as this marker can be added to any verb","La forme verbale marquée ainsi constitue l’une des formes de citation du verbe, pour la plupart des verbes, nous ne donnons pas la forme avec le marqueur 'ay', puisqu’il peut être ajouté à n’importe lequel",,
@@ -1674,9 +1674,9 @@ LX001661,xed,’-á,pron,,,,
 LX001662,xed,’á,pron,,,,
 LX001663,xed,íí,pron,,,,
 LX001664,xed,‘á,pron,,,,
-LX001665,xed,ù’wà,n,,,,4b41eef3e906010361d5e7398c25ab94
+LX001665,xed,ù’wà,n,,,,48fb7d242a55954bf871b5b4cd23bd03 ; 4b41eef3e906010361d5e7398c25ab94
 LX001666,xed,ú’wáhlà,n,,,,
 LX001667,xed,ú’wáhlá,n,,,,
-LX001668,xed,ù’à ghàdìgír,n,,,,03129c2f73f734ba378255fe44e02f0e
-LX001669,xed,ú’áhlà,n,,,,a95532259d595328dc90f3a3aef517c2
-LX001670,xed,ú’úáy,n,,,,e1ef7d21d333002574eb800ccb625a81
+LX001668,xed,ù’à ghàdìgír,n,,,,03129c2f73f734ba378255fe44e02f0e ; 3f6e055ae61232698362594c6f4c13cf
+LX001669,xed,ú’áhlà,n,,,,0b9bc5125faa0534fb26b10834a06863 ; a95532259d595328dc90f3a3aef517c2
+LX001670,xed,ú’úáy,n,,,,83f4879e1b60fd01d8bf652dcd68e1c8 ; e1ef7d21d333002574eb800ccb625a81

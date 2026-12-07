@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cldfbench_hdi"
+license-files = ["LICENSE"]
+dependencies = [
+    "cldfbench[glottolog]",
+    "pydictionaria>=4.0.0",
+    "simplepybtex",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest-cldf"]
+
+[project.entry-points."cldfbench.dataset"]
+hdi = "cldfbench_hdi:Dataset"
+
+[tool.setuptools]
+py-modules = ["cldfbench_hdi"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["test.py"]
+addopts = "--cldf-metadata=cldf/cldf-metadata.json"

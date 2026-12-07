@@ -2,18 +2,20 @@ attrs==26.1.0
 babel==2.18.0
 bibtexparser==2.0.0b9
 bs4==0.0.2
-cdstarcat==1.6.0
 certifi==2026.6.17
 cldfbench==2.0.1
--e git+https://github.com/dictionaria/daakaka@91063809fded1d25cfc1308696e57cd415dc9b3e#egg=cldfbench_daakaka
+-e git+https://github.com/dictionaria/daakaka@45a56934d2cf5be639293d9c4dd844922ae4ceaf#egg=cldfbench_daakaka
+-e git+https://github.com/dictionaria/hdi@0a286be9392aade7007533f7de5e81e52ee636bb#egg=cldfbench_hdi
+-e git+https://github.com/dictionaria/kalamang@483eb7e6eb8f307a6270ffb12c920d0fa6cbb955#egg=cldfbench_kalamang
+-e git+https://github.com/dictionaria/teanu@982461c9409f44b6a3e016eda4d7557dd6125e0c#egg=cldfbench_teanu
+-e git+https://github.com/dictionaria/wanukaka@fb0d4cd0047a70d0a9ac434bbce92ff63e8d6633#egg=cldfbench_wanukaka
 cldfcatalog==1.7.0
-cldfzenodo==3.0.0
+cldfzenodo==3.3.0
 clldutils==4.0.0
 colorama==0.4.6
 colorlog==6.10.1
 csvw==4.1.0
 gitdb==4.0.12
-greenlet==3.5.3
 html5lib==1.1
 idna==3.18
 iniconfig==2.3.0
@@ -21,7 +23,7 @@ isodate==0.7.2
 jsonschema==4.26.0
 lxml==6.1.1
 Markdown==3.10.2
-nameparser==1.3.0
+nameparser==3.2.1
 newick==1.11.0
 openpyxl==3.1.5
 platformdirs==4.10.0
@@ -31,8 +33,8 @@ pycdstar==1.2.2
 pycldf==2.0.2
 pyconcepticon==4.0.0
 pycountry==26.2.16
--e git+https://github.com/dictionaria/pydictionaria@1f894700af1f48abbb4708859f55d85db89eeb9c#egg=pydictionaria
-pyglottolog==4.0.1
+-e git+https://github.com/dictionaria/pydictionaria@115cc319c0c7e7dcd50582d0c96cf68da57fcb40#egg=pydictionaria
+pyglottolog==5.0.0
 Pygments==2.20.0
 pylatexenc==2.10
 pytest==9.1.1
@@ -45,7 +47,7 @@ simplepybtex==0.1.0
 six==1.17.0
 smmap==5.0.3
 soupsieve==2.8.4
-SQLAlchemy==1.4.54
+SQLAlchemy==2.1.9
 termcolor==3.3.0
 tqdm==4.68.3
 transliterate==1.10.2

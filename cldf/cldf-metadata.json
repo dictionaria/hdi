@@ -9,6 +9,9 @@
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
     "dc:creator": "Zygmunt Frajzyngier and Paul Eguchi and Roger Praf\u00e9 and Megan Schwabauer with Erin Shay and Henry Tourneux",
     "dc:description": "Hdi dictionary by Zygmunt Frajzyngier and Paul Eguchi and Roger Praf\u00e9 and Megan Schwabauer with Erin Shay and Henry Tourneux",
+    "dc:hasPart": [
+        "https://doi.org/10.5281/zenodo.21625066"
+    ],
     "dc:identifier": "https://dictionaria.clld.org/contributions/hdi",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:title": "Hdi Dictionary",
@@ -17,13 +20,13 @@
         {
             "rdf:about": "https://github.com/dictionaria/hdi",
             "rdf:type": "prov:Entity",
-            "dc:created": "v1.3",
+            "dc:created": "v1.4",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.3",
+            "dc:created": "v5.4-9-gf625d5581f3",
             "dc:title": "Glottolog"
         }
     ],
@@ -405,7 +408,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#MediaTable",
-            "dc:extent": 1931,
+            "dc:extent": 2107,
             "tableSchema": {
                 "columns": [
                     {
@@ -456,11 +459,26 @@
                         "name": "Language_ID"
                     },
                     {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "name": "Main_Entry"
+                    },
+                    {
                         "datatype": "integer",
                         "name": "size"
                     }
                 ],
                 "foreignKeys": [
+                    {
+                        "columnReference": [
+                            "Main_Entry"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
                     {
                         "columnReference": [
                             "Language_ID"
