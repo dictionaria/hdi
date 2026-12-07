@@ -20,13 +20,13 @@
         {
             "rdf:about": "https://github.com/dictionaria/hdi",
             "rdf:type": "prov:Entity",
-            "dc:created": "v1.4",
+            "dc:created": "v1.4-1-g94d8394",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.4-9-gf625d5581f3",
+            "dc:created": "v5.4",
             "dc:title": "Glottolog"
         }
     ],
